@@ -40,6 +40,8 @@ a{color:inherit}
 .cv>img,.cv>canvas,.cv>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .bg{position:absolute;inset:0}
 .bg>img,.bg>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lean .sl:not(.near){display:none}.lean .sl,.lean .sl *{will-change:auto!important}.lean .glass{backdrop-filter:none;background:rgba(24,10,50,.92)}
+.lean body{-webkit-user-select:none}.lean input,.lean textarea{-webkit-user-select:text}
 [data-tone=dark]{background:#08050F}
 [data-tone=night]{background:radial-gradient(70vw 60vw at 84% 14%,#4A1C8F,rgba(74,28,143,0) 70%),radial-gradient(56vw 44vw at 4% 100%,#3A1457,rgba(58,20,87,0) 72%),#0E0620}
 [data-tone=violet]{background:radial-gradient(60vw 40vw at 50% 44%,#9A5BFF,rgba(154,91,255,0) 72%),linear-gradient(180deg,#4A18A6,#5F24CF 46%,#2A0F62)}
@@ -2179,6 +2181,271 @@ SG.PAGES = {
   },
 };
 window.SG = window.SG || {};
+SG.SMALL = new Set("ai/cool-2400.avif ai/gold-2400.avif air/dark-3750.avif air/lit-2400.avif close/home-1.webp close/home-2.webp close/home-3.webp close/home-off-2400.avif close/lead-1.webp close/lead-2.webp close/lead-3.webp close/lead-4.webp close/lead-off-2400.avif close/leaf-1.webp close/leaf-2.webp close/leaf-3.webp close/leaf-off-2400.avif close/store-1.webp close/store-2.webp close/store-3.webp close/store-off-2400.avif convert/rail-2400.avif convert/room-1920.avif county/alameda-far.avif county/alameda-gold.avif county/alameda-night.avif county/essex-far.avif county/essex-gold.avif county/essex-night.avif county/middlesex-far.avif county/middlesex-gold.avif county/middlesex-night.avif fl/00.webp fl/01.webp fl/02.webp fl/03.webp fl/04.webp fl/05.webp fl/06.webp fl/07.webp fl/08.webp fl/09.webp fl/10.webp fl/11.webp fl/12.webp fl/13.webp fl/14.webp fl/15.webp fl/16.webp fl/17.webp fl/18.webp fl/19.webp fl/20.webp fl/21.webp fl/22.webp fl/23.webp fl/24.webp fl/25.webp fl/26.webp fl/27.webp fl/28.webp fl/29.webp fl/30.webp fl/31.webp fl/32.webp fl/33.webp fl/34.webp fl/35.webp fl/36.webp fl/37.webp fl/38.webp fl/39.webp fl/40.webp fl/41.webp fl/42.webp fl/43.webp fl/44.webp fl/45.webp fl/46.webp fl/47.webp fl/48.webp fl/49.webp fl/50.webp fl/51.webp fl/52.webp fl/53.webp fl/54.webp fl/55.webp fl/56.webp fl/57.webp fl/58.webp fl/59.webp fl/l-2560.avif hide/dark-2160.avif hide/lit-2700.avif hide/lit-soft-2700.avif hide/torch-2700.avif hide/torch-soft-2700.avif map/dark.webp map/lit.webp miss/b00.webp miss/b01.webp miss/b02.webp miss/b03.webp miss/b04.webp miss/b05.webp miss/b06.webp miss/b07.webp miss/b08.webp miss/b09.webp miss/b10.webp miss/b11.webp miss/b12.webp miss/b13.webp miss/b14.webp miss/b15.webp miss/b16.webp miss/b17.webp miss/b18.webp miss/b19.webp miss/b20.webp miss/b21.webp miss/b22.webp miss/b23.webp miss/b24.webp miss/b25.webp miss/b26.webp miss/b27.webp miss/b28.webp miss/b29.webp miss/b30.webp miss/b31.webp miss/b32.webp miss/b33.webp miss/b34.webp miss/b35.webp miss/b36.webp miss/b37.webp miss/b38.webp miss/b39.webp miss/b40.webp miss/b41.webp miss/b42.webp miss/b43.webp miss/b44.webp miss/b45.webp miss/b46.webp miss/b47.webp miss/b48.webp miss/b49.webp miss/b50.webp miss/b51.webp miss/b52.webp miss/b53.webp miss/b54.webp miss/b55.webp miss/b56.webp miss/b57.webp miss/b58.webp miss/b59.webp miss/b60.webp miss/b61.webp miss/b62.webp miss/b63.webp miss/b64.webp miss/b65.webp miss/b66.webp miss/b67.webp miss/b68.webp miss/b69.webp miss/b70.webp miss/b71.webp miss/scene-2900.avif miss/w00.webp miss/w01.webp miss/w02.webp miss/w03.webp miss/w04.webp miss/w05.webp miss/w06.webp miss/w07.webp miss/w08.webp miss/w09.webp miss/w10.webp miss/w11.webp miss/w12.webp miss/w13.webp miss/w14.webp miss/w15.webp miss/w16.webp miss/w17.webp miss/w18.webp miss/w19.webp miss/w20.webp miss/w21.webp miss/w22.webp miss/w23.webp miss/w24.webp miss/w25.webp miss/w26.webp miss/w27.webp miss/w28.webp miss/w29.webp miss/w30.webp miss/w31.webp miss/w32.webp miss/w33.webp miss/w34.webp miss/w35.webp miss/w36.webp miss/w37.webp miss/w38.webp miss/w39.webp miss/w40.webp miss/w41.webp miss/w42.webp miss/w43.webp miss/w44.webp miss/w45.webp miss/w46.webp miss/w47.webp miss/w48.webp miss/w49.webp miss/w50.webp miss/w51.webp miss/w52.webp miss/w53.webp miss/w54.webp miss/w55.webp miss/w56.webp miss/w57.webp miss/w58.webp miss/w59.webp miss/w60.webp miss/w61.webp miss/w62.webp miss/w63.webp miss/w64.webp miss/w65.webp miss/w66.webp miss/w67.webp miss/w68.webp miss/w69.webp miss/w70.webp miss/w71.webp path/glow.avif path/off.avif reviews/gold-2400.avif s/end-house-1920.avif s/end-porch-1920.avif s/end-studio-1920.avif s/two-shops-1920.avif site/desk-3400.avif site/desk-off-2720.avif site/desk-soft-2040.avif today/dark.avif today/e0.avif today/e1.avif today/e2.avif today/g0.avif today/g1.avif today/g2.avif today/g3.avif today/w0.avif today/w1.avif today/w2.avif today/w3.avif w/aap-long.avif w/allamerican-long.avif w/ddm-long.avif w/faa-long.avif w/gladiator-long.avif w/hummus-long.avif w/ikia-long.avif w/lla-long.avif w/lumen-long.avif w/minkin-long.avif w/myvegas-long.avif w/natchitoches-long.avif w/popojito-long.avif w/raich-long.avif w/southwest-long.avif w/vtrends-long.avif w/york-long.avif wall/aap.avif wall/allamerican.avif wall/ddm.avif wall/end.avif wall/faa.avif wall/hall-end.avif wall/hall-home.avif wall/hall-lead.avif wall/hall-store.avif wall/hummus.avif wall/lla.avif wall/minkin.avif wall/myvegas.avif wall/raich.avif wall/setiba.avif wall/southwest.avif x/one-1200.webp".split(' '));
+window.SG = window.SG || {};
+SG.RENT = { w: 2900, s: 1.5104, win: [[73,267,343,179], [471,268,344,179], [858,269,345,179], [1264,270,351,179], [1674,270,348,179], [2085,271,348,179], [2494,272,349,179], [72,500,343,182], [470,500,345,181], [857,500,346,181], [1264,499,351,182], [1674,499,348,182], [2085,499,349,181], [2495,499,349,181], [71,732,343,179], [469,732,345,179], [857,732,345,179], [1264,731,351,179], [1674,731,348,179], [2085,731,349,179], [2495,731,349,179], [70,962,343,178], [469,962,344,178], [856,962,345,177], [1263,961,351,178], [1674,961,348,178], [2086,961,348,178], [2496,961,349,178], [69,1192,343,177], [468,1192,344,177], [855,1191,346,177], [1263,1191,351,177], [1675,1191,347,177], [2086,1191,348,177], [2497,1191,348,177], [68,1419,343,178], [467,1419,345,177], [855,1419,345,177], [1263,1419,351,177], [1675,1419,348,177], [2086,1419,348,177], [2497,1419,349,177], [67,1646,343,176], [466,1646,345,176], [854,1646,345,176], [1263,1646,351,175], [1675,1645,348,176], [2086,1645,349,176], [2498,1645,349,176]] };
+window.SG = window.SG || {};
+SG.REVIEWS = {
+  jack: { name: 'Jack C.', fs: 150, rs: 84, big: ['I don’t think there’s a', 'better or more honest group', 'you could work with.'], rest: 'Highly recommended!!', key: 'more honest' },
+  alan: { name: 'Alan K.', fs: 140.8, rs: 47.8, big: ['I managed to stay afloat', 'during covid because of', 'where I was ranked on google.'], rest: 'And for no other reason than that. I’m so thankful I signed up last summer. Thank you!', key: 'ranked on google.' },
+  steven: { name: 'Steven M.', fs: 136.4, rs: 0, big: ['My organic traffic had such', 'significant increases, I was able', 'to cut my pay-per-click spend', 'down to pennies on the dollar.'], rest: '', key: 'pennies on the dollar.' },
+  alvin: { name: 'Alvin L.', fs: 159, rs: 52.1, big: ['Super team! Great quality', 'work, fast communications', 'and always available.'], rest: 'Quite an extensive service offering with their marketing. Highly recommended!', key: 'always available.' },
+  leif: { name: 'Leif F.', fs: 157.8, rs: 46.7, big: ['I highly recommend First', 'Page SEO Guarantee. They', 'kick butt at what they do'], rest: 'and have so many years of experience guiding business owners like myself. Try them out!', key: 'kick butt' },
+};
+SG.REVIEW_ORDER = { store: ['jack', 'alan', 'alvin', 'steven', 'leif'], home: ['steven', 'leif', 'jack', 'alan', 'alvin'], lead: ['steven', 'jack', 'alvin', 'alan', 'leif'] };
+SG.REVIEW_SKIP = { homecare: ['alan'], estate: ['alan'] };
+window.SG = window.SG || {};
+SG.SITES = {
+  run: { store: ['popojito', 'hummus', 'ikia'], home: ['natchitoches', 'faa', 'lumen'], lead: ['southwest', 'allamerican', 'lumen'] },
+  by: Object.fromEntries([...['orthodontists', 'chiropractors', 'vets', 'medspas'].map((t) => [t, ['ikia', 'natchitoches', 'popojito']]), ...['autorepair', 'wraps', 'bodyshops', 'tires'].map((t) => [t, ['ikia', 'popojito', 'faa']]), ...['immigration', 'estate'].map((t) => [t, ['allamerican', 'southwest', 'lumen']])]),
+  popojito: { name: 'Popojito', kind: 'restaurant', live: 0, len: 5400 },
+  hummus: { name: 'Hummus Bowls & Wraps', kind: 'restaurant', live: 1, len: 3277 },
+  ikia: { name: 'iCare Clinic', kind: 'eye care', live: 0, len: 5400 },
+  lumen: { name: 'Lumen & Forge', kind: 'event technology', live: 1, len: 5400 },
+  faa: { name: 'Fast Affordable Air', kind: 'AC repair', live: 1, len: 5400 },
+  natchitoches: { name: 'Family Eye Care', kind: 'eye doctors', live: 0, len: 4640 },
+  allamerican: { name: 'All American Law', kind: 'family law', live: 1, len: 5200 },
+  southwest: { name: 'Southwest Injury Law', kind: 'injury law', live: 1, len: 5400 }
+};
+(function () {
+  const W = window, D = document, H = D.documentElement, SG = (W.SG = W.SG || {});
+  const $ = (s, r = D) => r.querySelector(s), $$ = (s, r = D) => [...r.querySelectorAll(s)], clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const Q = new URLSearchParams(location.search), STILL = Q.has('still') || matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const E = { out: (t) => 1 - (1 - t) ** 3, io: (t) => t * t * (3 - 2 * t), lin: (t) => t, back: (t) => 1 + 2.7 * (t - 1) ** 3 + 1.7 * (t - 1) ** 2 };
+  Object.assign(SG, { $, $$, clamp, E, STILL, defs: {}, frames: {} });
+  if (STILL) H.classList.add('still');
+  const LEAN = (SG.LEAN = Q.has('lean') || (navigator.maxTouchPoints > 0 && matchMedia('(pointer:coarse)').matches)), PHONE = (SG.PHONE = LEAN && Math.min(screen.width, screen.height) < 600);
+  const mods = {}, raw = {}, boxes = {}, SHARE = { path: 'road', fork: 'road' }, GONE = new Promise(() => {}); H.classList.toggle('lean', LEAN); H.classList.toggle('phone', PHONE);
+  SG.pic = (u) => (PHONE && SG.SMALL && SG.SMALL.has(u.slice(2)) ? 'a/p' + u.slice(1) : u);
+  const mkbox = (id) => {
+    const b = (boxes[id] = { dead: false, bm: new Set(), cv: new Set(), im: new Set(), fr: {} }), note = (s, v) => { s.add(new WeakRef(v)); return v; }, ok = (p, s, drop) => p.then((v) => { if (b.dead) { drop && drop(v); return GONE; } return note(s, v); }, (e) => { if (b.dead) return GONE; throw e; });
+    const own = { load: (u) => ok(load(u), b.im), film: (k, n, url) => b.fr[k] || (b.fr[k] = film(n, url, own.load)), reel: (k, n, url) => b.fr[k] || (b.fr[k] = reel(n, url)) };
+    b.SG = new Proxy(SG, { get: (t, k) => (k in own ? own[k] : t[k]) }); b.doc = new Proxy(D, { get: (t, k) => { if (k === 'createElement') return (n) => { const e = D.createElement(n); return /^canvas$/i.test(n) ? note(b.cv, e) : e; }; const v = t[k]; return typeof v === 'function' ? v.bind(t) : v; } });
+    b.cib = W.createImageBitmap && ((...a) => ok(W.createImageBitmap(...a), b.bm, (m) => m.close())); b.off = W.OffscreenCanvas && function (w, h) { return note(b.cv, new W.OffscreenCanvas(w, h)); }; return b;
+  };
+  const run = (id) => { if (!LEAN) return mods[id](SG, D, W.createImageBitmap, W.OffscreenCanvas); const b = mkbox(id); mods[id](b.SG, b.doc, b.cib, b.off); };
+  SG.mod = (id, fn) => { mods[id] = fn; run(id); };
+  if (LEAN) { $$('.sl').forEach((s) => { raw[s.id.slice(2)] = s.cloneNode(true); }); const P = HTMLCanvasElement.prototype, g = P.getContext; P.getContext = function (t, o) { const c = g.call(this, t, o); if (c && /webgl/.test(t)) this._gl = c; return c; }; }
+  const free = (id) => {
+    const b = boxes[id], el = D.getElementById('s-' + id), all = (s) => [...s].map((r) => r.deref()).filter(Boolean); if (!b) return; b.dead = true; all(b.bm).forEach((m) => m.close()); Object.values(b.fr).forEach((f) => f.free && f.free());
+    [...all(b.cv), ...(el ? $$('canvas', el) : [])].forEach((c) => { const x = c._gl && c._gl.getExtension('WEBGL_lose_context'); x && x.loseContext(); c.width = c.height = 0; }); [...all(b.im), ...(el ? $$('img', el) : [])].forEach((i) => { i.onload = i.onerror = null; i.removeAttribute('src'); });
+    if (el) el.replaceWith(raw[id].cloneNode(true)); run(id);
+  };
+  let aim = null; const tidy = () => { const keep = [cur, list[list.indexOf(cur) + 1], aim], over = (id) => boxes[id].used && !keep.includes(id); for (const s of new Set(Object.values(SHARE))) { const of = Object.keys(SHARE).filter((k) => SHARE[k] === s && boxes[k]); if (boxes[s] && boxes[s].used && !of.some((k) => keep.includes(k))) { free(s); of.forEach(free); } } for (const id in raw) if (boxes[id] && over(id)) free(id); };
+  const blank = () => ({ route: '', trade: '', q: '', svc: '', biz: '', town: '', st: '', lat: null, lon: null, pop: 0, site: '', fresh: '', check: {}, worth: { v: '', n: 3 }, deal: { price: '', deposit: '' }, start: '', onb: '' });
+  const S = (SG.st = blank()), SHORT = { r: 'route', t: 'trade', q: 'q', s: 'svc', b: 'biz', w: 'site', f: 'fresh', d: 'start' };
+  const NAMES = { AL: 'Alabama', AK: 'Alaska', AZ: 'Arizona', AR: 'Arkansas', CA: 'California', CO: 'Colorado', CT: 'Connecticut', DE: 'Delaware', DC: 'Washington, D.C.', FL: 'Florida', GA: 'Georgia', HI: 'Hawaii', ID: 'Idaho', IL: 'Illinois', IN: 'Indiana', IA: 'Iowa', KS: 'Kansas', KY: 'Kentucky', LA: 'Louisiana', ME: 'Maine', MD: 'Maryland', MA: 'Massachusetts', MI: 'Michigan', MN: 'Minnesota', MS: 'Mississippi', MO: 'Missouri', MT: 'Montana', NE: 'Nebraska', NV: 'Nevada', NH: 'New Hampshire', NJ: 'New Jersey', NM: 'New Mexico', NY: 'New York', NC: 'North Carolina', ND: 'North Dakota', OH: 'Ohio', OK: 'Oklahoma', OR: 'Oregon', PA: 'Pennsylvania', RI: 'Rhode Island', SC: 'South Carolina', SD: 'South Dakota', TN: 'Tennessee', TX: 'Texas', UT: 'Utah', VT: 'Vermont', VA: 'Virginia', WA: 'Washington', WV: 'West Virginia', WI: 'Wisconsin', WY: 'Wyoming' };
+  SG.STATES = NAMES;
+  const nodash = (s) => String(s || '').replace(/\s*[\u2013\u2014]\s*/g, ', ').replace(/\s+/g, ' ').trim();
+  function read() {
+    for (const [k, f] of Object.entries(SHORT)) if (Q.has(k)) S[f] = nodash(Q.get(k)).slice(0, 160);
+    for (const f of ['site', 'fresh']) if (!SG.url(S[f])) S[f] = '';
+    if (!SG.ROUTES[S.route]) S.route = ''; if (S.trade && S.trade !== 'other' && !SG.TRADES[S.trade]) S.trade = '';
+    if (S.trade && S.trade !== 'other' && !S.route) S.route = SG.TRADES[S.trade].route;
+    if (Q.has('c')) SG.setTown(Q.get('c'), 1);
+    own(); try { const k = JSON.parse(sessionStorage.sgdeck || '{}'); if ((k.who || '') === who()) for (const f of ['check', 'worth', 'deal', 'onb']) if (k[f]) S[f] = k[f]; } catch {}
+  }
+  const who = () => S.biz.toLowerCase().replace(/[^a-z0-9]/g, ''), own = () => { const b = blank(); for (const f of ['check', 'worth', 'deal', 'onb']) S[f] = b[f]; S.worth.n = SG.trade().n0 || 3; };
+  const link = (deal) => { const p = new URLSearchParams(); if (deal) for (const [k] of Q) if (!(k in SHORT) && k !== 'c') p.set(k, Q.get(k)); for (const [k, f] of Object.entries(SHORT)) if (S[f]) p.set(k, S[f]); if (S.town) p.set('c', S.st ? `${S.town}, ${S.st}` : S.town); const s = p.toString().replace(/%2C/g, ','); return s ? '?' + s : ''; };
+  const keep = () => { try { sessionStorage.sgdeck = JSON.stringify({ who: who(), check: S.check, worth: S.worth, deal: S.deal, onb: S.onb }); } catch {} };
+  const mark = () => { keep(); const u = location.pathname + link(1) + '#' + (cur || '') + (step ? '.' + step : ''); try { history.replaceState(null, '', u); } catch { try { location.replace('#' + (cur || '')); } catch {} } };
+  SG.set = (o) => {
+    if ('biz' in o && S.biz && nodash(o.biz).toLowerCase().replace(/[^a-z0-9]/g, '') !== who()) { own(); S.start = ''; }
+    for (const f of ['site', 'fresh']) if (f in o && !SG.url(o[f])) o = { ...o, [f]: '' };
+    const was = S.trade; for (const [k, v] of Object.entries(o)) if (v && typeof v === 'object' && !Array.isArray(v) && S[k] && typeof S[k] === 'object') Object.assign(S[k], v); else S[k] = typeof v === 'string' && k !== 'site' && k !== 'fresh' ? nodash(v) : v; if ('trade' in o && S.trade !== was && !S.worth.v) S.worth.n = SG.trade().n0 || 3; if ('route' in o || 'trade' in o) plan(); paint(); mark();
+    if (cur) { const el = slide(cur), d = SG.defs[cur]; $$('[data-fx]', el).forEach((h) => { if (/data-t=/.test(h._src || '')) split(h); }); fill(el); d && d.data && d.data(el, S, live[live.length - 1]); } if (LEAN) for (const id in raw) if (boxes[id] && boxes[id].used) pics(slide(id)); };
+  SG.reset = () => { Object.assign(S, blank()); try { delete sessionStorage.sgdeck; } catch {} plan(); paint(); mark(); };
+  const up1 = (s) => s.charAt(0).toUpperCase() + s.slice(1), low1 = (s) => (/^[A-Z][a-z]/.test(s) ? s.charAt(0).toLowerCase() + s.slice(1) : s), and = (l) => (l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + ' and ' + l[l.length - 1]);
+  SG.base = (q) => { let b = (q || '').replace(/\b(near me|nearby|close to me|open now)\b/gi, '').replace(/^\s*(the )?best\s+/i, '').replace(/\s+/g, ' ').trim(); if (S.town) b = b.replace(new RegExp('\\s+(in )?' + S.town.replace(/[^\w ]/g, '.') + '(,? ?' + (S.st || '\\w\\w') + ')?$', 'i'), ''); return b.trim(); };
+  SG.trade = () => {
+    let t = S.trade === 'other' || !S.trade ? null : SG.TRADES[S.trade];
+    if (!t && S.trade === 'other') {
+      const o = SG.OTHER[S.route || 'store'], at = S.town ? 'in {town}' : S.route === 'lead' && S.st ? 'in {state}' : 'near me', b = SG.base(S.q), l = S.svc.split(',').map((x) => up1(x.trim())).filter(Boolean).slice(0, 6); t = { ...o, typed: l.length };
+      if (S.q) t.q = [S.q, b + (S.town ? ' ' + S.town.toLowerCase() : ' cost')]; if (l.length) t.svc = l;
+      if (b || l.length) t.ask = b ? `Best ${low1(b)} ${at}?` : `Who offers ${low1(l[0])} ${at}?`; if (l.length) t.ans = `offers ${and(l.slice(0, 3).map(low1))} in ${S.route === 'lead' && !S.town ? '{state}' : '{town}'}.`;
+    }
+    return t || SG.TRADES[{ store: 'orthodontists', home: 'tree', lead: 'business' }[S.route] || 'orthodontists'];
+  };
+  SG.route = () => S.route || 'store';
+  SG.t = (key) => {
+    if (key.includes('{')) return key.replace(/\{([\w|]+)\}/g, (m, k) => SG.t(k));
+    const t = SG.trade(), town = S.town || 'your town', state = NAMES[S.st] || 'your state', area = SG.route() === 'lead' ? state : town;
+    switch (key) {
+      case 'biz': return S.biz || 'Your business'; case 'bizyou': return S.biz || 'you'; case 'bizlow': return S.biz || 'your business';
+      case 'town': return town; case 'townst': return S.town ? (S.st ? `${S.town}, ${S.st}` : S.town) : 'your town'; case 'state': return state; case 'area': return area;
+      case 'one': case 'a': case 'many': case 'cust': case 'cust1': case 'unit': case 'why': return t[key]; case 'two': return t.two || 'places'; case 'units': return { patient: 'patients', client: 'clients', customer: 'customers', guest: 'guests', job: 'jobs', family: 'families', case: 'cases' }[t.unit];
+      case 'Many': return t.many[0].toUpperCase() + t.many.slice(1); case 'trade': return t.short || t.name; case 'q1': return t.q[0]; case 'q2': return t.q[1];
+      case 'qtown': return t.q[0].replace(/ near me.*$/i, '') + (S.town ? ' ' + S.town.toLowerCase() : ' near me'); case 'ask': return (/\{town\}/.test(t.ask) && !S.town) || (/\{state\}/.test(t.ask) && !NAMES[S.st]) ? t.ask.replace(/ in \{(town|state)\}/, '') : SG.t(t.ask); case 'ans': return SG.t(t.ans);
+      case 'lead': return t.leadSay || SG.LEADAVG.leadSay; case 'leadnote': return t.leadSay ? t.leadNote || '' : SG.LEADAVG.leadNote; case 'site': return host(SG.url(S.site)) || 'yourwebsite.com';
+      default: return '';
+    }
+  };
+  const host = (u) => { try { return new URL(/^https?:/i.test(u) ? u : 'https://' + u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+  SG.url = (u) => { u = (u || '').trim(); if (!u) return ''; try { const x = new URL(/^https?:/i.test(u) ? u : 'https://' + u); return /^https?:$/.test(x.protocol) && x.hostname.includes('.') ? x.href : ''; } catch { return ''; } };
+  SG.num = (s) => { let v = String(s || '').toLowerCase().replace(/[^\d.,k]/g, ''); const k = /\dk/.test(v); v = v.replace(/k/g, ''); if (/\.\d{3},\d{1,2}$/.test(v)) v = v.replace(/\./g, '').replace(',', '.'); else v = v.replace(/,/g, ''); if (/\.\d*\./.test(v) || (!k && /\.\d{3}$/.test(v))) v = v.replace(/\./g, ''); return Math.min(1e9, (parseFloat(v) || 0) * (k ? 1000 : 1)); };
+  SG.n = (v) => Math.round(v).toLocaleString('en-US'); SG.money = (v) => '$' + Math.round(v).toLocaleString('en-US'); SG.host = host;
+  SG.iso = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; SG.plus = (iso, n) => { const [y, m, d] = iso.split('-').map(Number); return SG.iso(new Date(y, m - 1, d + n)); }; SG.day = (iso, week) => { const [y, m, d] = iso.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('en-US', week ? { weekday: 'long', month: 'long', day: 'numeric' } : { month: 'long', day: 'numeric', year: 'numeric' }); };
+  SG.startDay = () => { if (/^\d{4}-\d\d-\d\d$/.test(S.start)) return S.start; const d = new Date(); d.setDate(d.getDate() + 28); while (d.getDay() !== 1) d.setDate(d.getDate() + 1); return SG.iso(d); };
+  SG.look = (k) => { const t = SG.trade(), e = encodeURIComponent, near = S.town ? `${t.q[0].replace(/ near me.*$/i, '')} ${S.town}${S.st ? ' ' + S.st : ''}` : t.q[0]; return { google: 'https://www.google.com/search?q=' + e(near), maps: 'https://www.google.com/maps/search/' + e(near), ai: 'https://chatgpt.com/?q=' + e(SG.t('ask')), gai: 'https://www.google.com/search?q=' + e(SG.t('ask')), speed: S.site ? 'https://pagespeed.web.dev/analysis?url=' + e(SG.url(S.site)) : 'https://pagespeed.web.dev/', trends: `https://trends.google.com/trends/explore?date=today%205-y&geo=US${S.st ? '-' + S.st : ''}&q=` + e(t.q[0].replace(/ near me.*$/i, '')) }[k]; };
+  let list = [], cur = null, step = 0, live = [], busy = null; const slide = (id) => D.getElementById('s-' + id);
+  const plan = () => { const have = (id) => slide(id); list = (SG.ROUTES[SG.route()].run).filter(have); if (Q.has('only')) list = Q.get('only').split(',').filter(have); H.dataset.route = SG.route(); };
+  SG.list = () => list.slice(); SG.now = () => ({ id: cur, step, steps: steps(cur) });
+  const steps = (id) => { const d = SG.defs[id]; const n = d && d.steps; return typeof n === 'function' ? n(S) : n || 0; };
+  function clock(el) {
+    const pend = new Set(); const x = {
+      el, fast: STILL, dead: false, $: (s) => $(s, el), $$: (s) => $$(s, el),
+      wait: (ms) => new Promise((r) => { if (x.dead) return; if (x.fast) return r(); const o = { go() { pend.delete(o); clearTimeout(t); if (!x.dead) r(); } }, t = setTimeout(() => o.go(), ms); pend.add(o); }),
+      raf: (fn) => { if (STILL) { fn(1e9, 0); return () => {}; } let on = true, t0 = 0, last = 0; const f = (t) => { if (x.dead || !on) return; if (!t0) t0 = last = t; if (fn(t - t0, t - last) === false) { on = false; return; } last = t; requestAnimationFrame(f); }; requestAnimationFrame(f); return () => { on = false; }; },
+      tween: (ms, fn, ease = E.out) => new Promise((r) => { if (x.dead) return; if (x.fast || !ms) { fn(ease(1), 1); return r(); } let done = false; const end = () => { if (done) return; done = true; pend.delete(o); if (!x.dead) { fn(ease(1), 1); r(); } }, o = { go: end }; pend.add(o); x.raf((t) => { if (done) return false; const p = clamp(t / ms); fn(ease(p), p); if (p >= 1) { end(); return false; } }); }),
+      on: (t, ev, fn, o) => { t.addEventListener(ev, fn, o); offs.push(() => t.removeEventListener(ev, fn, o)); },
+      type: async (n, text, ms = 46) => { n.classList.add('type'); n.classList.remove('done'); if (x.fast) n.textContent = text; else for (let i = 1; i <= text.length; i++) { n.textContent = text.slice(0, i); if (x.fast) { n.textContent = text; break; } await x.wait(ms); } n.classList.add('done'); },
+      num: (n, to, { from = 0, ms = 900, f = SG.n } = {}) => x.tween(ms, (p) => { n.textContent = f(from + (to - from) * p); }),
+      each: async (a, fn, gap = 80) => { for (let i = 0; i < a.length; i++) { fn(a[i], i); await x.wait(gap); } },
+      hurry: () => { x.fast = true; [...pend].forEach((o) => o.go()); }, stop: () => { x.dead = true; pend.clear(); offs.forEach((f) => f()); }
+    }, offs = []; return x;
+  }
+  const fill = (SG.fill = (r) => { $$('[data-t]', r).forEach((n) => { if (n.closest('[data-fx]') && n.closest('[data-fx]')._w) return; const v = SG.t(n.dataset.t); if (n.textContent !== v) n.textContent = v; }); $$('[data-look]', r).forEach((a) => { a.href = SG.look(a.dataset.look); a.target = '_blank'; a.rel = 'noopener'; }); });
+  function split(h) {
+    if (h._src === undefined) h._src = h.innerHTML; else h.innerHTML = h._src; h._w = 0; $$('[data-t]', h).forEach((n) => { n.textContent = SG.t(n.dataset.t); }); let i = 0; const flat = D.createElement('div'); flat.innerHTML = h.innerHTML.replace(/<br[^>]*>/gi, ' '); const label = flat.textContent.replace(/\s+/g, ' ').trim();
+    const go = (n) => { for (const c of [...n.childNodes]) { if (c.nodeType === 3) { const f = D.createDocumentFragment(); for (const p of c.data.split(/([ \t\r\n]+)/)) { if (!p) continue; if (/^[ \t\r\n]+$/.test(p)) { f.append(' '); continue; } const w = D.createElement('span'), s = D.createElement('span'); w.className = 'w'; s.textContent = p; s.style.setProperty('--i', Math.min(i++, 12)); w.append(s); f.append(w); } c.replaceWith(f); } else if (c.nodeType === 1 && c.tagName !== 'BR') go(c); } };
+    go(h); h._w = 1; const a = $$('.w>span', h); a.forEach((s, k) => s.style.setProperty('--s', k < a.length / 2 ? -1 : 1)); h.setAttribute('aria-label', label);
+  }
+  const shrink = (n, min, ok) => { n.style.fontSize = ''; if (ok()) return; let hi = parseFloat(getComputedStyle(n).fontSize), lo = min; const at = (z) => { n.style.fontSize = z + 'px'; return ok(); }; while (hi - lo > .5) { const m = (lo + hi) / 2; if (at(m)) lo = m; else hi = m; } at(Math.floor(lo * 2) / 2); };
+  SG.fit = (n, min = 18) => shrink(n, min, () => n.scrollWidth <= n.clientWidth + 1);
+  SG.fitBox = (n, min = 18) => shrink(n, min, () => n.scrollHeight <= n.clientHeight + 1 && n.scrollWidth <= n.clientWidth + 1);
+  const load = (SG.load = (src) => new Promise((ok, no) => { const i = new Image(); i.decoding = 'async'; i.onload = () => ok(i); i.onerror = () => no(new Error('no picture ' + src)); i.src = SG.pic(src); }));
+  const pics = (el) => $$('[data-src]', el).filter((n) => !LEAN || n.getClientRects().length).map((n) => { n.src = SG.pic(n.dataset.src); n.removeAttribute('data-src'); });
+  const prep = (id) => { const el = slide(id); if (!el) return Promise.resolve(); if (LEAN) { boxes[id].used = 1; if (SHARE[id]) boxes[SHARE[id]].used = 1; el.classList.add('near'); } if (!el._prep) { pics(el); el._prep = Promise.all($$('img[src]', el).map((n) => (n.complete ? 0 : new Promise((r) => { n.addEventListener('load', r, { once: true }); n.addEventListener('error', r, { once: true }); })))).then(() => { const d = SG.defs[id]; return d && d.prep && d.prep(el); }); const fin = () => { el._ready = 1; }; el._prep.then(fin, fin); } return el._prep; };
+  const coarse = (n) => { const ord = [0, n - 1]; for (const s of [16, 8, 4, 2, 1]) for (let i = 0; i < n; i += s) if (!ord.includes(i)) ord.push(i); return ord; };
+  const film = (n, url, load) => { const im = new Array(n), ord = coarse(n); let left = n, done; const o = { im, n, all: new Promise((r) => (done = r)), at: (x) => { const a = Math.floor(x), b = Math.ceil(x); if (im[a] && im[b]) return [im[a], im[b], x - a]; let best = null, d = 1e9; for (let i = 0; i < n; i++) if (im[i] && Math.abs(i - x) < d) { d = Math.abs(i - x); best = im[i]; } return best ? [best, null, 0] : null; } }; const next = () => { const i = ord.shift(); if (i === undefined) return; load(url(i)).then((m) => { im[i] = m; }).catch(() => {}).finally(() => { if (!--left) done(); next(); }); }; for (let k = 0; k < 6; k++) next(); return o; };
+  SG.film = (key, n, url) => SG.frames[key] || (SG.frames[key] = film(n, url, load));
+  const reel = (n, url) => {
+    const pack = new Array(n), im = new Array(n), on = new Set(), ord = coarse(n); let at = 0, way = 1, dead = false; const far = (i) => { const d = (i - at) * way; return d < -2 || d > 9; };
+    const open = (i) => { if (dead || i < 0 || i >= n || !pack[i] || im[i] || on.has(i) || far(i)) return; on.add(i); W.createImageBitmap(pack[i]).then((m) => { on.delete(i); if (dead || far(i)) m.close(); else im[i] = m; }, () => on.delete(i)); }, turn = () => { for (let i = 0; i < n; i++) if (im[i] && far(i)) { im[i].close(); im[i] = null; } for (let k = 0; k < 9; k++) open(at + k * way); };
+    const next = () => { const i = ord.shift(); if (i === undefined || dead) return; fetch(SG.pic(url(i))).then((r) => (r.ok ? r.blob() : null)).then((b) => { pack[i] = b; open(i); }).catch(() => {}).finally(next); }; if (W.createImageBitmap) for (let k = 0; k < 6; k++) next();
+    return { n, at: (x) => { const i = Math.round(x); if (i !== at) { way = i > at ? 1 : -1; at = i; } turn(); for (let d = 0; d < 12; d++) for (const j of [i - d, i + d]) if (im[j]) return [im[j], null, 0]; return null; }, free: () => { dead = true; im.forEach((m) => m && m.close()); im.length = pack.length = 0; } };
+  }; SG.reel = SG.film;
+  SG.canvas = (cv, w = 1920, h = 1080) => { const q = Math.min(LEAN ? 1.25 : 2, Math.max(.5, (cv.closest('.cv') ? VK.ck : VK.k) * (devicePixelRatio || 1))), W2 = Math.round(w * q), H2 = Math.round(h * q); if (cv.width !== W2 || cv.height !== H2) { cv.width = W2; cv.height = H2; } const c = cv.getContext('2d'); c.setTransform(q, 0, 0, q, 0, 0); return [c, w, h, q]; };
+  const arrive = (el, x, n) => { $$('[data-fx],[data-in],[data-at]', el).forEach((e) => { const at = +(e.dataset.at || 0), un = e.dataset.until === undefined ? 1e9 : +e.dataset.until, on = n >= at && n < un; e.classList.toggle('on', on); e.classList.toggle('in', on); }); el.dataset.step = n; };
+  let kicked = true;
+  let asked = null; const go = async (id, o) => {
+    if (!LEAN || !cur || id === cur || !slide(id)) return move(id, o); if (asked && asked.id === id) return; const me = (asked = { id }); aim = id;
+    if (!slide(id)._ready) { const t = setTimeout(() => H.classList.add('load'), 300); await Promise.race([prep(id).catch(() => {}), new Promise((r) => setTimeout(r, 5000))]); clearTimeout(t); if (asked !== me) return; H.classList.remove('load'); }
+    asked = null; const m = move(id, o); aim = null; return m;
+  };
+  async function move(id, { s = 0, dir = 1, cut = false } = {}) {
+    if (!slide(id)) return; if (id === cur) return setStep(s === 'last' ? steps(id) : s); const a = cur && slide(cur), b = slide(id), d = SG.defs[id] || {}; if (busy) busy(); live.forEach((x) => x.stop()); live = []; const from = SG.defs[cur]; if (a && from && from.leave) try { from.leave(a); } catch (e) { console.error(e); }
+    const prev = cur; cur = id; step = s === 'last' ? steps(id) : clamp(s, 0, steps(id)); prep(id); b.classList.remove('warm'); b.classList.add('cut'); $$('[data-fx]', b).forEach(split); fill(b); $$('[data-fx],[data-in],[data-at]', b).forEach((e) => e.classList.remove('in', 'on')); b.dataset.step = 0;
+    const x = clock(b); live.push(x); x.dir = dir; x.from = prev; const quick = dir < 0 || cut || STILL; if (quick) x.fast = true; kicked = quick;
+    b.classList.add('on'); b.style.zIndex = 2; if (a) a.style.zIndex = 1; hud(); mark(); void b.offsetWidth;
+    if (d.data) try { d.data(b, S, x); } catch (e) { console.error(e); } if (d.before) try { d.before(b, x); } catch (e) { console.error(e); } if (!quick) { void b.offsetWidth; b.classList.remove('cut'); }
+    const tone = b.dataset.tone, how = b.dataset.by || (tone === 'light' || tone === 'gold' ? 'sheet' : 'fade'); let an = [];
+    if (a && !STILL && !cut && LEAN) { if (how !== 'none') { const f = dir < 0 ? -1 : 1, o = { duration: 420, easing: 'cubic-bezier(.22,.8,.24,1)' }; an = [b.animate([{ transform: `translateX(${100 * f}%)` }, { transform: 'none' }], o), a.animate([{ transform: 'none' }, { transform: `translateX(${-28 * f}%)` }], o)]; } } else if (a && !STILL && !cut) { const o = { duration: how === 'none' ? 1 : 720, easing: 'cubic-bezier(.2,.8,.2,1)' }; if (dir < 0) an = [b.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 320, easing: 'ease' })]; else if (how === 'sheet') an = [b.animate([{ transform: 'translateY(100%)', borderRadius: '70px 70px 0 0' }, { transform: 'none', borderRadius: '0' }], o), a.animate([{ transform: 'none', filter: 'brightness(1)' }, { transform: 'scale(.94)', filter: 'brightness(.45)' }], o)]; else if (how === 'fade') an = [b.animate([{ opacity: 0, transform: 'scale(1.05)' }, { opacity: 1, transform: 'none' }], o)]; }
+    const end = () => { if (busy !== end) return; busy = null; an.forEach((m) => m.finish()); if (a && a !== slide(cur)) { a.classList.remove('on'); a.style.zIndex = ''; } if (LEAN) tidy(); }; busy = end; Promise.all(an.map((m) => m.finished)).then(end, end); if (!an.length) end();
+    const kick = async () => { if (x.dead) return; kicked = true; const n = step, late = n > 0 && !quick; if (late) x.fast = true; arrive(b, x, n); if (quick) requestAnimationFrame(() => requestAnimationFrame(() => b.classList.remove('cut'))); try { const p = d.enter && d.enter(b, x, n); if (n && d.step) { if (late) await Promise.race([p, new Promise((r) => setTimeout(r, 90))]); for (let i = 1; i <= n; i++) { if (late && i === n) x.fast = false; await d.step(b, x, i, 1); } } await p; } catch (e) { console.error(e); } if (!STILL) x.fast = false; settle(id, step); };
+    if (quick) kick(); else { await new Promise((r) => setTimeout(r, how === 'sheet' ? 260 : 160)); kick(); }
+    const i = list.indexOf(id); setTimeout(() => { if (id === cur) (LEAN ? [1] : [1, 2]).forEach((k) => list[i + k] && prep(list[i + k])); }, 5000);
+  }
+  let handOn = -9e9; ['input', 'keydown', 'pointerdown', 'pointermove'].forEach((k) => addEventListener(k, (e) => { if (k === 'pointermove' ? e.buttons : k !== 'keydown' || e.target.closest?.('input,select')) handOn = performance.now(); }, { capture: true, passive: true }));
+  let settled = null; const settle = (id, n) => { prep(id).then(() => { if (id === cur) { H.dataset.ready = id + '.' + n; settled && settled(); const calm = () => { if (id !== cur) return; if (performance.now() - handOn < 1100) return setTimeout(calm, 350); const nx = list.indexOf(id) + 1; if (LEAN) return void prep(list[nx]); warm(list[nx]).then(() => id === cur && list[nx + 1] && prep(list[nx + 1])); if (id === 'cover' || id === 'router') ahead(); }; setTimeout(calm, 600); } }); };
+  const warm = (id) => { const el = slide(id); if (!el || el._warm || STILL) return Promise.resolve(); el._warm = 1; return prep(id).then(() => new Promise((r) => { if (id === cur) return r(); el.classList.add('warm'); let n = 4; const f = () => { if (n-- && id !== cur) return requestAnimationFrame(f); el.classList.remove('warm'); r(); }; requestAnimationFrame(f); })); };
+  let typed = 0, walking = 0; addEventListener('input', () => { typed = performance.now(); }, true);
+  const ahead = async () => { if (walking || STILL || Q.has('only')) return; walking = 1; for (let k = 0; k < list.length + 9; k++) { const id = list.find((i) => slide(i) && !slide(i)._warm && i !== cur); if (!id || !/^(cover|router)$/.test(cur)) break; while (performance.now() - typed < 900 || D.hidden) await new Promise((r) => setTimeout(r, 300)); await Promise.race([warm(id).catch(() => {}), new Promise((r) => setTimeout(r, 9000))]); await new Promise((r) => setTimeout(r, 420)); } walking = 0; };
+  async function setStep(n) { n = clamp(+n || 0, 0, steps(cur)); if (n === step) return; if (!kicked) { step = n; hud(); mark(); return; } const b = slide(cur), d = SG.defs[cur] || {}, back = n < step; live.forEach((x) => x.hurry()); const x = clock(b); live.push(x); x.dir = back ? -1 : 1; if (back) x.fast = true; step = n; arrive(b, x, n); hud(); mark(); if (d.step) try { await d.step(b, x, n, x.dir); } catch (e) { console.error(e); } if (!STILL) x.fast = false; settle(cur, n); }
+  const next = (SG.next = () => { const d = SG.defs[cur]; if (d && d.next && d.next(slide(cur), S) === false) return; if (step < steps(cur)) return setStep(step + 1); const i = list.indexOf(cur); if (i < list.length - 1) return go(list[i + 1]); });
+  const back = (SG.back = () => { const d = SG.defs[cur]; if (d && d.back && d.back(slide(cur), S) === false) return; asked = aim = null; H.classList.remove('load'); if (step > 0) return setStep(step - 1); const i = list.indexOf(cur); if (i > 0) return go(list[i - 1], { s: 'last', dir: -1 }); });
+  SG.ink = (v) => { const b = slide(cur); b.dataset.ink = v; hud(); }; SG.go = (id, o) => go(id, o); SG.step = (n) => setStep(n);
+  const ic = (SG.ic = (n) => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-${n}"/></svg>`);
+  const VK = (SG.view = { k: 1, ck: 1 }); const size = () => { const w = innerWidth, h = innerHeight, k = Math.min(w / 1920, h / 1080), ck = Math.max(w / 1920, h / 1080); VK.k = k; VK.ck = ck; H.style.setProperty('--k', k); H.style.setProperty('--ck', ck); H.style.setProperty('--bx', Math.max(0, (w / k - 1920) / 2) + 'px'); H.style.setProperty('--by', Math.max(0, (h / k - 1080) / 2) + 'px'); VK.bx = Math.max(0, (w / k - 1920) / 2); VK.by = Math.max(0, (h / k - 1080) / 2); if (cur) { const d = SG.defs[cur]; d && d.size && d.size(slide(cur), live[live.length - 1]); } };
+  let hd; const hud = () => { if (!hd) return; const b = slide(cur), t = b.dataset.tone, i = list.indexOf(cur); hd.dataset.ink = b.dataset.ink || (t === 'light' || t === 'gold' ? 1 : 0); hd.dataset.off = { off: 1, logo: 2 }[b.dataset.hud] || 0; $('.nav span', hd).textContent = `${i + 1} / ${list.length}`; $('.bar', hd).style.setProperty('--p', (i + (steps(cur) ? step / (steps(cur) + 1) : 0)) / Math.max(1, list.length - 1)); };
+  const paint = () => { H.dataset.land = SG.land ? SG.land() : 'green'; if (!hd) return; const w = $('.who', hd), a = [S.biz, S.town ? SG.t('townst') : ''].filter(Boolean); w.hidden = !S.route; const s = $('span', w); s.textContent = a.length ? a.join(' · ') : SG.ROUTES[SG.route()].name; if (S.biz && s.scrollWidth > s.clientWidth + 1) s.textContent = S.biz; };
+  const panel = (id, on) => { const p = D.getElementById(id); $$('.pan').forEach((q) => { if (q !== p) q.classList.remove('on'), (q.inert = true); }); const v = on === undefined ? !p.classList.contains('on') : on; p.classList.toggle('on', v); p.inert = !v; if (v) (p._open && p._open(), $('.pan__x', p).focus({ preventScroll: true })); }; SG.panel = panel;
+  SG.toast = (t) => { const n = $('.toast'); n.textContent = t; n.classList.add('on'); clearTimeout(n._t); n._t = setTimeout(() => n.classList.remove('on'), 2200); };
+  SG.copy = async () => { const u = location.origin === 'null' || location.protocol === 'file:' ? location.href.split(/[?#]/)[0] + link() : location.origin + location.pathname + link(); try { await navigator.clipboard.writeText(u); SG.toast('Link copied'); } catch { const a = D.createElement('textarea'); a.value = u; D.body.append(a); a.select(); try { D.execCommand('copy'); SG.toast('Link copied'); } catch { SG.toast('Copy the address from the bar above'); } a.remove(); } return u; };
+  function chrome() {
+    hd = $('#hud'); hd.innerHTML = `<a class="hd" href="https://seoguarantee.com/" target="_blank" rel="noopener" aria-label="SEO Guarantee"><img class="lw" src="a/logo/seo-guarantee-horizontal-white.svg" alt=""><img class="lk" src="a/logo/seo-guarantee-horizontal-black.svg" alt=""></a><button class="who" type="button" title="Change the business (R)">${ic('spark')}<span></span></button><div class="nav"><button type="button" data-n="q" aria-label="Questions" title="Questions (Q)">${ic('question')}</button><button type="button" data-n="m" aria-label="All slides" title="All slides (M)">${ic('grid')}</button><button type="button" data-n="b" aria-label="Back">${ic('left')}</button><span></span><button type="button" data-n="n" aria-label="Next">${ic('right')}</button></div><div class="bar"><i></i></div>`;
+    $('.who', hd).onclick = () => change(); $('.nav', hd).onclick = (e) => { const b = e.target.closest('button'); if (!b) return; ({ q: () => panel('pq'), m: () => panel('pm'), b: back, n: next })[b.dataset.n](); b.blur(); };
+    $('#pm').innerHTML = `<div class="pan__b"><div class="pan__i"><h2>All slides</h2><button class="pan__x" type="button" aria-label="Close">${ic('x')}</button><div class="mn"></div><div class="mn__f"><button class="btn btn--go btn--s" type="button" data-m="r">${ic('spark')}Change the business</button><button class="btn btn--ln btn--s" type="button" data-m="c">${ic('link')}Copy this link</button><button class="btn btn--ln btn--s" type="button" data-m="f">${ic('expand')}Full screen</button></div></div></div>`;
+    const pm = $('#pm'); pm._open = () => { const g = []; list.forEach((id, i) => { const el = slide(id), n = el.dataset.group || ''; if (!g.length || g[g.length - 1][0] !== n) g.push([n, []]); g[g.length - 1][1].push([id, el.dataset.title, i + 1]); }); $('.mn', pm).innerHTML = g.map(([n, a]) => `<section><h3>${n}</h3>${a.map(([id, t, i]) => `<button type="button" data-id="${id}" class="${id === cur ? 'on' : ''}"><i>${i}</i>${t}</button>`).join('')}</section>`).join(''); };
+    pm.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) { if (!e.target.closest('.pan__i')) panel('pm', false); return; } if (b.dataset.id) { panel('pm', false); go(b.dataset.id, { cut: true }); } else if (b.dataset.m === 'c') SG.copy(); else if (b.dataset.m === 'f') full(); else if (b.dataset.m === 'r') { panel('pm', false); change(); } else panel('pm', false); });
+    const pq = $('#pq'); pq.innerHTML = `<div class="pan__b"><div class="pan__i"><h2>Questions owners ask</h2><button class="pan__x" type="button" aria-label="Close">${ic('x')}</button><div class="qs"><div class="qs__l"></div><div class="qs__a" aria-live="polite"></div></div></div></div>`; let qi = 0;
+    const list2 = () => { const now = SG.QUESTIONS[qi][3], g = [...new Set(SG.QUESTIONS.map((q) => q[3]))]; $('.qs__l', pq).innerHTML = `<div class="qs__t" role="group" aria-label="Topics">${g.map((n) => `<button type="button" data-g="${SG.QUESTIONS.findIndex((q) => q[3] === n)}" aria-pressed="${n === now}">${n}</button>`).join('')}</div>` + SG.QUESTIONS.map(([q, , s, n], i) => (n === now ? `<button type="button" data-i="${i}" aria-pressed="${i === qi}">${s || q}</button>` : '')).join(''); };
+    const say = (i) => { qi = i; const [q, a] = SG.QUESTIONS[i]; list2(); $('.qs__a', pq).innerHTML = `<h3>${q}</h3>` + a.map((p) => `<p>${p}</p>`).join(''); }; pq._open = () => say(qi);
+    pq.addEventListener('click', (e) => { const b = e.target.closest('.qs__l button'); if (b) return say(+(b.dataset.i || b.dataset.g)); if (e.target.closest('.pan__x') || !e.target.closest('.pan__i')) panel('pq', false); });
+    let t; const hot = () => { H.classList.add('hot'); clearTimeout(t); t = setTimeout(() => H.classList.remove('hot'), 2600); }; addEventListener('pointermove', hot, { passive: true }); addEventListener('pointerdown', hot, { passive: true });
+  }
+  const change = () => { SG.edit = true; go('router', { cut: true }); };
+  const full = () => (D.fullscreenElement ? D.exitFullscreen() : H.requestFullscreen && H.requestFullscreen().catch(() => {}));
+  addEventListener('keydown', (e) => {
+    if (e.ctrlKey || e.metaKey || e.altKey) return; const inp = e.target.closest && e.target.closest('input,select,textarea,[contenteditable=true]'), open = $('.pan.on'), k = e.key;
+    if (k === 'Escape') { if (open) return panel(open.id, false); if (inp) return inp.blur(); return; } if (inp && inp.dataset.num !== undefined && !inp.readOnly && (k === 'Enter' || (k === 'ArrowRight' && inp.selectionStart === inp.value.length) || (k === 'ArrowLeft' && inp.selectionEnd === 0))) { e.preventDefault(); inp.blur(); if (k !== 'Enter') k === 'ArrowRight' ? next() : back(); return; } if (inp && !(k === 'PageDown' || k === 'PageUp')) return; if (open && !/^[mqMQ]$/.test(k)) return;
+    if (k === 'ArrowRight' || k === 'PageDown' || k === 'ArrowDown') { e.preventDefault(); next(); } else if (k === 'ArrowLeft' || k === 'PageUp' || k === 'ArrowUp') { e.preventDefault(); back(); } else if ((k === ' ' || k === 'Enter') && !(e.target.closest && e.target.closest('button,a,[role=button],summary'))) { e.preventDefault(); next(); } else if (k === 'Home') go(list[0], { cut: true }); else if (k === 'End') go(list[list.length - 1], { cut: true }); else if (/^m$/i.test(k)) panel('pm'); else if (/^q$/i.test(k)) panel('pq'); else if (/^r$/i.test(k)) change(); else if (/^f$/i.test(k)) full(); else if (/^n$/i.test(k) && SG.notes) SG.notes();
+  });
+  addEventListener('pointerup', () => setTimeout(() => { const a = D.activeElement; if (a && a.matches && a.matches('input[type=range],button,a,[role=slider],[role=button]')) a.blur(); }));
+  let tp = null; addEventListener('touchstart', (e) => { const n = e.target; tp = e.touches.length === 1 && n.closest && n !== D.activeElement && !n.closest('input[type=range],select,.pan,iframe,[role=slider],[data-drag]') ? [e.touches[0].clientX, e.touches[0].clientY] : null; }, { passive: true });
+  addEventListener('touchend', (e) => { if (!tp) return; const c = e.changedTouches[0], dx = c.clientX - tp[0], dy = c.clientY - tp[1]; tp = null; if (Math.abs(dx) > 48 && Math.abs(dx) > 1.6 * Math.abs(dy)) dx < 0 ? next() : back(); }, { passive: true });
+  SG.seg = (box, x, fn, i = 0) => { const b = $$('button', box); let h = $('.seg__hl', box); if (!h) { h = D.createElement('span'); h.className = 'seg__hl'; box.prepend(h); } const put = (k) => { b.forEach((n, j) => n.setAttribute('aria-pressed', j === k)); const m = () => { h.style.width = b[k].offsetWidth + 'px'; h.style.transform = `translateX(${b[k].offsetLeft}px)`; }; m(); if (D.fonts && D.fonts.status !== 'loaded') D.fonts.ready.then(m); }; b.forEach((n, k) => { x.on(n, 'click', () => { put(k); fn(k, true); }); }); put(i); return put; };
+  SG.range = (r, x, fn) => { const p = () => { r.style.setProperty('--f', ((r.value - r.min) / (r.max - r.min)) * 100 + '%'); }; x.on(r, 'input', () => { p(); fn(+r.value); }); p(); return (v) => { r.value = v; p(); }; };
+  SG.slide = (id, def) => { SG.defs[id] = def; };
+  SG.start = () => {
+    read(); plan(); size(); chrome(); paint(); let t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(size, 60); size(); }); addEventListener('hashchange', () => { const [i, n] = location.hash.slice(1).split('.'); if (i && i !== cur && slide(i)) go(i, { s: +n || 0, cut: true }); });
+    const [i, n] = location.hash.slice(1).split('.'), first = slide(i) && (list.includes(i) || Q.has('only')) ? i : list[0]; const ok = Promise.race([Promise.all(["600 60px 'Mona X'", "400 30px 'Mona'", "600 30px 'Mona'"].map((f) => D.fonts.load(f))), new Promise((r) => setTimeout(r, 2500))]); ok.then(() => paint()); Promise.all([ok, Promise.race([prep(first), new Promise((r) => setTimeout(r, 4000))])]).then(() => { H.classList.add('up'); go(first, { s: +n || 0 }); });
+  };
+})();
+(function () {
+  const SG = window.SG, FIPS = { '01': 'AL', '02': 'AK', '04': 'AZ', '05': 'AR', '06': 'CA', '08': 'CO', '09': 'CT', 10: 'DE', 11: 'DC', 12: 'FL', 13: 'GA', 15: 'HI', 16: 'ID', 17: 'IL', 18: 'IN', 19: 'IA', 20: 'KS', 21: 'KY', 22: 'LA', 23: 'ME', 24: 'MD', 25: 'MA', 26: 'MI', 27: 'MN', 28: 'MS', 29: 'MO', 30: 'MT', 31: 'NE', 32: 'NV', 33: 'NH', 34: 'NJ', 35: 'NM', 36: 'NY', 37: 'NC', 38: 'ND', 39: 'OH', 40: 'OK', 41: 'OR', 42: 'PA', 44: 'RI', 45: 'SC', 46: 'SD', 47: 'TN', 48: 'TX', 49: 'UT', 50: 'VT', 51: 'VA', 53: 'WA', 54: 'WV', 55: 'WI', 56: 'WY' };
+  let T = null; const norm = (s) => s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/\bsaint\b/g, 'st').replace(/\bmount\b/g, 'mt').replace(/\bfort\b/g, 'ft').replace(/[-/]/g, ' ').replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim();
+  SG.towns = () => { if (!T) { T = []; for (const [st, s] of Object.entries(SG.PLACES || {})) for (const r of s.split(';')) { const a = r.split('|'); T.push({ n: a[0], st, lat: a[1] / 100, lon: a[2] / 100, p: +a[3], r: (a[4] || 20) / 10, c: a[5] === undefined ? +a[3] : +a[5], k: norm(a[0]) }); } } return T; };
+  SG.miles = (a, b) => { const r = Math.PI / 180, x = Math.sin(((b.lat - a.lat) * r) / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(((b.lon - a.lon) * r) / 2) ** 2; return 7917.5 * Math.asin(Math.sqrt(x)); };
+  const stOf = (s) => { const u = s.toUpperCase().replace(/[^A-Z]/g, ''); if (!u) return ''; if (SG.STATES[u]) return u; const l = s.toLowerCase().replace(/\./g, '').trim(); return (Object.entries(SG.STATES).find(([, v]) => v.toLowerCase().replace(/[.,]/g, '').startsWith(l)) || [''])[0]; };
+  const NICK = { nyc: 'new york|NY', 'new york city': 'new york|NY', 'the bronx': 'bronx|NY', la: 'los angeles|CA', sf: 'san francisco|CA', vegas: 'las vegas|NV', philly: 'philadelphia|PA', dc: 'washington|DC', 'st pete': 'st petersburg|FL', nola: 'new orleans|LA', okc: 'oklahoma city|OK', slc: 'salt lake city|UT', indy: 'indianapolis|IN', jax: 'jacksonville|FL' };
+  const cut = (q) => {
+    const raw = (q || '').replace(/\s+/g, ' ').trim(), i = raw.indexOf(','); let a = i < 0 ? raw : raw.slice(0, i).trim(), st = i < 0 ? '' : stOf(raw.slice(i + 1).trim()), k = norm(a);
+    if (i < 0 && !NICK[k] && !SG.towns().some((t) => t.k === k)) { const w = a.split(' '); for (const n of [3, 2, 1]) if (w.length > n) { const e = w.slice(-n).join(' ').replace(/\./g, ''), s = n === 1 && e.length < 3 ? (SG.STATES[e.toUpperCase()] ? e.toUpperCase() : '') : Object.entries(SG.STATES).find(([, v]) => v.toLowerCase().replace(/[.,]/g, '') === e.toLowerCase())?.[0] || ''; if (s) { st = s; a = w.slice(0, -n).join(' '); k = norm(a); break; } } }
+    if (NICK[k] && (!st || st === NICK[k].slice(-2))) [k, st] = NICK[k].split('|'); return [k, st, a];
+  };
+  SG.findTown = (q, n = 6) => { let [k, st] = cut(q); if (k.length < 2) return []; if (!st && / [a-z]$/.test(k) && !SG.towns().some((t) => t.k.startsWith(k))) k = k.slice(0, -2); return SG.towns().filter((t) => t.k.startsWith(k) && (!st || t.st === st)).sort((a, b) => (b.k === k) - (a.k === k) || b.p - a.p).slice(0, n); };
+  SG.town = (q) => { const [k, st] = cut(q); if (!k) return null; const get = (f) => SG.towns().filter((t) => (!st || t.st === st) && f(t.k)).sort((a, b) => b.p - a.p)[0] || null, s = k.replace(/ (township|twp|town|city|village|borough)$/, ''); return get((x) => x === k) || (s !== k && get((x) => x === s)) || get((x) => x === k + ' city' || x === k + ' township' || x === k + ' town'); };
+  SG.land = () => { const S = SG.st; return /^(NV|AZ|NM)$/.test(S.st) || (S.st === 'CA' && S.lat && S.lat < 35) ? 'dry' : 'green'; };
+  SG.setTown = (q, quiet) => { const [k, st, raw] = cut(q), S = SG.st, h = k ? SG.town(q) : null; const o = h ? { town: h.n, st: h.st, lat: h.lat, lon: h.lon, pop: h.p } : { town: raw.slice(0, 40), st, lat: null, lon: null, pop: 0 }; if (quiet) Object.assign(S, o); else SG.set(o); return h; };
+  SG.place = () => { const S = SG.st; if (S.lat !== null) return { n: S.town, st: S.st, lat: S.lat, lon: S.lon, p: S.pop, ex: false }; const a = S.st && SG.towns().filter((t) => t.st === S.st).sort((x, y) => y.p - x.p)[0], t = a || SG.towns().find((x) => x.n === 'Las Vegas' && x.st === 'NV'); return { ...t, ex: true }; };
+  SG.near = (c, r) => SG.towns().filter((t) => (t.c || (t.n === c.n && t.st === c.st)) && Math.abs(t.lat - c.lat) < r / 60 && Math.abs(t.lon - c.lon) < r / (62 * Math.cos((c.lat * Math.PI) / 180))).map((t) => ({ ...t, d: SG.miles(c, t) })).filter((t) => t.d <= r).sort((a, b) => a.d - b.d);
+  SG.inState = (st) => SG.towns().filter((t) => t.st === st).sort((a, b) => b.p - a.p);
+  SG.known = (c, r, n = 12) => { const a = SG.near(c, r), w = (t) => Math.sqrt(t.p) / Math.max(3, t.d); return [a[0], ...a.slice(1).sort((x, y) => w(y) - w(x))].filter(Boolean).slice(0, n); };
+  SG.inRing = (c, r) => SG.towns().reduce((s, t) => { if (Math.abs(t.lat - c.lat) > (r + t.r) / 60 || Math.abs(t.lon - c.lon) > (r + t.r) / (62 * Math.cos((c.lat * Math.PI) / 180))) return s; const d = SG.miles(c, t), a = t.r; if (d >= r + a) return s; if (d <= Math.abs(r - a)) return s + t.c * Math.min(1, (r * r) / (a * a)); const x = Math.acos((d * d + a * a - r * r) / (2 * d * a)), y = Math.acos((d * d + r * r - a * a) / (2 * d * r)); return s + t.c * (a * a * (x - Math.sin(2 * x) / 2) + r * r * (y - Math.sin(2 * y) / 2)) / (Math.PI * a * a); }, 0);
+  SG.sum = (a) => a.reduce((s, t) => s + (t.c === undefined ? t.p : t.c), 0);
+  SG.people = (v) => (v >= 1e6 ? (v / 1e6).toFixed(v < 1e7 ? 1 : 0).replace(/\.0$/, '') + ' million' : v >= 1e4 ? SG.n(Math.floor(v / 1000) * 1000) : SG.n(v));
+  let H = null, wantH = null;
+  SG.heads = () => {
+    const make = (s) => {
+      const la = [], lo = [], p = [], v = (i) => { const c = s.charCodeAt(i); return c - 35 - (c > 92 ? 1 : 0); }; let y = 1800, x = 0;
+      for (let i = 0; i < s.length; ) { const c = s.charCodeAt(i); if (c === 33) { y += v(i + 1); x = 0; i += 2; continue; } if (c === 32) { x += v(i + 1) * 8281 + v(i + 2) * 91 + v(i + 3); i += 4; } else { x += v(i); i++; } la.push(y / 100); lo.push(x / 100 - 180); p.push((v(i) * 91 + v(i + 1)) * 5); i += 2; }
+      return (c, n) => { const o = new Array(n + 1).fill(0), dy = (n + 1) / 68, dx = (n + 1) / (62 * Math.cos((c.lat * Math.PI) / 180)); for (let i = 0; i < la.length; i++) { if (la[i] < c.lat - dy || la[i] > c.lat + dy || Math.abs(lo[i] - c.lon) > dx) continue; const d = Math.ceil(SG.miles(c, { lat: la[i], lon: lo[i] })); if (d <= n) o[d] += p[i]; } for (let i = 1; i <= n; i++) o[i] += o[i - 1]; return o; };
+    };
+    if (H) return Promise.resolve(H); if (!wantH) wantH = new Promise((ok) => { const go = () => ok((H = make(SG.HEADS))); if (SG.HEADS) return go(); SG.headsReady = go; const s = document.createElement('script'); s.src = 'geo/people.js'; s.onerror = () => ok(null); document.head.append(s); }); return wantH;
+  };
+  let G = null, wait = null;
+  SG.geo = () => { if (G) return Promise.resolve(G); if (!wait) wait = new Promise((ok) => { const go = () => ok((G = build(SG.US))); if (SG.US) return go(); SG.usReady = go; const s = document.createElement('script'); s.src = 'geo/us.js'; s.onerror = () => ok(null); document.head.append(s); }); return wait; };
+  function build(u) {
+    const [sx, sy] = u.t.scale, [tx, ty] = u.t.translate, arcs = u.a.map((a) => { let x = 0, y = 0; const o = new Float32Array(a.length * 2); a.forEach((p, i) => { x += p[0]; y += p[1]; let lo = x * sx + tx; if (lo > 0) lo -= 360; o[i * 2] = lo; o[i * 2 + 1] = y * sy + ty; }); return o; });
+    const box = arcs.map((a) => { let b = [999, 999, -999, -999]; for (let i = 0; i < a.length; i += 2) { b[0] = Math.min(b[0], a[i]); b[1] = Math.min(b[1], a[i + 1]); b[2] = Math.max(b[2], a[i]); b[3] = Math.max(b[3], a[i + 1]); } return b; });
+    const ring = (r) => { const o = []; for (const k of r) { const a = arcs[k < 0 ? ~k : k], n = a.length / 2; for (let i = 0; i < n; i++) { const j = k < 0 ? n - 1 - i : i; if (i || !o.length) o.push([a[j * 2], a[j * 2 + 1]]); } } return o; };
+    const shape = (g) => { const polys = g[2] ? g[3] : [g[3]]; return { id: g[0], n: g[1], st: FIPS[g[0].slice(0, 2)], rings: polys.flatMap((p) => p.map(ring)) }; };
+    const inside = (rs, lo, la) => { let c = false; for (const r of rs) for (let i = 0, j = r.length - 1; i < r.length; j = i++) if (r[i][1] > la !== r[j][1] > la && lo < ((r[j][0] - r[i][0]) * (la - r[i][1])) / (r[j][1] - r[i][1]) + r[i][0]) c = !c; return c; };
+    const edge = new Set(); u.s.forEach((g) => (g[2] ? g[3].flat(2) : g[3].flat()).forEach((k) => edge.add(k < 0 ? ~k : k))); let C = null, ST = {};
+    const g = {
+      counties: () => C || (C = u.c.map(shape)), inState: (st) => g.counties().filter((c) => c.st === st), state: (st) => ST[st] || (ST[st] = shape(u.s.find((s) => FIPS[s[0]] === st))),
+      county: (p) => g.counties().find((c) => c.st === (p.st || c.st) && inside(c.rings, p.lon, p.lat)),
+      view: ({ lat, lon, miles, w, h, cx = w / 2, cy = h / 2, s }) => { s = s || Math.min(w, h) / 2 / miles; const kx = 69.17 * Math.cos((lat * Math.PI) / 180) * s, ky = 69.05 * s; return { w, h, cx, cy, s, lat, lon, at: (la, lo) => [cx + (lo - lon) * kx, cy - (la - lat) * ky], box: [lon - cx / kx, lat - (h - cy) / ky, lon + (w - cx) / kx, lat + cy / ky] }; },
+      fit: (st, w, h, pad = 60, cx = w / 2, cy = h / 2) => { const b = [999, 999, -999, -999]; g.state(st).rings.forEach((r) => r.forEach(([x, y]) => { b[0] = Math.min(b[0], x); b[1] = Math.min(b[1], y); b[2] = Math.max(b[2], x); b[3] = Math.max(b[3], y); })); const la = (b[1] + b[3]) / 2, lo = (b[0] + b[2]) / 2, W = (b[2] - b[0]) * 69.17 * Math.cos((la * Math.PI) / 180), H = (b[3] - b[1]) * 69.05; return g.view({ lat: la, lon: lo, w, h, cx, cy, s: Math.min((w - 2 * pad) / W, (h - 2 * pad) / H) }); },
+      lines: (c, v, which = 'county') => { c.beginPath(); arcs.forEach((a, i) => { if (which === 'state' ? !edge.has(i) : edge.has(i)) return; const b = box[i]; if (b[2] < v.box[0] || b[0] > v.box[2] || b[3] < v.box[1] || b[1] > v.box[3]) return; for (let k = 0; k < a.length; k += 2) { const p = v.at(a[k + 1], a[k]); k ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1]); } }); c.stroke(); },
+      path: (c, sh, v) => { c.beginPath(); sh.rings.forEach((r) => { r.forEach(([lo, la], i) => { const p = v.at(la, lo); i ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1]); }); c.closePath(); }); },
+      mid: (sh) => { let x = 0, y = 0, a = 0; sh.rings.forEach((r) => { for (let i = 0, j = r.length - 1; i < r.length; j = i++) { const f = r[j][0] * r[i][1] - r[i][0] * r[j][1]; a += f; x += (r[j][0] + r[i][0]) * f; y += (r[j][1] + r[i][1]) * f; } }); return { lon: x / (3 * a), lat: y / (3 * a) }; }
+    }; return g;
+  }
+})();
+SG.mod('road',function(SG,document,createImageBitmap,OffscreenCanvas){
+window.SG = window.SG || {};
 SG.ROAD = (() => {
   const AW = 1920, AH = 2200, TOP = 96, CELL = 8, MW = AW / CELL, MH = (AH + TOP) / CELL, MID = 957.5, STOPS = [1686, 1416, 1146], WAIT = 850, LANE = 21, CLOSE = 1.5;
   const LAMPS = [[875, 1601, 1, 0], [877, 1331, 1, 0], [879, 1061, 1, 0], [883, 835, 1, 0], [878, 736, .85, 1], [1015, 734, 1.05, 1], [987, 648, .82, 1],
@@ -2255,243 +2522,14 @@ SG.ROAD = (() => {
   };
   return R;
 })();
-window.SG = window.SG || {};
-SG.RENT = { w: 2900, s: 1.5104, win: [[73,267,343,179], [471,268,344,179], [858,269,345,179], [1264,270,351,179], [1674,270,348,179], [2085,271,348,179], [2494,272,349,179], [72,500,343,182], [470,500,345,181], [857,500,346,181], [1264,499,351,182], [1674,499,348,182], [2085,499,349,181], [2495,499,349,181], [71,732,343,179], [469,732,345,179], [857,732,345,179], [1264,731,351,179], [1674,731,348,179], [2085,731,349,179], [2495,731,349,179], [70,962,343,178], [469,962,344,178], [856,962,345,177], [1263,961,351,178], [1674,961,348,178], [2086,961,348,178], [2496,961,349,178], [69,1192,343,177], [468,1192,344,177], [855,1191,346,177], [1263,1191,351,177], [1675,1191,347,177], [2086,1191,348,177], [2497,1191,348,177], [68,1419,343,178], [467,1419,345,177], [855,1419,345,177], [1263,1419,351,177], [1675,1419,348,177], [2086,1419,348,177], [2497,1419,349,177], [67,1646,343,176], [466,1646,345,176], [854,1646,345,176], [1263,1646,351,175], [1675,1645,348,176], [2086,1645,349,176], [2498,1645,349,176]] };
-window.SG = window.SG || {};
-SG.REVIEWS = {
-  jack: { name: 'Jack C.', fs: 150, rs: 84, big: ['I don’t think there’s a', 'better or more honest group', 'you could work with.'], rest: 'Highly recommended!!', key: 'more honest' },
-  alan: { name: 'Alan K.', fs: 140.8, rs: 47.8, big: ['I managed to stay afloat', 'during covid because of', 'where I was ranked on google.'], rest: 'And for no other reason than that. I’m so thankful I signed up last summer. Thank you!', key: 'ranked on google.' },
-  steven: { name: 'Steven M.', fs: 136.4, rs: 0, big: ['My organic traffic had such', 'significant increases, I was able', 'to cut my pay-per-click spend', 'down to pennies on the dollar.'], rest: '', key: 'pennies on the dollar.' },
-  alvin: { name: 'Alvin L.', fs: 159, rs: 52.1, big: ['Super team! Great quality', 'work, fast communications', 'and always available.'], rest: 'Quite an extensive service offering with their marketing. Highly recommended!', key: 'always available.' },
-  leif: { name: 'Leif F.', fs: 157.8, rs: 46.7, big: ['I highly recommend First', 'Page SEO Guarantee. They', 'kick butt at what they do'], rest: 'and have so many years of experience guiding business owners like myself. Try them out!', key: 'kick butt' },
-};
-SG.REVIEW_ORDER = { store: ['jack', 'alan', 'alvin', 'steven', 'leif'], home: ['steven', 'leif', 'jack', 'alan', 'alvin'], lead: ['steven', 'jack', 'alvin', 'alan', 'leif'] };
-SG.REVIEW_SKIP = { homecare: ['alan'], estate: ['alan'] };
-window.SG = window.SG || {};
-SG.SITES = {
-  run: { store: ['popojito', 'hummus', 'ikia'], home: ['natchitoches', 'faa', 'lumen'], lead: ['southwest', 'allamerican', 'lumen'] },
-  by: Object.fromEntries([...['orthodontists', 'chiropractors', 'vets', 'medspas'].map((t) => [t, ['ikia', 'natchitoches', 'popojito']]), ...['autorepair', 'wraps', 'bodyshops', 'tires'].map((t) => [t, ['ikia', 'popojito', 'faa']]), ...['immigration', 'estate'].map((t) => [t, ['allamerican', 'southwest', 'lumen']])]),
-  popojito: { name: 'Popojito', kind: 'restaurant', live: 0, len: 5400 },
-  hummus: { name: 'Hummus Bowls & Wraps', kind: 'restaurant', live: 1, len: 3277 },
-  ikia: { name: 'iCare Clinic', kind: 'eye care', live: 0, len: 5400 },
-  lumen: { name: 'Lumen & Forge', kind: 'event technology', live: 1, len: 5400 },
-  faa: { name: 'Fast Affordable Air', kind: 'AC repair', live: 1, len: 5400 },
-  natchitoches: { name: 'Family Eye Care', kind: 'eye doctors', live: 0, len: 4640 },
-  allamerican: { name: 'All American Law', kind: 'family law', live: 1, len: 5200 },
-  southwest: { name: 'Southwest Injury Law', kind: 'injury law', live: 1, len: 5400 }
-};
-(function () {
-  const W = window, D = document, H = D.documentElement, SG = (W.SG = W.SG || {});
-  const $ = (s, r = D) => r.querySelector(s), $$ = (s, r = D) => [...r.querySelectorAll(s)], clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
-  const Q = new URLSearchParams(location.search), STILL = Q.has('still') || matchMedia('(prefers-reduced-motion:reduce)').matches;
-  const E = { out: (t) => 1 - (1 - t) ** 3, io: (t) => t * t * (3 - 2 * t), lin: (t) => t, back: (t) => 1 + 2.7 * (t - 1) ** 3 + 1.7 * (t - 1) ** 2 };
-  Object.assign(SG, { $, $$, clamp, E, STILL, defs: {}, frames: {} });
-  if (STILL) H.classList.add('still');
-  const blank = () => ({ route: '', trade: '', q: '', svc: '', biz: '', town: '', st: '', lat: null, lon: null, pop: 0, site: '', fresh: '', check: {}, worth: { v: '', n: 3 }, deal: { price: '', deposit: '' }, start: '', onb: '' });
-  const S = (SG.st = blank()), SHORT = { r: 'route', t: 'trade', q: 'q', s: 'svc', b: 'biz', w: 'site', f: 'fresh', d: 'start' };
-  const NAMES = { AL: 'Alabama', AK: 'Alaska', AZ: 'Arizona', AR: 'Arkansas', CA: 'California', CO: 'Colorado', CT: 'Connecticut', DE: 'Delaware', DC: 'Washington, D.C.', FL: 'Florida', GA: 'Georgia', HI: 'Hawaii', ID: 'Idaho', IL: 'Illinois', IN: 'Indiana', IA: 'Iowa', KS: 'Kansas', KY: 'Kentucky', LA: 'Louisiana', ME: 'Maine', MD: 'Maryland', MA: 'Massachusetts', MI: 'Michigan', MN: 'Minnesota', MS: 'Mississippi', MO: 'Missouri', MT: 'Montana', NE: 'Nebraska', NV: 'Nevada', NH: 'New Hampshire', NJ: 'New Jersey', NM: 'New Mexico', NY: 'New York', NC: 'North Carolina', ND: 'North Dakota', OH: 'Ohio', OK: 'Oklahoma', OR: 'Oregon', PA: 'Pennsylvania', RI: 'Rhode Island', SC: 'South Carolina', SD: 'South Dakota', TN: 'Tennessee', TX: 'Texas', UT: 'Utah', VT: 'Vermont', VA: 'Virginia', WA: 'Washington', WV: 'West Virginia', WI: 'Wisconsin', WY: 'Wyoming' };
-  SG.STATES = NAMES;
-  const nodash = (s) => String(s || '').replace(/\s*[\u2013\u2014]\s*/g, ', ').replace(/\s+/g, ' ').trim();
-  function read() {
-    for (const [k, f] of Object.entries(SHORT)) if (Q.has(k)) S[f] = nodash(Q.get(k)).slice(0, 160);
-    for (const f of ['site', 'fresh']) if (!SG.url(S[f])) S[f] = '';
-    if (!SG.ROUTES[S.route]) S.route = ''; if (S.trade && S.trade !== 'other' && !SG.TRADES[S.trade]) S.trade = '';
-    if (S.trade && S.trade !== 'other' && !S.route) S.route = SG.TRADES[S.trade].route;
-    if (Q.has('c')) SG.setTown(Q.get('c'), 1);
-    own(); try { const k = JSON.parse(sessionStorage.sgdeck || '{}'); if ((k.who || '') === who()) for (const f of ['check', 'worth', 'deal', 'onb']) if (k[f]) S[f] = k[f]; } catch {}
-  }
-  const who = () => S.biz.toLowerCase().replace(/[^a-z0-9]/g, ''), own = () => { const b = blank(); for (const f of ['check', 'worth', 'deal', 'onb']) S[f] = b[f]; S.worth.n = SG.trade().n0 || 3; };
-  const link = (deal) => { const p = new URLSearchParams(); if (deal) for (const [k] of Q) if (!(k in SHORT) && k !== 'c') p.set(k, Q.get(k)); for (const [k, f] of Object.entries(SHORT)) if (S[f]) p.set(k, S[f]); if (S.town) p.set('c', S.st ? `${S.town}, ${S.st}` : S.town); const s = p.toString().replace(/%2C/g, ','); return s ? '?' + s : ''; };
-  const keep = () => { try { sessionStorage.sgdeck = JSON.stringify({ who: who(), check: S.check, worth: S.worth, deal: S.deal, onb: S.onb }); } catch {} };
-  const mark = () => { keep(); const u = location.pathname + link(1) + '#' + (cur || '') + (step ? '.' + step : ''); try { history.replaceState(null, '', u); } catch { try { location.replace('#' + (cur || '')); } catch {} } };
-  SG.set = (o) => {
-    if ('biz' in o && S.biz && nodash(o.biz).toLowerCase().replace(/[^a-z0-9]/g, '') !== who()) { own(); S.start = ''; }
-    for (const f of ['site', 'fresh']) if (f in o && !SG.url(o[f])) o = { ...o, [f]: '' };
-    const was = S.trade; for (const [k, v] of Object.entries(o)) if (v && typeof v === 'object' && !Array.isArray(v) && S[k] && typeof S[k] === 'object') Object.assign(S[k], v); else S[k] = typeof v === 'string' && k !== 'site' && k !== 'fresh' ? nodash(v) : v; if ('trade' in o && S.trade !== was && !S.worth.v) S.worth.n = SG.trade().n0 || 3; if ('route' in o || 'trade' in o) plan(); paint(); mark();
-    if (cur) { const el = slide(cur), d = SG.defs[cur]; $$('[data-fx]', el).forEach((h) => { if (/data-t=/.test(h._src || '')) split(h); }); fill(el); d && d.data && d.data(el, S, live[live.length - 1]); } };
-  SG.reset = () => { Object.assign(S, blank()); try { delete sessionStorage.sgdeck; } catch {} plan(); paint(); mark(); };
-  const up1 = (s) => s.charAt(0).toUpperCase() + s.slice(1), low1 = (s) => (/^[A-Z][a-z]/.test(s) ? s.charAt(0).toLowerCase() + s.slice(1) : s), and = (l) => (l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + ' and ' + l[l.length - 1]);
-  SG.base = (q) => { let b = (q || '').replace(/\b(near me|nearby|close to me|open now)\b/gi, '').replace(/^\s*(the )?best\s+/i, '').replace(/\s+/g, ' ').trim(); if (S.town) b = b.replace(new RegExp('\\s+(in )?' + S.town.replace(/[^\w ]/g, '.') + '(,? ?' + (S.st || '\\w\\w') + ')?$', 'i'), ''); return b.trim(); };
-  SG.trade = () => {
-    let t = S.trade === 'other' || !S.trade ? null : SG.TRADES[S.trade];
-    if (!t && S.trade === 'other') {
-      const o = SG.OTHER[S.route || 'store'], at = S.town ? 'in {town}' : S.route === 'lead' && S.st ? 'in {state}' : 'near me', b = SG.base(S.q), l = S.svc.split(',').map((x) => up1(x.trim())).filter(Boolean).slice(0, 6); t = { ...o, typed: l.length };
-      if (S.q) t.q = [S.q, b + (S.town ? ' ' + S.town.toLowerCase() : ' cost')]; if (l.length) t.svc = l;
-      if (b || l.length) t.ask = b ? `Best ${low1(b)} ${at}?` : `Who offers ${low1(l[0])} ${at}?`; if (l.length) t.ans = `offers ${and(l.slice(0, 3).map(low1))} in ${S.route === 'lead' && !S.town ? '{state}' : '{town}'}.`;
-    }
-    return t || SG.TRADES[{ store: 'orthodontists', home: 'tree', lead: 'business' }[S.route] || 'orthodontists'];
-  };
-  SG.route = () => S.route || 'store';
-  SG.t = (key) => {
-    if (key.includes('{')) return key.replace(/\{([\w|]+)\}/g, (m, k) => SG.t(k));
-    const t = SG.trade(), town = S.town || 'your town', state = NAMES[S.st] || 'your state', area = SG.route() === 'lead' ? state : town;
-    switch (key) {
-      case 'biz': return S.biz || 'Your business'; case 'bizyou': return S.biz || 'you'; case 'bizlow': return S.biz || 'your business';
-      case 'town': return town; case 'townst': return S.town ? (S.st ? `${S.town}, ${S.st}` : S.town) : 'your town'; case 'state': return state; case 'area': return area;
-      case 'one': case 'a': case 'many': case 'cust': case 'cust1': case 'unit': case 'why': return t[key]; case 'two': return t.two || 'places'; case 'units': return { patient: 'patients', client: 'clients', customer: 'customers', guest: 'guests', job: 'jobs', family: 'families', case: 'cases' }[t.unit];
-      case 'Many': return t.many[0].toUpperCase() + t.many.slice(1); case 'trade': return t.short || t.name; case 'q1': return t.q[0]; case 'q2': return t.q[1];
-      case 'qtown': return t.q[0].replace(/ near me.*$/i, '') + (S.town ? ' ' + S.town.toLowerCase() : ' near me'); case 'ask': return (/\{town\}/.test(t.ask) && !S.town) || (/\{state\}/.test(t.ask) && !NAMES[S.st]) ? t.ask.replace(/ in \{(town|state)\}/, '') : SG.t(t.ask); case 'ans': return SG.t(t.ans);
-      case 'lead': return t.leadSay || SG.LEADAVG.leadSay; case 'leadnote': return t.leadSay ? t.leadNote || '' : SG.LEADAVG.leadNote; case 'site': return host(SG.url(S.site)) || 'yourwebsite.com';
-      default: return '';
-    }
-  };
-  const host = (u) => { try { return new URL(/^https?:/i.test(u) ? u : 'https://' + u).hostname.replace(/^www\./, ''); } catch { return ''; } };
-  SG.url = (u) => { u = (u || '').trim(); if (!u) return ''; try { const x = new URL(/^https?:/i.test(u) ? u : 'https://' + u); return /^https?:$/.test(x.protocol) && x.hostname.includes('.') ? x.href : ''; } catch { return ''; } };
-  SG.num = (s) => { let v = String(s || '').toLowerCase().replace(/[^\d.,k]/g, ''); const k = /\dk/.test(v); v = v.replace(/k/g, ''); if (/\.\d{3},\d{1,2}$/.test(v)) v = v.replace(/\./g, '').replace(',', '.'); else v = v.replace(/,/g, ''); if (/\.\d*\./.test(v) || (!k && /\.\d{3}$/.test(v))) v = v.replace(/\./g, ''); return Math.min(1e9, (parseFloat(v) || 0) * (k ? 1000 : 1)); };
-  SG.n = (v) => Math.round(v).toLocaleString('en-US'); SG.money = (v) => '$' + Math.round(v).toLocaleString('en-US'); SG.host = host;
-  SG.iso = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; SG.plus = (iso, n) => { const [y, m, d] = iso.split('-').map(Number); return SG.iso(new Date(y, m - 1, d + n)); }; SG.day = (iso, week) => { const [y, m, d] = iso.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('en-US', week ? { weekday: 'long', month: 'long', day: 'numeric' } : { month: 'long', day: 'numeric', year: 'numeric' }); };
-  SG.startDay = () => { if (/^\d{4}-\d\d-\d\d$/.test(S.start)) return S.start; const d = new Date(); d.setDate(d.getDate() + 28); while (d.getDay() !== 1) d.setDate(d.getDate() + 1); return SG.iso(d); };
-  SG.look = (k) => { const t = SG.trade(), e = encodeURIComponent, near = S.town ? `${t.q[0].replace(/ near me.*$/i, '')} ${S.town}${S.st ? ' ' + S.st : ''}` : t.q[0]; return { google: 'https://www.google.com/search?q=' + e(near), maps: 'https://www.google.com/maps/search/' + e(near), ai: 'https://chatgpt.com/?q=' + e(SG.t('ask')), gai: 'https://www.google.com/search?q=' + e(SG.t('ask')), speed: S.site ? 'https://pagespeed.web.dev/analysis?url=' + e(SG.url(S.site)) : 'https://pagespeed.web.dev/', trends: `https://trends.google.com/trends/explore?date=today%205-y&geo=US${S.st ? '-' + S.st : ''}&q=` + e(t.q[0].replace(/ near me.*$/i, '')) }[k]; };
-  let list = [], cur = null, step = 0, live = [], busy = null; const slide = (id) => D.getElementById('s-' + id);
-  const plan = () => { const have = (id) => slide(id); list = (SG.ROUTES[SG.route()].run).filter(have); if (Q.has('only')) list = Q.get('only').split(',').filter(have); H.dataset.route = SG.route(); };
-  SG.list = () => list.slice(); SG.now = () => ({ id: cur, step, steps: steps(cur) });
-  const steps = (id) => { const d = SG.defs[id]; const n = d && d.steps; return typeof n === 'function' ? n(S) : n || 0; };
-  function clock(el) {
-    const pend = new Set(); const x = {
-      el, fast: STILL, dead: false, $: (s) => $(s, el), $$: (s) => $$(s, el),
-      wait: (ms) => new Promise((r) => { if (x.dead) return; if (x.fast) return r(); const o = { go() { pend.delete(o); clearTimeout(t); if (!x.dead) r(); } }, t = setTimeout(() => o.go(), ms); pend.add(o); }),
-      raf: (fn) => { if (STILL) { fn(1e9, 0); return () => {}; } let on = true, t0 = 0, last = 0; const f = (t) => { if (x.dead || !on) return; if (!t0) t0 = last = t; if (fn(t - t0, t - last) === false) { on = false; return; } last = t; requestAnimationFrame(f); }; requestAnimationFrame(f); return () => { on = false; }; },
-      tween: (ms, fn, ease = E.out) => new Promise((r) => { if (x.dead) return; if (x.fast || !ms) { fn(ease(1), 1); return r(); } let done = false; const end = () => { if (done) return; done = true; pend.delete(o); if (!x.dead) { fn(ease(1), 1); r(); } }, o = { go: end }; pend.add(o); x.raf((t) => { if (done) return false; const p = clamp(t / ms); fn(ease(p), p); if (p >= 1) { end(); return false; } }); }),
-      on: (t, ev, fn, o) => { t.addEventListener(ev, fn, o); offs.push(() => t.removeEventListener(ev, fn, o)); },
-      type: async (n, text, ms = 46) => { n.classList.add('type'); n.classList.remove('done'); if (x.fast) n.textContent = text; else for (let i = 1; i <= text.length; i++) { n.textContent = text.slice(0, i); if (x.fast) { n.textContent = text; break; } await x.wait(ms); } n.classList.add('done'); },
-      num: (n, to, { from = 0, ms = 900, f = SG.n } = {}) => x.tween(ms, (p) => { n.textContent = f(from + (to - from) * p); }),
-      each: async (a, fn, gap = 80) => { for (let i = 0; i < a.length; i++) { fn(a[i], i); await x.wait(gap); } },
-      hurry: () => { x.fast = true; [...pend].forEach((o) => o.go()); }, stop: () => { x.dead = true; pend.clear(); offs.forEach((f) => f()); }
-    }, offs = []; return x;
-  }
-  const fill = (SG.fill = (r) => { $$('[data-t]', r).forEach((n) => { if (n.closest('[data-fx]') && n.closest('[data-fx]')._w) return; const v = SG.t(n.dataset.t); if (n.textContent !== v) n.textContent = v; }); $$('[data-look]', r).forEach((a) => { a.href = SG.look(a.dataset.look); a.target = '_blank'; a.rel = 'noopener'; }); });
-  function split(h) {
-    if (h._src === undefined) h._src = h.innerHTML; else h.innerHTML = h._src; h._w = 0; $$('[data-t]', h).forEach((n) => { n.textContent = SG.t(n.dataset.t); }); let i = 0; const flat = D.createElement('div'); flat.innerHTML = h.innerHTML.replace(/<br[^>]*>/gi, ' '); const label = flat.textContent.replace(/\s+/g, ' ').trim();
-    const go = (n) => { for (const c of [...n.childNodes]) { if (c.nodeType === 3) { const f = D.createDocumentFragment(); for (const p of c.data.split(/([ \t\r\n]+)/)) { if (!p) continue; if (/^[ \t\r\n]+$/.test(p)) { f.append(' '); continue; } const w = D.createElement('span'), s = D.createElement('span'); w.className = 'w'; s.textContent = p; s.style.setProperty('--i', Math.min(i++, 12)); w.append(s); f.append(w); } c.replaceWith(f); } else if (c.nodeType === 1 && c.tagName !== 'BR') go(c); } };
-    go(h); h._w = 1; const a = $$('.w>span', h); a.forEach((s, k) => s.style.setProperty('--s', k < a.length / 2 ? -1 : 1)); h.setAttribute('aria-label', label);
-  }
-  const shrink = (n, min, ok) => { n.style.fontSize = ''; if (ok()) return; let hi = parseFloat(getComputedStyle(n).fontSize), lo = min; const at = (z) => { n.style.fontSize = z + 'px'; return ok(); }; while (hi - lo > .5) { const m = (lo + hi) / 2; if (at(m)) lo = m; else hi = m; } at(Math.floor(lo * 2) / 2); };
-  SG.fit = (n, min = 18) => shrink(n, min, () => n.scrollWidth <= n.clientWidth + 1);
-  SG.fitBox = (n, min = 18) => shrink(n, min, () => n.scrollHeight <= n.clientHeight + 1 && n.scrollWidth <= n.clientWidth + 1);
-  const load = (SG.load = (src) => new Promise((ok, no) => { const i = new Image(); i.decoding = 'async'; i.onload = () => ok(i); i.onerror = () => no(new Error('no picture ' + src)); i.src = src; }));
-  const prep = (id) => { const el = slide(id); if (!el) return Promise.resolve(); if (!el._prep) { $$('[data-src]', el).forEach((n) => { n.src = n.dataset.src; n.removeAttribute('data-src'); }); el._prep = Promise.all($$('img[src]', el).map((n) => (n.complete ? 0 : new Promise((r) => { n.addEventListener('load', r, { once: true }); n.addEventListener('error', r, { once: true }); })))).then(() => { const d = SG.defs[id]; return d && d.prep && d.prep(el); }); } return el._prep; };
-  SG.film = (key, n, url) => { if (SG.frames[key]) return SG.frames[key]; const im = new Array(n), ord = [0, n - 1]; for (const s of [16, 8, 4, 2, 1]) for (let i = 0; i < n; i += s) if (!ord.includes(i)) ord.push(i); let left = n, done; const o = { im, n, all: new Promise((r) => (done = r)), at: (x) => { const a = Math.floor(x), b = Math.ceil(x); if (im[a] && im[b]) return [im[a], im[b], x - a]; let best = null, d = 1e9; for (let i = 0; i < n; i++) if (im[i] && Math.abs(i - x) < d) { d = Math.abs(i - x); best = im[i]; } return best ? [best, null, 0] : null; } }; const next = () => { const i = ord.shift(); if (i === undefined) return; load(url(i)).then((m) => { im[i] = m; }).catch(() => {}).finally(() => { if (!--left) done(); next(); }); }; for (let k = 0; k < 6; k++) next(); return (SG.frames[key] = o); };
-  SG.canvas = (cv, w = 1920, h = 1080) => { const q = Math.min(2, Math.max(.5, (cv.closest('.cv') ? VK.ck : VK.k) * (devicePixelRatio || 1))), W2 = Math.round(w * q), H2 = Math.round(h * q); if (cv.width !== W2 || cv.height !== H2) { cv.width = W2; cv.height = H2; } const c = cv.getContext('2d'); c.setTransform(q, 0, 0, q, 0, 0); return [c, w, h, q]; };
-  const arrive = (el, x, n) => { $$('[data-fx],[data-in],[data-at]', el).forEach((e) => { const at = +(e.dataset.at || 0), un = e.dataset.until === undefined ? 1e9 : +e.dataset.until, on = n >= at && n < un; e.classList.toggle('on', on); e.classList.toggle('in', on); }); el.dataset.step = n; };
-  let kicked = true;
-  async function go(id, { s = 0, dir = 1, cut = false } = {}) {
-    if (!slide(id)) return; if (id === cur) return setStep(s === 'last' ? steps(id) : s); const a = cur && slide(cur), b = slide(id), d = SG.defs[id] || {}; if (busy) busy(); live.forEach((x) => x.stop()); live = []; const from = SG.defs[cur]; if (a && from && from.leave) try { from.leave(a); } catch (e) { console.error(e); }
-    const prev = cur; cur = id; step = s === 'last' ? steps(id) : clamp(s, 0, steps(id)); prep(id); b.classList.remove('warm'); b.classList.add('cut'); $$('[data-fx]', b).forEach(split); fill(b); $$('[data-fx],[data-in],[data-at]', b).forEach((e) => e.classList.remove('in', 'on')); b.dataset.step = 0;
-    const x = clock(b); live.push(x); x.dir = dir; x.from = prev; const quick = dir < 0 || cut || STILL; if (quick) x.fast = true; kicked = quick;
-    b.classList.add('on'); b.style.zIndex = 2; if (a) a.style.zIndex = 1; hud(); mark(); void b.offsetWidth;
-    if (d.data) try { d.data(b, S, x); } catch (e) { console.error(e); } if (d.before) try { d.before(b, x); } catch (e) { console.error(e); } if (!quick) { void b.offsetWidth; b.classList.remove('cut'); }
-    const tone = b.dataset.tone, how = b.dataset.by || (tone === 'light' || tone === 'gold' ? 'sheet' : 'fade'); let an = [];
-    if (a && !STILL && !cut) { const o = { duration: how === 'none' ? 1 : 720, easing: 'cubic-bezier(.2,.8,.2,1)' }; if (dir < 0) an = [b.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 320, easing: 'ease' })]; else if (how === 'sheet') an = [b.animate([{ transform: 'translateY(100%)', borderRadius: '70px 70px 0 0' }, { transform: 'none', borderRadius: '0' }], o), a.animate([{ transform: 'none', filter: 'brightness(1)' }, { transform: 'scale(.94)', filter: 'brightness(.45)' }], o)]; else if (how === 'fade') an = [b.animate([{ opacity: 0, transform: 'scale(1.05)' }, { opacity: 1, transform: 'none' }], o)]; }
-    const end = () => { if (busy !== end) return; busy = null; an.forEach((m) => m.finish()); if (a && a !== slide(cur)) { a.classList.remove('on'); a.style.zIndex = ''; } }; busy = end; Promise.all(an.map((m) => m.finished)).then(end, end); if (!an.length) end();
-    const kick = async () => { if (x.dead) return; kicked = true; const n = step, late = n > 0 && !quick; if (late) x.fast = true; arrive(b, x, n); if (quick) requestAnimationFrame(() => requestAnimationFrame(() => b.classList.remove('cut'))); try { const p = d.enter && d.enter(b, x, n); if (n && d.step) { if (late) await Promise.race([p, new Promise((r) => setTimeout(r, 90))]); for (let i = 1; i <= n; i++) { if (late && i === n) x.fast = false; await d.step(b, x, i, 1); } } await p; } catch (e) { console.error(e); } if (!STILL) x.fast = false; settle(id, step); };
-    if (quick) kick(); else { await new Promise((r) => setTimeout(r, how === 'sheet' ? 260 : 160)); kick(); }
-    const i = list.indexOf(id); setTimeout(() => { if (id === cur) [1, 2].forEach((k) => list[i + k] && prep(list[i + k])); }, 5000);
-  }
-  let handOn = -9e9; ['input', 'keydown', 'pointerdown', 'pointermove'].forEach((k) => addEventListener(k, (e) => { if (k === 'pointermove' ? e.buttons : k !== 'keydown' || e.target.closest?.('input,select')) handOn = performance.now(); }, { capture: true, passive: true }));
-  let settled = null; const settle = (id, n) => { prep(id).then(() => { if (id === cur) { H.dataset.ready = id + '.' + n; settled && settled(); const calm = () => { if (id !== cur) return; if (performance.now() - handOn < 1100) return setTimeout(calm, 350); const nx = list.indexOf(id) + 1; warm(list[nx]).then(() => id === cur && list[nx + 1] && prep(list[nx + 1])); if (id === 'cover' || id === 'router') ahead(); }; setTimeout(calm, 600); } }); };
-  const warm = (id) => { const el = slide(id); if (!el || el._warm || STILL) return Promise.resolve(); el._warm = 1; return prep(id).then(() => new Promise((r) => { if (id === cur) return r(); el.classList.add('warm'); let n = 4; const f = () => { if (n-- && id !== cur) return requestAnimationFrame(f); el.classList.remove('warm'); r(); }; requestAnimationFrame(f); })); };
-  let typed = 0, walking = 0; addEventListener('input', () => { typed = performance.now(); }, true);
-  const ahead = async () => { if (walking || STILL || Q.has('only')) return; walking = 1; for (let k = 0; k < list.length + 9; k++) { const id = list.find((i) => slide(i) && !slide(i)._warm && i !== cur); if (!id || !/^(cover|router)$/.test(cur)) break; while (performance.now() - typed < 900 || D.hidden) await new Promise((r) => setTimeout(r, 300)); await Promise.race([warm(id).catch(() => {}), new Promise((r) => setTimeout(r, 9000))]); await new Promise((r) => setTimeout(r, 420)); } walking = 0; };
-  async function setStep(n) { n = clamp(+n || 0, 0, steps(cur)); if (n === step) return; if (!kicked) { step = n; hud(); mark(); return; } const b = slide(cur), d = SG.defs[cur] || {}, back = n < step; live.forEach((x) => x.hurry()); const x = clock(b); live.push(x); x.dir = back ? -1 : 1; if (back) x.fast = true; step = n; arrive(b, x, n); hud(); mark(); if (d.step) try { await d.step(b, x, n, x.dir); } catch (e) { console.error(e); } if (!STILL) x.fast = false; settle(cur, n); }
-  const next = (SG.next = () => { const d = SG.defs[cur]; if (d && d.next && d.next(slide(cur), S) === false) return; if (step < steps(cur)) return setStep(step + 1); const i = list.indexOf(cur); if (i < list.length - 1) return go(list[i + 1]); });
-  const back = (SG.back = () => { const d = SG.defs[cur]; if (d && d.back && d.back(slide(cur), S) === false) return; if (step > 0) return setStep(step - 1); const i = list.indexOf(cur); if (i > 0) return go(list[i - 1], { s: 'last', dir: -1 }); });
-  SG.ink = (v) => { const b = slide(cur); b.dataset.ink = v; hud(); }; SG.go = (id, o) => go(id, o); SG.step = (n) => setStep(n);
-  const ic = (SG.ic = (n) => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-${n}"/></svg>`);
-  const VK = (SG.view = { k: 1, ck: 1 }); const size = () => { const w = innerWidth, h = innerHeight, k = Math.min(w / 1920, h / 1080), ck = Math.max(w / 1920, h / 1080); VK.k = k; VK.ck = ck; H.style.setProperty('--k', k); H.style.setProperty('--ck', ck); H.style.setProperty('--bx', Math.max(0, (w / k - 1920) / 2) + 'px'); H.style.setProperty('--by', Math.max(0, (h / k - 1080) / 2) + 'px'); VK.bx = Math.max(0, (w / k - 1920) / 2); VK.by = Math.max(0, (h / k - 1080) / 2); if (cur) { const d = SG.defs[cur]; d && d.size && d.size(slide(cur), live[live.length - 1]); } };
-  let hd; const hud = () => { if (!hd) return; const b = slide(cur), t = b.dataset.tone, i = list.indexOf(cur); hd.dataset.ink = b.dataset.ink || (t === 'light' || t === 'gold' ? 1 : 0); hd.dataset.off = { off: 1, logo: 2 }[b.dataset.hud] || 0; $('.nav span', hd).textContent = `${i + 1} / ${list.length}`; $('.bar', hd).style.setProperty('--p', (i + (steps(cur) ? step / (steps(cur) + 1) : 0)) / Math.max(1, list.length - 1)); };
-  const paint = () => { H.dataset.land = SG.land ? SG.land() : 'green'; if (!hd) return; const w = $('.who', hd), a = [S.biz, S.town ? SG.t('townst') : ''].filter(Boolean); w.hidden = !S.route; const s = $('span', w); s.textContent = a.length ? a.join(' · ') : SG.ROUTES[SG.route()].name; if (S.biz && s.scrollWidth > s.clientWidth + 1) s.textContent = S.biz; };
-  const panel = (id, on) => { const p = D.getElementById(id); $$('.pan').forEach((q) => { if (q !== p) q.classList.remove('on'), (q.inert = true); }); const v = on === undefined ? !p.classList.contains('on') : on; p.classList.toggle('on', v); p.inert = !v; if (v) (p._open && p._open(), $('.pan__x', p).focus({ preventScroll: true })); }; SG.panel = panel;
-  SG.toast = (t) => { const n = $('.toast'); n.textContent = t; n.classList.add('on'); clearTimeout(n._t); n._t = setTimeout(() => n.classList.remove('on'), 2200); };
-  SG.copy = async () => { const u = location.origin === 'null' || location.protocol === 'file:' ? location.href.split(/[?#]/)[0] + link() : location.origin + location.pathname + link(); try { await navigator.clipboard.writeText(u); SG.toast('Link copied'); } catch { const a = D.createElement('textarea'); a.value = u; D.body.append(a); a.select(); try { D.execCommand('copy'); SG.toast('Link copied'); } catch { SG.toast('Copy the address from the bar above'); } a.remove(); } return u; };
-  function chrome() {
-    hd = $('#hud'); hd.innerHTML = `<a class="hd" href="https://seoguarantee.com/" target="_blank" rel="noopener" aria-label="SEO Guarantee"><img class="lw" src="a/logo/seo-guarantee-horizontal-white.svg" alt=""><img class="lk" src="a/logo/seo-guarantee-horizontal-black.svg" alt=""></a><button class="who" type="button" title="Change the business (R)">${ic('spark')}<span></span></button><div class="nav"><button type="button" data-n="q" aria-label="Questions" title="Questions (Q)">${ic('question')}</button><button type="button" data-n="m" aria-label="All slides" title="All slides (M)">${ic('grid')}</button><button type="button" data-n="b" aria-label="Back">${ic('left')}</button><span></span><button type="button" data-n="n" aria-label="Next">${ic('right')}</button></div><div class="bar"><i></i></div>`;
-    $('.who', hd).onclick = () => change(); $('.nav', hd).onclick = (e) => { const b = e.target.closest('button'); if (!b) return; ({ q: () => panel('pq'), m: () => panel('pm'), b: back, n: next })[b.dataset.n](); b.blur(); };
-    $('#pm').innerHTML = `<div class="pan__b"><div class="pan__i"><h2>All slides</h2><button class="pan__x" type="button" aria-label="Close">${ic('x')}</button><div class="mn"></div><div class="mn__f"><button class="btn btn--go btn--s" type="button" data-m="r">${ic('spark')}Change the business</button><button class="btn btn--ln btn--s" type="button" data-m="c">${ic('link')}Copy this link</button><button class="btn btn--ln btn--s" type="button" data-m="f">${ic('expand')}Full screen</button></div></div></div>`;
-    const pm = $('#pm'); pm._open = () => { const g = []; list.forEach((id, i) => { const el = slide(id), n = el.dataset.group || ''; if (!g.length || g[g.length - 1][0] !== n) g.push([n, []]); g[g.length - 1][1].push([id, el.dataset.title, i + 1]); }); $('.mn', pm).innerHTML = g.map(([n, a]) => `<section><h3>${n}</h3>${a.map(([id, t, i]) => `<button type="button" data-id="${id}" class="${id === cur ? 'on' : ''}"><i>${i}</i>${t}</button>`).join('')}</section>`).join(''); };
-    pm.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) { if (!e.target.closest('.pan__i')) panel('pm', false); return; } if (b.dataset.id) { panel('pm', false); go(b.dataset.id, { cut: true }); } else if (b.dataset.m === 'c') SG.copy(); else if (b.dataset.m === 'f') full(); else if (b.dataset.m === 'r') { panel('pm', false); change(); } else panel('pm', false); });
-    const pq = $('#pq'); pq.innerHTML = `<div class="pan__b"><div class="pan__i"><h2>Questions owners ask</h2><button class="pan__x" type="button" aria-label="Close">${ic('x')}</button><div class="qs"><div class="qs__l"></div><div class="qs__a" aria-live="polite"></div></div></div></div>`; let qi = 0;
-    const list2 = () => { const now = SG.QUESTIONS[qi][3], g = [...new Set(SG.QUESTIONS.map((q) => q[3]))]; $('.qs__l', pq).innerHTML = `<div class="qs__t" role="group" aria-label="Topics">${g.map((n) => `<button type="button" data-g="${SG.QUESTIONS.findIndex((q) => q[3] === n)}" aria-pressed="${n === now}">${n}</button>`).join('')}</div>` + SG.QUESTIONS.map(([q, , s, n], i) => (n === now ? `<button type="button" data-i="${i}" aria-pressed="${i === qi}">${s || q}</button>` : '')).join(''); };
-    const say = (i) => { qi = i; const [q, a] = SG.QUESTIONS[i]; list2(); $('.qs__a', pq).innerHTML = `<h3>${q}</h3>` + a.map((p) => `<p>${p}</p>`).join(''); }; pq._open = () => say(qi);
-    pq.addEventListener('click', (e) => { const b = e.target.closest('.qs__l button'); if (b) return say(+(b.dataset.i || b.dataset.g)); if (e.target.closest('.pan__x') || !e.target.closest('.pan__i')) panel('pq', false); });
-    let t; const hot = () => { H.classList.add('hot'); clearTimeout(t); t = setTimeout(() => H.classList.remove('hot'), 2600); }; addEventListener('pointermove', hot, { passive: true }); addEventListener('pointerdown', hot, { passive: true });
-  }
-  const change = () => { SG.edit = true; go('router', { cut: true }); };
-  const full = () => (D.fullscreenElement ? D.exitFullscreen() : H.requestFullscreen && H.requestFullscreen().catch(() => {}));
-  addEventListener('keydown', (e) => {
-    if (e.ctrlKey || e.metaKey || e.altKey) return; const inp = e.target.closest && e.target.closest('input,select,textarea,[contenteditable=true]'), open = $('.pan.on'), k = e.key;
-    if (k === 'Escape') { if (open) return panel(open.id, false); if (inp) return inp.blur(); return; } if (inp && inp.dataset.num !== undefined && !inp.readOnly && (k === 'Enter' || (k === 'ArrowRight' && inp.selectionStart === inp.value.length) || (k === 'ArrowLeft' && inp.selectionEnd === 0))) { e.preventDefault(); inp.blur(); if (k !== 'Enter') k === 'ArrowRight' ? next() : back(); return; } if (inp && !(k === 'PageDown' || k === 'PageUp')) return; if (open && !/^[mqMQ]$/.test(k)) return;
-    if (k === 'ArrowRight' || k === 'PageDown' || k === 'ArrowDown') { e.preventDefault(); next(); } else if (k === 'ArrowLeft' || k === 'PageUp' || k === 'ArrowUp') { e.preventDefault(); back(); } else if ((k === ' ' || k === 'Enter') && !(e.target.closest && e.target.closest('button,a,[role=button],summary'))) { e.preventDefault(); next(); } else if (k === 'Home') go(list[0], { cut: true }); else if (k === 'End') go(list[list.length - 1], { cut: true }); else if (/^m$/i.test(k)) panel('pm'); else if (/^q$/i.test(k)) panel('pq'); else if (/^r$/i.test(k)) change(); else if (/^f$/i.test(k)) full(); else if (/^n$/i.test(k) && SG.notes) SG.notes();
-  });
-  addEventListener('pointerup', () => setTimeout(() => { const a = D.activeElement; if (a && a.matches && a.matches('input[type=range],button,a,[role=slider],[role=button]')) a.blur(); }));
-  let tp = null; addEventListener('touchstart', (e) => { const n = e.target; tp = e.touches.length === 1 && n.closest && !n.closest('input,textarea,select,.pan,iframe,[role=slider],[data-drag]') ? [e.touches[0].clientX, e.touches[0].clientY] : null; }, { passive: true });
-  addEventListener('touchend', (e) => { if (!tp) return; const c = e.changedTouches[0], dx = c.clientX - tp[0], dy = c.clientY - tp[1]; tp = null; if (Math.abs(dx) > 48 && Math.abs(dx) > 1.6 * Math.abs(dy)) dx < 0 ? next() : back(); }, { passive: true });
-  SG.seg = (box, x, fn, i = 0) => { const b = $$('button', box); let h = $('.seg__hl', box); if (!h) { h = D.createElement('span'); h.className = 'seg__hl'; box.prepend(h); } const put = (k) => { b.forEach((n, j) => n.setAttribute('aria-pressed', j === k)); const m = () => { h.style.width = b[k].offsetWidth + 'px'; h.style.transform = `translateX(${b[k].offsetLeft}px)`; }; m(); if (D.fonts && D.fonts.status !== 'loaded') D.fonts.ready.then(m); }; b.forEach((n, k) => { x.on(n, 'click', () => { put(k); fn(k, true); }); }); put(i); return put; };
-  SG.range = (r, x, fn) => { const p = () => { r.style.setProperty('--f', ((r.value - r.min) / (r.max - r.min)) * 100 + '%'); }; x.on(r, 'input', () => { p(); fn(+r.value); }); p(); return (v) => { r.value = v; p(); }; };
-  SG.slide = (id, def) => { SG.defs[id] = def; };
-  SG.start = () => {
-    read(); plan(); size(); chrome(); paint(); let t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(size, 60); size(); }); addEventListener('hashchange', () => { const [i, n] = location.hash.slice(1).split('.'); if (i && i !== cur && slide(i)) go(i, { s: +n || 0, cut: true }); });
-    const [i, n] = location.hash.slice(1).split('.'), first = slide(i) && (list.includes(i) || Q.has('only')) ? i : list[0]; const ok = Promise.race([Promise.all(["600 60px 'Mona X'", "400 30px 'Mona'", "600 30px 'Mona'"].map((f) => D.fonts.load(f))), new Promise((r) => setTimeout(r, 2500))]); ok.then(() => paint()); Promise.all([ok, Promise.race([prep(first), new Promise((r) => setTimeout(r, 4000))])]).then(() => { H.classList.add('up'); go(first, { s: +n || 0 }); });
-  };
-})();
-(function () {
-  const SG = window.SG, FIPS = { '01': 'AL', '02': 'AK', '04': 'AZ', '05': 'AR', '06': 'CA', '08': 'CO', '09': 'CT', 10: 'DE', 11: 'DC', 12: 'FL', 13: 'GA', 15: 'HI', 16: 'ID', 17: 'IL', 18: 'IN', 19: 'IA', 20: 'KS', 21: 'KY', 22: 'LA', 23: 'ME', 24: 'MD', 25: 'MA', 26: 'MI', 27: 'MN', 28: 'MS', 29: 'MO', 30: 'MT', 31: 'NE', 32: 'NV', 33: 'NH', 34: 'NJ', 35: 'NM', 36: 'NY', 37: 'NC', 38: 'ND', 39: 'OH', 40: 'OK', 41: 'OR', 42: 'PA', 44: 'RI', 45: 'SC', 46: 'SD', 47: 'TN', 48: 'TX', 49: 'UT', 50: 'VT', 51: 'VA', 53: 'WA', 54: 'WV', 55: 'WI', 56: 'WY' };
-  let T = null; const norm = (s) => s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/\bsaint\b/g, 'st').replace(/\bmount\b/g, 'mt').replace(/\bfort\b/g, 'ft').replace(/[-/]/g, ' ').replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim();
-  SG.towns = () => { if (!T) { T = []; for (const [st, s] of Object.entries(SG.PLACES || {})) for (const r of s.split(';')) { const a = r.split('|'); T.push({ n: a[0], st, lat: a[1] / 100, lon: a[2] / 100, p: +a[3], r: (a[4] || 20) / 10, c: a[5] === undefined ? +a[3] : +a[5], k: norm(a[0]) }); } } return T; };
-  SG.miles = (a, b) => { const r = Math.PI / 180, x = Math.sin(((b.lat - a.lat) * r) / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(((b.lon - a.lon) * r) / 2) ** 2; return 7917.5 * Math.asin(Math.sqrt(x)); };
-  const stOf = (s) => { const u = s.toUpperCase().replace(/[^A-Z]/g, ''); if (!u) return ''; if (SG.STATES[u]) return u; const l = s.toLowerCase().replace(/\./g, '').trim(); return (Object.entries(SG.STATES).find(([, v]) => v.toLowerCase().replace(/[.,]/g, '').startsWith(l)) || [''])[0]; };
-  const NICK = { nyc: 'new york|NY', 'new york city': 'new york|NY', 'the bronx': 'bronx|NY', la: 'los angeles|CA', sf: 'san francisco|CA', vegas: 'las vegas|NV', philly: 'philadelphia|PA', dc: 'washington|DC', 'st pete': 'st petersburg|FL', nola: 'new orleans|LA', okc: 'oklahoma city|OK', slc: 'salt lake city|UT', indy: 'indianapolis|IN', jax: 'jacksonville|FL' };
-  const cut = (q) => {
-    const raw = (q || '').replace(/\s+/g, ' ').trim(), i = raw.indexOf(','); let a = i < 0 ? raw : raw.slice(0, i).trim(), st = i < 0 ? '' : stOf(raw.slice(i + 1).trim()), k = norm(a);
-    if (i < 0 && !NICK[k] && !SG.towns().some((t) => t.k === k)) { const w = a.split(' '); for (const n of [3, 2, 1]) if (w.length > n) { const e = w.slice(-n).join(' ').replace(/\./g, ''), s = n === 1 && e.length < 3 ? (SG.STATES[e.toUpperCase()] ? e.toUpperCase() : '') : Object.entries(SG.STATES).find(([, v]) => v.toLowerCase().replace(/[.,]/g, '') === e.toLowerCase())?.[0] || ''; if (s) { st = s; a = w.slice(0, -n).join(' '); k = norm(a); break; } } }
-    if (NICK[k] && (!st || st === NICK[k].slice(-2))) [k, st] = NICK[k].split('|'); return [k, st, a];
-  };
-  SG.findTown = (q, n = 6) => { let [k, st] = cut(q); if (k.length < 2) return []; if (!st && / [a-z]$/.test(k) && !SG.towns().some((t) => t.k.startsWith(k))) k = k.slice(0, -2); return SG.towns().filter((t) => t.k.startsWith(k) && (!st || t.st === st)).sort((a, b) => (b.k === k) - (a.k === k) || b.p - a.p).slice(0, n); };
-  SG.town = (q) => { const [k, st] = cut(q); if (!k) return null; const get = (f) => SG.towns().filter((t) => (!st || t.st === st) && f(t.k)).sort((a, b) => b.p - a.p)[0] || null, s = k.replace(/ (township|twp|town|city|village|borough)$/, ''); return get((x) => x === k) || (s !== k && get((x) => x === s)) || get((x) => x === k + ' city' || x === k + ' township' || x === k + ' town'); };
-  SG.land = () => { const S = SG.st; return /^(NV|AZ|NM)$/.test(S.st) || (S.st === 'CA' && S.lat && S.lat < 35) ? 'dry' : 'green'; };
-  SG.setTown = (q, quiet) => { const [k, st, raw] = cut(q), S = SG.st, h = k ? SG.town(q) : null; const o = h ? { town: h.n, st: h.st, lat: h.lat, lon: h.lon, pop: h.p } : { town: raw.slice(0, 40), st, lat: null, lon: null, pop: 0 }; if (quiet) Object.assign(S, o); else SG.set(o); return h; };
-  SG.place = () => { const S = SG.st; if (S.lat !== null) return { n: S.town, st: S.st, lat: S.lat, lon: S.lon, p: S.pop, ex: false }; const a = S.st && SG.towns().filter((t) => t.st === S.st).sort((x, y) => y.p - x.p)[0], t = a || SG.towns().find((x) => x.n === 'Las Vegas' && x.st === 'NV'); return { ...t, ex: true }; };
-  SG.near = (c, r) => SG.towns().filter((t) => (t.c || (t.n === c.n && t.st === c.st)) && Math.abs(t.lat - c.lat) < r / 60 && Math.abs(t.lon - c.lon) < r / (62 * Math.cos((c.lat * Math.PI) / 180))).map((t) => ({ ...t, d: SG.miles(c, t) })).filter((t) => t.d <= r).sort((a, b) => a.d - b.d);
-  SG.inState = (st) => SG.towns().filter((t) => t.st === st).sort((a, b) => b.p - a.p);
-  SG.known = (c, r, n = 12) => { const a = SG.near(c, r), w = (t) => Math.sqrt(t.p) / Math.max(3, t.d); return [a[0], ...a.slice(1).sort((x, y) => w(y) - w(x))].filter(Boolean).slice(0, n); };
-  SG.inRing = (c, r) => SG.towns().reduce((s, t) => { if (Math.abs(t.lat - c.lat) > (r + t.r) / 60 || Math.abs(t.lon - c.lon) > (r + t.r) / (62 * Math.cos((c.lat * Math.PI) / 180))) return s; const d = SG.miles(c, t), a = t.r; if (d >= r + a) return s; if (d <= Math.abs(r - a)) return s + t.c * Math.min(1, (r * r) / (a * a)); const x = Math.acos((d * d + a * a - r * r) / (2 * d * a)), y = Math.acos((d * d + r * r - a * a) / (2 * d * r)); return s + t.c * (a * a * (x - Math.sin(2 * x) / 2) + r * r * (y - Math.sin(2 * y) / 2)) / (Math.PI * a * a); }, 0);
-  SG.sum = (a) => a.reduce((s, t) => s + (t.c === undefined ? t.p : t.c), 0);
-  SG.people = (v) => (v >= 1e6 ? (v / 1e6).toFixed(v < 1e7 ? 1 : 0).replace(/\.0$/, '') + ' million' : v >= 1e4 ? SG.n(Math.floor(v / 1000) * 1000) : SG.n(v));
-  let H = null, wantH = null;
-  SG.heads = () => {
-    const make = (s) => {
-      const la = [], lo = [], p = [], v = (i) => { const c = s.charCodeAt(i); return c - 35 - (c > 92 ? 1 : 0); }; let y = 1800, x = 0;
-      for (let i = 0; i < s.length; ) { const c = s.charCodeAt(i); if (c === 33) { y += v(i + 1); x = 0; i += 2; continue; } if (c === 32) { x += v(i + 1) * 8281 + v(i + 2) * 91 + v(i + 3); i += 4; } else { x += v(i); i++; } la.push(y / 100); lo.push(x / 100 - 180); p.push((v(i) * 91 + v(i + 1)) * 5); i += 2; }
-      return (c, n) => { const o = new Array(n + 1).fill(0), dy = (n + 1) / 68, dx = (n + 1) / (62 * Math.cos((c.lat * Math.PI) / 180)); for (let i = 0; i < la.length; i++) { if (la[i] < c.lat - dy || la[i] > c.lat + dy || Math.abs(lo[i] - c.lon) > dx) continue; const d = Math.ceil(SG.miles(c, { lat: la[i], lon: lo[i] })); if (d <= n) o[d] += p[i]; } for (let i = 1; i <= n; i++) o[i] += o[i - 1]; return o; };
-    };
-    if (H) return Promise.resolve(H); if (!wantH) wantH = new Promise((ok) => { const go = () => ok((H = make(SG.HEADS))); if (SG.HEADS) return go(); SG.headsReady = go; const s = document.createElement('script'); s.src = 'geo/people.js'; s.onerror = () => ok(null); document.head.append(s); }); return wantH;
-  };
-  let G = null, wait = null;
-  SG.geo = () => { if (G) return Promise.resolve(G); if (!wait) wait = new Promise((ok) => { const go = () => ok((G = build(SG.US))); if (SG.US) return go(); SG.usReady = go; const s = document.createElement('script'); s.src = 'geo/us.js'; s.onerror = () => ok(null); document.head.append(s); }); return wait; };
-  function build(u) {
-    const [sx, sy] = u.t.scale, [tx, ty] = u.t.translate, arcs = u.a.map((a) => { let x = 0, y = 0; const o = new Float32Array(a.length * 2); a.forEach((p, i) => { x += p[0]; y += p[1]; let lo = x * sx + tx; if (lo > 0) lo -= 360; o[i * 2] = lo; o[i * 2 + 1] = y * sy + ty; }); return o; });
-    const box = arcs.map((a) => { let b = [999, 999, -999, -999]; for (let i = 0; i < a.length; i += 2) { b[0] = Math.min(b[0], a[i]); b[1] = Math.min(b[1], a[i + 1]); b[2] = Math.max(b[2], a[i]); b[3] = Math.max(b[3], a[i + 1]); } return b; });
-    const ring = (r) => { const o = []; for (const k of r) { const a = arcs[k < 0 ? ~k : k], n = a.length / 2; for (let i = 0; i < n; i++) { const j = k < 0 ? n - 1 - i : i; if (i || !o.length) o.push([a[j * 2], a[j * 2 + 1]]); } } return o; };
-    const shape = (g) => { const polys = g[2] ? g[3] : [g[3]]; return { id: g[0], n: g[1], st: FIPS[g[0].slice(0, 2)], rings: polys.flatMap((p) => p.map(ring)) }; };
-    const inside = (rs, lo, la) => { let c = false; for (const r of rs) for (let i = 0, j = r.length - 1; i < r.length; j = i++) if (r[i][1] > la !== r[j][1] > la && lo < ((r[j][0] - r[i][0]) * (la - r[i][1])) / (r[j][1] - r[i][1]) + r[i][0]) c = !c; return c; };
-    const edge = new Set(); u.s.forEach((g) => (g[2] ? g[3].flat(2) : g[3].flat()).forEach((k) => edge.add(k < 0 ? ~k : k))); let C = null, ST = {};
-    const g = {
-      counties: () => C || (C = u.c.map(shape)), inState: (st) => g.counties().filter((c) => c.st === st), state: (st) => ST[st] || (ST[st] = shape(u.s.find((s) => FIPS[s[0]] === st))),
-      county: (p) => g.counties().find((c) => c.st === (p.st || c.st) && inside(c.rings, p.lon, p.lat)),
-      view: ({ lat, lon, miles, w, h, cx = w / 2, cy = h / 2, s }) => { s = s || Math.min(w, h) / 2 / miles; const kx = 69.17 * Math.cos((lat * Math.PI) / 180) * s, ky = 69.05 * s; return { w, h, cx, cy, s, lat, lon, at: (la, lo) => [cx + (lo - lon) * kx, cy - (la - lat) * ky], box: [lon - cx / kx, lat - (h - cy) / ky, lon + (w - cx) / kx, lat + cy / ky] }; },
-      fit: (st, w, h, pad = 60, cx = w / 2, cy = h / 2) => { const b = [999, 999, -999, -999]; g.state(st).rings.forEach((r) => r.forEach(([x, y]) => { b[0] = Math.min(b[0], x); b[1] = Math.min(b[1], y); b[2] = Math.max(b[2], x); b[3] = Math.max(b[3], y); })); const la = (b[1] + b[3]) / 2, lo = (b[0] + b[2]) / 2, W = (b[2] - b[0]) * 69.17 * Math.cos((la * Math.PI) / 180), H = (b[3] - b[1]) * 69.05; return g.view({ lat: la, lon: lo, w, h, cx, cy, s: Math.min((w - 2 * pad) / W, (h - 2 * pad) / H) }); },
-      lines: (c, v, which = 'county') => { c.beginPath(); arcs.forEach((a, i) => { if (which === 'state' ? !edge.has(i) : edge.has(i)) return; const b = box[i]; if (b[2] < v.box[0] || b[0] > v.box[2] || b[3] < v.box[1] || b[1] > v.box[3]) return; for (let k = 0; k < a.length; k += 2) { const p = v.at(a[k + 1], a[k]); k ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1]); } }); c.stroke(); },
-      path: (c, sh, v) => { c.beginPath(); sh.rings.forEach((r) => { r.forEach(([lo, la], i) => { const p = v.at(la, lo); i ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1]); }); c.closePath(); }); },
-      mid: (sh) => { let x = 0, y = 0, a = 0; sh.rings.forEach((r) => { for (let i = 0, j = r.length - 1; i < r.length; j = i++) { const f = r[j][0] * r[i][1] - r[i][0] * r[j][1]; a += f; x += (r[j][0] + r[i][0]) * f; y += (r[j][1] + r[i][1]) * f; } }); return { lon: x / (3 * a), lat: y / (3 * a) }; }
-    }; return g;
-  }
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('cover',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 let film, flying = null;
 const draw = (cv, f) => { const [c, w, h] = SG.canvas(cv); c.drawImage(f[1] && f[2] > .5 ? f[1] : f[0], 0, 0, w, h); };
 const url = (i) => `a/fl/${String(i).padStart(2, '0')}.webp`;
 SG.slide('cover', {
   data(el, S) { el.classList.toggle('anon', !S.biz); },
-  enter(el, x) { el.classList.remove('fly', 'num'); flying = null; el._x = x; film = film || SG.film('flight', 60, url); },
+  enter(el, x) { el.classList.remove('fly', 'num'); flying = null; el._x = x; film = film || SG.reel('flight', 60, url); },
   leave(el) { flying = null; },
   next(el) {
     if (SG.STILL || !film || !film.at(0)) return true; if (flying) { flying = null; return true; }
@@ -2503,8 +2541,8 @@ SG.slide('cover', {
     }); return false;
   }
 });
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('router',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 const OX = { store: 885, home: 858, lead: 936 };
 let X = null, mode = 'doors';
 const T = { store: 'They come to you.', home: 'You go to them.', lead: 'They find you online.' };
@@ -2557,11 +2595,11 @@ SG.slide('router', {
   },
   back(el) { if (mode === 'set') { save(el); doors(el); return false; } }
 });
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('scene',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 SG.slide('scene', { data(el) { $('h2.only-store', el).style.fontSize = SG.t('two').length > 9 ? '102px' : ''; }, before(el) { $('.type', el).textContent = '\u200b'; }, async enter(el, x) { const q = $('.type', el); await x.wait(1500); await x.type(q, SG.t('q1'), 60); } });
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('hide',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 const WALK = [[1030, 815], [1160, 912], [1392, 948], [1640, 850], [1722, 650], [1590, 448]], LEG = 2000, PASS = 640, BACK = 1560, REST = .46;
 let on = false, pos, vel, mouse, seen, idle, u, way, calm;
 const cat = (a, b, c, d, t) => .5 * (2 * b + (c - a) * t + (2 * a - 5 * b + 4 * c - d) * t * t + (3 * b - a - 3 * c + d) * t ** 3);
@@ -2612,8 +2650,8 @@ SG.slide('hide', {
   },
   leave(el) { torch(el, false); }
 });
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('rent',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 const A = SG.RENT, HU = [955, 698], NEAR = 1.7, SPOT = [1243, 400], ME = 24, N0 = 12;
 const FAR = { x: 968, y: 122, z: .81 }, EDGE = 23, ROOF = 83;
 let block, lit, dusk, glow, sheet, s = null;
@@ -2716,8 +2754,8 @@ SG.slide('rent', {
   size(el) { if (s) paint(el); },
   leave() { if (s) { s.turn++; s.run = false; } }
 });
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('today',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 const K = ['map', 'page', 'ai', 'speed'], GOOD = { map: 'top', page: 'one', ai: 'yes', speed: 'fast' }, GONE = { none: 1, no: 1 };
 const some = (c) => K.some((k) => c[k]), full = (c) => !!(c.map && c.page && c.ai), wins = (c) => K.slice(0, 3).filter((k) => c[k] === GOOD[k]).length;
 function show(el, i, v, quick) {
@@ -2788,8 +2826,8 @@ SG.slide('today', {
   back(el) { if ($('.big', el).hidden) return true; large(el, ''); return false; },
   leave(el) { el._on = false; large(el, ''); el.classList.remove('vow'); $$('.wn', el).forEach((w) => w.classList.remove('ask')); }
 });
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('places',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 const rank = (el, p) => { const L = $$('li', el), me = $('li.me', el); me.style.setProperty('--y', p); L.filter((l) => l !== me).forEach((l, i) => l.style.setProperty('--y', i < p ? i : i + 1)); };
 const words = (el) => { const a = $('.aa', el); a.innerHTML = ''; const b = document.createElement('b'); b.textContent = SG.t('biz'); a.append(b, ' '); for (const w of SG.t('ans').split(' ')) { const s = document.createElement('span'); s.textContent = w + ' '; a.append(s); } };
 SG.slide('places', {
@@ -2805,8 +2843,8 @@ SG.slide('places', {
   step(el, x, n) { $('.g', el).classList.toggle('done', n > 0); },
   leave(el) { $('.g', el).classList.remove('done'); }
 });
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('reach',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 const RAD = Math.PI / 180, ER = 3958.75, W = 1920, H = 1080, TAU = Math.PI * 2, SPAN = { store: [3, 40, 10], home: [10, 90, 30] };
 const CAM = { D: 1500, Q: 2900, th: 49 * RAD, cx: 1364, cy: 520 }, WIDE = 444, RIGHT = 1812;
 let G = null, HD, SRC = null, R = null, C = null, AIM = null, CLOCK = null, own = false, busy = false, shown = 0, intro = false, late = true; const kept = {};
@@ -3026,8 +3064,8 @@ SG.slide('reach', {
   leave(el) { el._in = 0; intro = false; CLOCK = null; },
   size(el) { if (C && R && el._in) show(el); }
 });
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('map',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 const X = [47.4, 259.5, 471.5, 683.5, 895.5], Y = [32.8, 246.3, 457.6, 670.4, 882.6];
 const OLD = { 0: ['14', '6', '1'], 2: ['17', '1', '3'], 4: ['20+', '13', '5'] }, NEW = ['13323', '33123', '23112', '32112', '32123'], NAMES = [['Sunrise Manor', 152, 402], ['Nellis AFB', 361, 116]];
 const st = { h: 1, v: 0, side: 1, cam: null, pins: [], names: [], put: null, x: null, run: null };
@@ -3104,8 +3142,8 @@ function drag(el, x) {
   for (const n of [knob, hit]) { x.on(n, 'pointerdown', down); x.on(n, 'pointermove', move); x.on(n, 'pointerup', up); x.on(n, 'pointercancel', up); }
   x.on(knob, 'click', (e) => { if (!e.detail) swing(el, st.h > .5 ? 0 : 1); });
 }
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('ai',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 const mk = (t, c, s) => { const n = document.createElement(t); if (c) n.className = c; if (s !== undefined) n.textContent = s; return n; };
 const say = (n, s) => { if (n.textContent !== s) n.textContent = s; }, ON = ['wake', 'asked', 'said', 'linked'];
 const light = (el, v) => { for (const n of $$('.lit', el)) n.style.opacity = v.toFixed(3); };
@@ -3152,8 +3190,8 @@ SG.slide('ai', {
   size: place,
   leave(el) { el.classList.remove('think'); }
 });
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('promise',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 const LIT = [0, 20, 40, 50], DAY = [0, 90, 180, 365], GROUND = 930, SX = .552, SY = .635, TOP = 130, MORE = 25, PAD = 30, SOFT = 900, TW = 92, TH = 104;
 const A0 = [48, 872, 1704], AW = [648, 656, 648], X0 = [686.5, 1066.2, 1450.3], CAM = { z: 1.5, x: 1822, y: -317 };
 const LEFT = [[60, 227], [50, 227], [48.5, 212], [70, 140], [684, 192.5], [684.5, 198], [682, 212], [671, 212], [671, 1022], [696, 1022], [696, 1065], [58, 1065], [58, 1040], [60, 1040]];
@@ -3276,13 +3314,13 @@ SG.slide('promise', {
   size(el) { draw(el); },
   leave(el) { const n = SG.now().step; run++; goal = -1; Z.cam = n ? 1 : 0; Z.rise = 1; Z.pulse = 0; settle(el, n); draw(el); }
 });
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
-const OPEN = -1.25, SHUT = 9, STEP = 61.32, BAR = 67.7, HIT = 860, FAST = 380, HANG = 360, N = 72, SPEED = .62;
+});
+SG.mod('miss',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
+const OPEN = -1.25, SHUT = 9, STEP = 61.32, BAR = 67.7, HIT = 860, FAST = 380, HANG = 360, HALF = SG.PHONE ? 2 : 1, N = 72 / HALF, SHARP = SG.PHONE ? .75 : 1, SPEED = .62;
 let late = 45, F = null, S = null; const two = (i) => String(i).padStart(2, '0');
 const fresh = () => ({ p: OPEN, from: OPEN, to: 0, t: 1e6, quick: false, off: 0, run: 1, paper: 0, work: 0, rush: 0, hit: 1e9, landed: true });
-const pics = () => F || (F = { work: SG.film('miss-work', N, (i) => `a/miss/w${two(i)}.webp`), bill: SG.film('miss-bill', N, (i) => `a/miss/b${two(i)}.webp`), sh: [], off: null, shade: null, scene: null });
-const loop = (c, f, v, x, y) => { const q = ((v % 1) + 1) % 1 * N, i = Math.floor(q) % N, a = f.im[i], b = f.im[(i + 1) % N]; if (!a) return; c.drawImage(a, x, y); if (b && q % 1 > .03) { c.globalAlpha = q % 1; c.drawImage(b, x, y); c.globalAlpha = 1; } };
+const pics = () => F || (F = { work: SG.film('miss-work', N, (i) => `a/miss/w${two(i * HALF)}.webp`), bill: SG.film('miss-bill', N, (i) => `a/miss/b${two(i * HALF)}.webp`), sh: [], off: null, shade: null, scene: null });
+const loop = (c, f, v, x, y) => { const q = ((v % 1) + 1) % 1 * N, i = Math.floor(q) % N, a = f.im[i], b = f.im[(i + 1) % N]; if (!a) return; const w = a.width / SHARP, h = a.height / SHARP; c.drawImage(a, x, y, w, h); if (b && q % 1 > .03) { c.globalAlpha = q % 1; c.drawImage(b, x, y, w, h); c.globalAlpha = 1; } };
 function stand(el) {
   const v = SG.view, q = v.k / v.ck, wide = v.by === 0 && q < 1, H = wide ? 1080 * q : 1080, s = wide ? Math.min(.97, (H - 40 - 100 * q - 14) / 846) : .97 * q;
   const bottom = wide ? 540 + H / 2 - Math.max(40, Math.min(112, H - 846 * s - 100 * q - 30)) : 540 + 428 * q, left = Math.max(960 + 848 * q - 1072 * s, 960 - 200 * q);
@@ -3348,8 +3386,8 @@ SG.slide('miss', {
   size(el) { el._sz = innerWidth + 'x' + innerHeight; stand(el); scene(el); if (S) paint(el); },
   leave(el) { el.classList.remove('hold', 'mute'); }
 });
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('versus',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 const A = -20, HIT = 426, B = 1204 + 150;
 const BEAT = [[0, 920], [740, 740], [1110, 740], [1440, 740], [1740, 740]], ALL = 2480;
 const pen = (li, p) => {
@@ -3366,9 +3404,9 @@ SG.slide('versus', {
     await x.tween(ALL, (p) => { const t = p * ALL; L.forEach((l, k) => pen(l, E.io(clamp((t - BEAT[k][0]) / BEAT[k][1])))); if (t > 1900) el.classList.remove('run'); }, E.lin);
   }
 });
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
-const C = SG.COUNTY, IDS = Object.keys(C), FIRST = 1, HIGH = 1900, PHASES = 12, FLASH = 420;
+});
+SG.mod('county',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
+const C = Object.fromEntries(Object.entries(SG.COUNTY).map(([k, v]) => [k, { ...v }])), IDS = Object.keys(C), FIRST = 1, HIGH = 1900, PHASES = 12, FLASH = 420;
 const FAR = [-640, -840, 2760, 2240], BOX = { alameda: [0, 124, 1515, 1011], essex: [133, -117, 1029, 1187], middlesex: [110, 16, 1128, 1015] };
 const END = { alameda: { fx: 620, fy: 560, s: .95, cx: 1462, cy: 584, rx: 46, rz: -33 }, essex: { fx: 650, fy: 560, s: 1.03, cx: 1345, cy: 552, rx: 54, rz: 8 }, middlesex: { fx: 690, fy: 540, s: 1.04, cx: 1375, cy: 600, rx: 50, rz: 0 } };
 let at = FIRST, run = null, spark = null;
@@ -3430,8 +3468,8 @@ SG.slide('county', {
   size(el, x) { const st = el._st; if (!st || !x || x.dead || Math.abs(dens() / st.q - 1) < .1) return; run = {}; full(el, ready(el, IDS[at]), IDS[at]); bring(el); },
   leave() { run = null; }
 });
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('wall',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 const SITES = {
   hummus: ['Hummus Bowls & Wraps', 'Restaurant'], setiba: ['Setiba Medical Spa', 'Medical spa'], aap: ['AA Printing Service', 'Printing'], minkin: ['David Minkin', 'Magician'], myvegas: ['MyVegasMag', 'Local magazine'], faa: ['Fast Affordable Air', 'AC repair'],
   ddm: ['DDM Garage Doors', 'Garage door parts'], raich: ['Raich Law', 'Business law'], southwest: ['Southwest Injury Law', 'Injury law'], allamerican: ['All American Law', 'Family law'], lla: ['Liquor License Agents', 'Liquor licenses']
@@ -3443,7 +3481,7 @@ const KEYS = Object.keys(SITES), ORDER = {
 };
 const SRC = { hummus: 'a/wall/hummus.avif', setiba: 'a/wall/setiba.avif', aap: 'a/wall/aap.avif', minkin: 'a/wall/minkin.avif', myvegas: 'a/wall/myvegas.avif', faa: 'a/wall/faa.avif', ddm: 'a/wall/ddm.avif', raich: 'a/wall/raich.avif', southwest: 'a/wall/southwest.avif', allamerican: 'a/wall/allamerican.avif', lla: 'a/wall/lla.avif', end: 'a/wall/end.avif' };
 const STAND = { store: 'a/wall/hall-store.avif', home: 'a/wall/hall-home.avif', lead: 'a/wall/hall-lead.avif' };
-const P = 4.5, LOOP = P * 11, U0 = 1.12, Z0 = -2.49, FAR = 18, STOP = 3.3, EYE = 1.55, HZ = 530, SPEED = .8, BAY = 2.4, TW = 1440, TH = 810, NW = 1536, NH = 400, GLIDE = 2900;
+const P = 4.5, LOOP = P * 11, U0 = 1.12, Z0 = -2.49, FAR = 18, STOP = 3.3, EYE = 1.55, HZ = 530, SPEED = .8, BAY = 2.4, TW = SG.PHONE ? 720 : 1440, TH = TW * .5625, NW = 1536, NH = 400, GLIDE = 2900;
 const VS = `#version 300 es
 void main(){vec2 p=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(p*2.-1.,0.,1.);}`;
 const FS = `#version 300 es
@@ -3500,7 +3538,7 @@ void main(){
   float h=fract(sin(dot(gl_FragCoord.xy,vec2(12.9898,78.233)))*43758.5453);o=vec4(c+(h-.5)/200.,1.);}`;
 const ss = (a, b, v) => { const t = clamp((v - a) / (b - a)); return t * t * (3 - 2 * t); };
 let G = null, A = null;
-const away = () => !SG.STILL && SG.now().id && SG.now().id !== 'wall', rest = () => new Promise((r) => (!away() ? requestAnimationFrame(r) : window.requestIdleCallback ? requestIdleCallback(r, { timeout: 300 }) : setTimeout(r, 60)));
+const away = () => !SG.STILL && !SG.LEAN && SG.now().id && SG.now().id !== 'wall', rest = () => new Promise((r) => (!away() ? requestAnimationFrame(r) : window.requestIdleCallback ? requestIdleCallback(r, { timeout: 300 }) : setTimeout(r, 60)));
 const calm = async (ms) => { const t = performance.now(); while (away() && performance.now() - t < ms) await new Promise((r) => setTimeout(r, 120)); };
 async function board(cv) {
   const gl = cv.getContext('webgl2', { alpha: false, antialias: false, depth: false, stencil: false, powerPreference: 'high-performance' }); if (!gl) return null;
@@ -3510,7 +3548,7 @@ async function board(cv) {
   const u = {}; for (const n of ['R', 'K', 'YAW', 'ZE', 'FR', 'GL', 'MN', 'C', 'O', 'S', 'N', 'E']) u[n] = gl.getUniformLocation(p, n);
   const an = gl.getExtension('EXT_texture_filter_anisotropic'), max = an ? Math.min(8, gl.getParameter(an.MAX_TEXTURE_MAX_ANISOTROPY_EXT)) : 0;
   const tex = (unit, kind, make) => { const t = gl.createTexture(); gl.activeTexture(gl.TEXTURE0 + unit); gl.bindTexture(kind, t); make(); gl.texParameteri(kind, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); gl.texParameteri(kind, gl.TEXTURE_MAG_FILTER, gl.LINEAR); gl.texParameteri(kind, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(kind, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE); if (an) gl.texParameterf(kind, an.TEXTURE_MAX_ANISOTROPY_EXT, max); return t; };
-  tex(0, gl.TEXTURE_2D_ARRAY, () => gl.texStorage3D(gl.TEXTURE_2D_ARRAY, 11, gl.SRGB8_ALPHA8, TW, TH, 11)); tex(1, gl.TEXTURE_2D_ARRAY, () => gl.texStorage3D(gl.TEXTURE_2D_ARRAY, 11, gl.RG8, NW, NH, 11)); tex(2, gl.TEXTURE_2D, () => gl.texStorage2D(gl.TEXTURE_2D, 9, gl.SRGB8_ALPHA8, 369, 240));
+  tex(0, gl.TEXTURE_2D_ARRAY, () => gl.texStorage3D(gl.TEXTURE_2D_ARRAY, SG.PHONE ? 10 : 11, gl.SRGB8_ALPHA8, TW, TH, 11)); tex(1, gl.TEXTURE_2D_ARRAY, () => gl.texStorage3D(gl.TEXTURE_2D_ARRAY, 11, gl.RG8, NW, NH, 11)); tex(2, gl.TEXTURE_2D, () => gl.texStorage2D(gl.TEXTURE_2D, 9, gl.SRGB8_ALPHA8, 369, 240));
   gl.uniform1i(u.S, 0); gl.uniform1i(u.N, 1); gl.uniform1i(u.E, 2); return { gl, u, cv, q: 1, ok: false };
 }
 async function names({ gl }) {
@@ -3534,7 +3572,7 @@ function draw(el) {
   gl.uniform1f(u.ZE, A.ze); gl.uniform1f(u.FR, A.fr); gl.uniform1f(u.GL, g ? ss(14.5, 8.8, A.ze - A.z) : 0); gl.uniform1f(u.MN, A.first ? -3 : -1e6); gl.uniform1iv(u.O, A.ord); gl.drawArrays(gl.TRIANGLES, 0, 3);
 }
 const order = () => new Int32Array(ORDER[SG.route()].map((k) => KEYS.indexOf(k)));
-const dress = (el) => { const r = SG.route(), i = $('.stand .a0', el), row = $('.all', el); if (i.getAttribute('src') !== STAND[r]) i.src = STAND[r]; if (row._r !== r) { row._r = r; ORDER[r].forEach((k, n) => { const t = $(`[data-k=${k}]`, row); t.style.setProperty('--n', n); row.append(t); }); } };
+const dress = (el) => { const r = SG.route(), i = $('.stand .a0', el), row = $('.all', el); if (i.getAttribute('src') !== SG.pic(STAND[r])) i.src = SG.pic(STAND[r]); if (row._r !== r) { row._r = r; ORDER[r].forEach((k, n) => { const t = $(`[data-k=${k}]`, row); t.style.setProperty('--n', n); row.append(t); }); } };
 const stand = () => { A.z = Z0 + A.w - (A.quick ? 0 : 1.2 + 3.2 * (1 - clamp(A.t / 2200)) ** 3); A.ze = A.z + FAR; };
 const pace = () => (A.v = SPEED * (A.quick ? ss(0, 3.4, A.t / 1000) : .36 + .64 * ss(3, 6, A.t / 1000)));
 const aim = () => { A.z1 = A.z; A.zf = Math.ceil((A.z + FAR - BAY) / P) * P + BAY; };
@@ -3574,8 +3612,8 @@ SG.slide('wall', {
   },
   size(el) { draw(el); }
 });
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('reviews',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 const M = .083, T = SG.REVIEWS;
 const mine = () => SG.REVIEW_ORDER[SG.route()].filter((k) => !(SG.REVIEW_SKIP[SG.st.trade] || []).includes(k));
 let order = SG.REVIEW_ORDER.store, at = 0, route = '', light, lit = false, run = null;
@@ -3661,8 +3699,8 @@ SG.slide('reviews', {
   size(el) { const q = $$('.q', el).pop(); if (q) plate(el, q); },
   leave(el) { run = null; el.dataset.ink = 1; }
 });
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('site',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 const X = 485, Y = 139, W = 1039, HH = 553, Z = W / 1920, FLY = 2300, SHELF = 92, ss = (t) => E.io(clamp(t));
 const st = { list: [], pg: [], i: 0, rest: 0, y: 0, to: 0, t: 0, sp: 0, end: 0, inn: false, hand: false, run: false, url: '', ok: null, late: false, skip: false };
 const now = () => SG.now().id === 'site', site = () => SG.SITES[st.list[st.i]];
@@ -3695,7 +3733,7 @@ const max = () => Math.max(0, site().len - (st.inn ? geo(st.el).ph : HH) / Z);
 const order = () => SG.SITES.by[SG.st.trade] || SG.SITES.run[SG.route()];
 const build = (el) => {
   const l = order(); if (l.join() === st.list.join()) return; st.list = l; st.i = 0; top0(); const box = $('.pgs', el); box.textContent = '';
-  st.pg = l.map((id, i) => { const p = document.createElement('div'), m = new Image(); p.className = i ? 'pg' : 'pg on'; m.alt = ''; m.decoding = 'async'; m.draggable = false; m.src = `a/w/${id}-long.avif`; p.append(m); box.append(p); return p; });
+  st.pg = l.map((id, i) => { const p = document.createElement('div'), m = new Image(); p.className = i ? 'pg' : 'pg on'; m.alt = ''; m.decoding = 'async'; m.draggable = false; m.src = SG.pic(`a/w/${id}-long.avif`); p.append(m); box.append(p); return p; });
   $$('.seg button', el).forEach((b, i) => { b.textContent = SG.SITES[l[i]].name; });
 };
 const label = (el) => {
@@ -3747,8 +3785,8 @@ function roll(el, x, dt) {
   if (st.t < 1500) return; const m = max(), left = m - st.y;
   if (left > 1) { st.sp = Math.min(150, st.sp + dt * .11, left * 1.1 + 8); st.y = st.to = Math.min(m, st.y + st.sp * dt / 1000); } else if ((st.end += dt) > 1600) { st.run = false; x.tween(2000, (p) => { if (!st.hand) st.y = st.to = m * (1 - p); }, E.io).then(() => { st.t = st.sp = st.end = 0; st.run = true; }); }
 }
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('house',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 const R = [['seo', 112, 274, 526, .8, '#2C1350'], ['local', 666, 274, 588, .7, '#472069'], ['ai', 1282, 274, 526, .2, '#CDBBF6'], ['web', 112, 644, 526, .5, '#6236CE'], ['content', 666, 644, 588, .14, '#D8CDEC'], ['cro', 1282, 644, 526, .34, '#F8AC10']].map(([id, x, y, w, flash, wall]) => ({ id, x, y, w, flash, wall, h: 342, l: 0, f: 0, p: 0 }));
 const WEB = 3, ORDER = [0, 1, 2, 4, 5], GOLD = [255, 201, 6], OFF = [74, 50, 104];
 const HIRES = { homeowner: 'customer', 'pet owner': 'client', family: 'client' };
@@ -3806,8 +3844,8 @@ SG.slide('house', {
   },
   size(el) { draw(el); }
 });
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('path',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 const R = SG.ROAD, S = R && R.st; let off = false;
 const place = (el) => { const v = R.view(), z3 = R.look(3).z, k3 = Math.min(1.16 / R.CLOSE, (818 - 110 * z3) / 892), k = k3 + (1 - k3) * (v.z - z3) / Math.max(.05, R.CLOSE - z3); $$('li', el).forEach((n, i) => { n.style.transform = `translate(${960 + (R.MID + 110 - v.x) * v.z}px,${540 + (R.STOPS[i] - v.y) * v.z - 42 * k}px) scale(${k})`; }); };
 const show = (el) => { R.draw($('canvas', el)); place(el); };
@@ -3822,8 +3860,8 @@ SG.slide('path', {
   leave() { off = false; },
   size(el) { const n = SG.now().step; if (!off) R.aim(n, true); show(el); }
 });
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('fork',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 const R = SG.ROAD, S = R && R.st; let pick = '', over = '';
 const show = (el) => R.draw($('canvas', el));
 const aim = (el) => { const s = over || pick; S.aim = [1, 1, s === 'r' ? .2 : 1, s === 'l' ? .2 : 1]; $('.fr', el).dataset.pick = s; };
@@ -3840,8 +3878,8 @@ SG.slide('fork', {
   step(el, x, n) { over = ''; choose(el, ''); R.run('', x.fast); if (x.fast) return show(el); if (n) R.echo(); return x.wait(1600); },
   size(el) { show(el); }
 });
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('worth',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 const H = 440, RIGHT = 1808, WIDE = 1696, LINE = 12, NONE = 13, mod = (a, n) => ((a % n) + n) % n;
 const VS = '#version 300 es\nin vec2 a;uniform vec4 B;uniform vec4 V;out vec2 p;void main(){p=mix(B.xz,B.yw,a);gl_Position=vec4((p.x-V.x)/V.y*2.-1.,p.y/V.z*2.,0.,1.);}';
 const FS = `#version 300 es
@@ -3978,8 +4016,8 @@ SG.slide('worth', {
   leave(el) { on = armed = false; held++; $('.ask input', el).blur(); },
   size() { if (G && !turning) draw(); }
 });
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('plan',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 const W = 940, B = 1406, SW = 1016, SH = 254, K = SW / W, N = 30;
 const Y0 = -110, YB = 706, Y1 = YB + SH / K, YM = 1406;
 const JX = 920 + W / 2 - (852 + SW / 2), JY = (YB + Y1) / 2 - (740 + SH / 2);
@@ -4040,8 +4078,8 @@ SG.slide('plan', {
   next(el) { if (el._in || SG.STILL) return true; el._x.hurry(); done(el); return false; },
   leave(el) { el._in = false; if (typing(el)) document.activeElement.blur(); }
 });
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('close',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 const date = (iso) => { const [y, m, d] = iso.split('-').map(Number); return new Date(y, m - 1, d); };
 const HOL = (w) => { const m = w.getMonth(), d = w.getDate(), k = w.getDay(); return (m === 0 && d === 1) || (m === 4 && k === 1 && d > 24) || (m === 6 && d === 4) || (m === 8 && k === 1 && d < 8) || (m === 10 && k === 4 && d > 21 && d < 29) || (m === 11 && d === 25); };
 const workdays = () => { const out = []; let d = SG.iso(); while (out.length < 5) { d = SG.plus(d, 1); const w = date(d).getDay(); if (w > 0 && w < 6 && !HOL(date(d))) out.push(d); } return out; };
@@ -4073,8 +4111,8 @@ SG.slide('close', {
     el.classList.add('name'); await wait(700); el.classList.add('end'); if (cold && x.fast) unseen(el, x);
   }
 });
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('pages',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 const TW = 114, TH = 130, PX = 125, PY = 141, TAG = 56, GAP = 26, D = 1700, YAW = .37, MOST = 24, LIFT = 11, HX = 1208, HY = 336, HW = 600, PH = 418;
 const smooth = (t) => t * t * t * (t * (t * 6 - 15) + 10), turn = (t) => (t < .5 ? 4 * t ** 3 : 1 - (2 - 2 * t) ** 3 / 2), land = (t) => 1 + 2.2 * (t - 1) ** 3 + 1.2 * (t - 1) ** 2;
 const SLOT = [[0, 0], [1, 0], [0, 1], [1, 1], [2, 0], [2, 1], [0, -1], [1, -1], [2, -1], [3, 0], [3, 1], [3, -1], [1, 2], [0, 2], [2, 2], [3, 2], [4, 0], [4, 1], [4, -1], [4, 2], [1, -2], [0, -2], [2, -2], [3, -2]];
@@ -4095,7 +4133,7 @@ const sheet = (w, svc) => {
   c.beginPath(); c.roundRect(0, 0, 216, SH, 20); const g = c.createLinearGradient(0, 0, 216, SH); (gold ? [[0, '#FFE98F'], [.36, '#FFD02A'], [.78, '#FFB400'], [1, '#FFCB3D']] : [[0, '#3A1A86'], [1, '#26104F']]).forEach(([p, k]) => g.addColorStop(p, k)); c.fillStyle = g; c.fill(); c.save(); c.clip();
   c.fillStyle = ink(gold ? .13 : .2); c.fillRect(0, 0, 216, 30); c.fillStyle = ink(.55); [18, 33, 48].forEach((x) => { c.beginPath(); c.arc(x, 15, 4.6, 0, 7); c.fill(); });
   if (gold) {
-    const words = svc.split(/\s+|(?<=-)/); let s = 51, rows; for (; ; s--) { c.font = `600 ${s}px Mona, sans-serif`; rows = []; let row = ''; for (const n of words) { const t = row ? row + (row.endsWith('-') ? '' : ' ') + n : n; if (c.measureText(t).width > 194 && row) { rows.push(row); row = n; } else row = t; } rows.push(row); if ((rows.length <= (s > 40 ? 2 : 3) && rows.every((r) => c.measureText(r).width <= 195)) || s <= 24) break; }
+    const words = svc.replace(/-(?=\S)/g, '- ').split(/\s+/); let s = 51, rows; for (; ; s--) { c.font = `600 ${s}px Mona, sans-serif`; rows = []; let row = ''; for (const n of words) { const t = row ? row + (row.endsWith('-') ? '' : ' ') + n : n; if (c.measureText(t).width > 194 && row) { rows.push(row); row = n; } else row = t; } rows.push(row); if ((rows.length <= (s > 40 ? 2 : 3) && rows.every((r) => c.measureText(r).width <= 195)) || s <= 24) break; }
     c.fillStyle = '#1A0B2E'; let y = 40; rows.forEach((r) => { y += s * 1.03; c.fillText(r, 12, y - s * .14); }); c.fillStyle = ink(.2); [[SH - 54, 190], [SH - 32, 124]].forEach(([t, l]) => { if (t > y + 8) { c.beginPath(); c.roundRect(12, t, l, 12, 6); c.fill(); } });
   } else { c.fillStyle = ink(.3); [[52, 150, 20], [82, 104, 20], [SH - 54, 190, 12], [SH - 32, 124, 12]].forEach(([y, l, k]) => { c.beginPath(); c.roundRect(14, y, l, k, 7); c.fill(); }); }
   c.restore(); c.lineWidth = 2; c.strokeStyle = gold ? 'rgba(255,247,206,.75)' : 'rgba(196,172,255,.26)'; c.beginPath(); c.roundRect(1, 1, 214, SH - 2, 19); c.stroke(); return done(cv);
@@ -4188,8 +4226,8 @@ SG.slide('pages', {
   leave(el) { el._x = null; el.style.cursor = ''; M.turn++; },
   size(el, x) { if (!M.cam || !x) return; if (M.move) M.move.b = frame(M.T); else M.cam = frame(M.T); paint(el); }
 });
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('air',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 const BEFORE = { 0: '14', 2: '6', 4: '1', 10: '17', 12: '1', 14: '3', 20: '20+', 22: '13', 24: '5' };
 const AFTER = [1, 3, 3, 2, 3, 3, 3, 1, 2, 3, 2, 3, 1, 1, 2, 3, 2, 1, 1, 2, 3, 2, 1, 2, 3];
 const SPOT = [[922.7, 314.7, .838], [1090.4, 315.6, .838], [1258, 315.3, .838], [1425.5, 316.2, .837], [1593.3, 314.5, .838], [893.2, 427.7, .912], [1075.7, 428.4, .911], [1258, 429, .911], [1440.3, 428.6, .911], [1627.7, 408.3, .924], [858, 562.1, 1], [1058.1, 562.8, 1], [1258, 562, 1], [1458.8, 556.6, 1.004], [1663.9, 542.8, 1.015], [815.2, 725.1, 1.107], [1036.7, 725.6, 1.106], [1258, 724.7, 1.107], [1481.8, 712.8, 1.119], [1709.5, 702.5, 1.129], [762, 926.8, 1.24], [1010.1, 927.4, 1.239], [1258, 927.4, 1.239], [1508.2, 918.5, 1.251], [1763.2, 909.5, 1.263]];
@@ -4258,8 +4296,8 @@ SG.slide('air', {
   size(el) { if (!el._pins) return; fit(el); paint(el); },
   leave() { run++; }
 });
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('first',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 const P = 900, CX = 1369, CY = 230, YB = 918, AN = 85 * Math.PI / 180, C = Math.cos(AN), N = Math.sin(AN), LEN = 3700;
 const X1 = 964, X2 = 1774, WIDE = X2 - X1, W0 = 244, WH = 44, WS = 53, F2 = 200, F3 = 2280, FH = 138, FS = 178, MH = 148, SLOT = [1, 2, 1, 3, 2, 1];
 const sm = (t) => t * t * (3 - 2 * t), seg = (t, a, b) => clamp((t - a) / (b - a)), glide = (t, a, b) => 1 - (1 - t ** a) ** b, mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t), rgb = (a, o = 1) => `rgba(${a.map((v) => Math.min(255, v | 0)).join()},${o})`;
@@ -4392,8 +4430,8 @@ SG.slide('first', {
   leave(el) { tok++; el._auto = 0; el.classList.remove('fly'); delete el.dataset.ink; },
   size(el) { draw(el); }
 });
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('convert',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 const V = (a, b, f) => a.map((v, i) => f(v, b[i])), add = (...L) => L.reduce((a, b) => V(a, b, (p, q) => p + q)), mul = (a, k) => a.map((v) => v * k), dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2], mix = (a, b, t) => a + (b - a) * t;
 const K = 1976, P0 = [-4.3337, 8.7523, 41.9773], AX = [.8677, -.13911, .47723], AZ = [-.49711, -.24282, .83302], UP = [0, -.96004, -.27985];
 const pos = (X, Z, h) => add(P0, mul(AX, X), mul(AZ, Z), mul(UP, h)), shot = (X, Z, h) => { const p = pos(X, Z, h); return [960 + K * p[0] / p[2], 540 + K * p[1] / p[2], K / p[2], p[2]]; };
@@ -4522,8 +4560,8 @@ SG.slide('convert', {
   leave(el) { if (el._t && el._t < END) pose(el, END); },
   size(el) { if (!el._w) return; fitCanvas(el); paint(el, el._w); if (el._t) pose(el, el._t); }
 });
-})();
-(function(){'use strict';const SG=window.SG,{$,$$,clamp,E}=SG;
+});
+SG.mod('license',function(SG,document,createImageBitmap,OffscreenCanvas){'use strict';const {$,$$,clamp,E}=SG;
 const RAD = Math.PI / 180, TALL = 25, LAT = 37.2, LON = -119.3, KX = 69.17 * Math.cos(LAT * RAD), KY = 69.05, END = 4500, FULL = 1e6;
 const LOW = [-20 * RAD, 23 * RAD, 690, 70, -150, 1372, 770, 2300, 0], ALL = [-9 * RAD, 49 * RAD, 1500, 0, 0, 1390, 552, 2350, 0], NEAR = [-16 * RAD, 30 * RAD, 560, 45, -140, 1462, 886, 2050, 1];
 const mix = (a, b, p) => a.map((v, i) => v + (b[i] - v) * p), css = (a, o = 1) => `rgba(${a[0] | 0},${a[1] | 0},${a[2] | 0},${o})`;
@@ -4623,7 +4661,7 @@ SG.slide('license', {
   },
   size(el) { if (el._v) draw(el); }
 });
-})();
+});
 SG.start();</script>
 </body>
 </html>
