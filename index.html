@@ -467,7 +467,7 @@ html.tall #s-hide[data-step="0"] .hand{display:block;position:absolute;inset:0;-
 #s-rent h2[data-at].in .w>span{transition-delay:calc(var(--i)*60ms + 180ms)}
 #s-rent .lead:not(.in){transition-duration:.15s;transition-delay:0s}
 #s-rent .src{position:absolute;left:112px;bottom:96px}
-#s-rent .src:not(.in){transition-duration:.2s;transition-delay:0s}
+#s-rent .src:not(.in){transition-duration:.2s;transition-delay:0s;pointer-events:none}
 #s-rent.jump .src{transition-delay:0s}
 #s-rent.jump :is(.dock,.meter,.meter *),#s-rent.jump .meter::before,#s-rent.jump .lamp::before,#s-rent.jump .lamp::after,#s-rent.jump .shade::before,#s-rent.jump .shade::after{transition:none}
 #s-rent.warm :is(.meter,.lead,.src,.l3),#s-rent.warm .meter::before,#s-rent.warm .lamp::before,#s-rent.warm .lamp::after{opacity:1;transform:none;transition:none}
@@ -966,7 +966,7 @@ html.tall #s-ai .st .src{margin-top:18px}
 #s-promise .num{font-variant-numeric:normal}
 #s-promise .r .num{font-size:42px;line-height:1;color:var(--go)}
 #s-promise .r0{transform:translateY(128px)}
-#s-promise .r1,#s-promise .r2{transform:translateY(150px);opacity:0}
+#s-promise .r1,#s-promise .r2{transform:translateY(150px);opacity:0;pointer-events:none}
 #s-promise[data-step="2"] .r0{transform:translateY(64px)}
 #s-promise[data-step="2"] .r1{transform:translateY(128px);opacity:1}
 #s-promise[data-step="3"] .r0{transform:none}
@@ -1020,7 +1020,8 @@ html.tall #s-promise .r .num{width:84px;font-size:36px}
 html.tall #s-promise .r1{top:var(--r1);transform:translateY(20px)}
 html.tall #s-promise .r2{top:calc(var(--r1) + var(--row));transform:translateY(20px)}
 html.tall #s-promise:is([data-step="2"],[data-step="3"]) .r1,html.tall #s-promise[data-step="3"] .r2{transform:none}
-html.tall #s-promise .r0{left:auto;right:44px;top:var(--act);height:88px;transform:none;display:grid;align-content:center;justify-items:start;gap:3px;padding:0 84px 0 24px;border-radius:26px;background:rgba(217,204,245,.16);box-shadow:inset 0 0 0 1px rgba(217,204,245,.36);font-size:26px;line-height:30px;pointer-events:auto}
+html.tall #s-promise .r0{left:auto;right:44px;top:var(--act);height:88px;transform:none;display:grid;align-content:center;justify-items:start;gap:3px;padding:0 84px 0 24px;border-radius:26px;background:rgba(217,204,245,.16);box-shadow:inset 0 0 0 1px rgba(217,204,245,.36);font-size:26px;line-height:30px}
+html.tall #s-promise .led.on .r0{pointer-events:auto}
 html.tall #s-promise .r0:active{background:rgba(217,204,245,.32)}
 html.tall #s-promise .dt{position:static;height:34px;margin:0;padding:0;background:none;box-shadow:none}
 html.tall #s-promise .dt .ic{position:absolute;right:24px;top:25px;font-size:38px}
@@ -2210,7 +2211,7 @@ html.tall #s-first .say .ok i{box-shadow:none}
 #s-convert .gr{position:absolute;z-index:2;left:0;top:112px;width:640px;height:760px;border-radius:0 0 26px 26px}
 #s-convert .p1 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 #s-convert .p1 .lt::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,8,24,.42),rgba(20,8,24,0) 64%),linear-gradient(180deg,rgba(20,8,24,0) 26%,rgba(20,8,24,.72) 86%)}
-#s-convert .p1 p{position:absolute;z-index:1;left:36px;right:36px;bottom:8px;height:166px;padding-bottom:16px;box-sizing:border-box;display:flex;align-items:safe flex-end;font:600 58px/1.12 var(--fx);letter-spacing:-.034em;color:#fff;text-wrap:balance}
+#s-convert .p1 p{position:absolute;z-index:1;left:36px;right:36px;bottom:8px;height:166px;padding-bottom:16px;box-sizing:border-box;display:grid;align-items:end;font:600 58px/1.12 var(--fx);letter-spacing:-.034em;color:#fff;text-wrap:balance}
 #s-convert .av{position:absolute;left:36px;top:25px;width:72px;height:72px;border-radius:50%;display:grid;place-items:center;background:#6B21D9;color:#fff;font-size:40px}
 #s-convert .st{position:absolute;left:130px;top:24px;display:flex;gap:5px;color:#FFB300;font-size:42px}
 #s-convert .p2 .lt i{left:132px;top:78px;width:300px;height:13px;background:#B9A4DB}
@@ -3133,7 +3134,7 @@ SG.SITES = {
   if (STILL) H.classList.add('still');
   const LEAN = (SG.LEAN = Q.has('lean') || (navigator.maxTouchPoints > 0 && matchMedia('(pointer:coarse)').matches)), PHONE = (SG.PHONE = LEAN && Math.min(screen.width, screen.height) < 600);
   const mods = {}, raw = {}, boxes = {}, SHARE = { path: 'road', fork: 'road' }, GONE = new Promise(() => {}); H.classList.toggle('lean', LEAN); H.classList.toggle('phone', PHONE);
-  if (LEAN && !matchMedia('(hover:hover)').matches) { const cut = (s) => { const o = ['']; let d = 0; for (const c of s) { if (c === '(' || c === '[') d++; else if (c === ')' || c === ']') d--; if (c === ',' && !d) o.push(''); else o[o.length - 1] += c; } return o; }, dry = (l) => { for (let i = l.cssRules.length - 1; i >= 0; i--) { const r = l.cssRules[i]; if (r.selectorText) { if (!r.selectorText.includes(':hover')) continue; const k = cut(r.selectorText).filter((s) => !s.includes(':hover')); if (k.length) r.selectorText = k.join(','); else l.deleteRule(i); } else if (r.cssRules && r.deleteRule && !('findRule' in r)) dry(r); } }; for (const s of D.styleSheets) try { dry(s); } catch {} }
+  if (LEAN && !matchMedia('(hover:hover)').matches) { const cut = (s) => { const o = ['']; let d = 0; for (const c of s) { if (c === '(' || c === '[') d++; else if (c === ')' || c === ']') d--; if (c === ',' && !d) o.push(''); else o[o.length - 1] += c; } return o; }, dry = (l) => { for (let i = l.cssRules.length - 1; i >= 0; i--) { const r = l.cssRules[i]; if (r.selectorText) { if (!r.selectorText.includes(':hover')) continue; const k = cut(r.selectorText.replace(/:is\(([^()]*)\)/g, (m, l) => { const q = l.split(',').filter((x) => !x.includes(':hover')); return q.length ? `:is(${q})` : m; })).filter((s) => !s.includes(':hover')); if (k.length) r.selectorText = k.join(','); else l.deleteRule(i); } else if (r.cssRules && r.deleteRule && !('findRule' in r)) dry(r); } }; for (const s of D.styleSheets) try { dry(s); } catch {} }
   SG.pic = (u) => (PHONE && SG.SMALL && SG.SMALL.has(u.slice(2)) ? 'a/p' + u.slice(1) : u);
   const mkbox = (id) => {
     const b = (boxes[id] = { dead: false, bm: new Set(), cv: new Set(), im: new Set(), fr: {} }), note = (s, v) => { s.add(new WeakRef(v)); return v; }, ok = (p, s, drop) => p.then((v) => { if (b.dead) { drop && drop(v); return GONE; } return note(s, v); }, (e) => { if (b.dead) return GONE; throw e; });
@@ -3810,7 +3811,7 @@ function sceneUp(el) {
 }
 const F = 236, GL = '0123456789$,', PW = 748, PH = 372, HY = 152;
 function glyphs(q) {
-  const one = (stops, halo, q) => { const cv = document.createElement('canvas'), w = F * 1.1; cv._q = q; cv.width = Math.ceil(w * 12 * q); cv.height = Math.ceil(F * 1.3 * q); const c = cv.getContext('2d'); c.scale(q, q); c.font = `600 ${F}px "Mona X"`; c.textAlign = 'center'; const g = c.createLinearGradient(0, F * .26, 0, F * 1.02); stops.forEach((v, i) => g.addColorStop(i / (stops.length - 1), v)); [...GL].forEach((ch, i) => { c.save(); c.beginPath(); c.rect(i * w, 0, w, F * 1.3); c.clip(); if (halo) { c.shadowColor = halo; c.shadowBlur = F * .1 * q; } c.fillStyle = g; c.fillText(ch, (i + .5) * w, F); c.restore(); }); return cv; };
+  const one = (stops, halo, q) => { const cv = document.createElement('canvas'), w = F * 1.1; cv._q = q; cv.width = Math.ceil(w * 12 * q); cv.height = Math.ceil(F * 1.3 * q); const c = cv.getContext('2d'); c.font = `600 ${F * q}px "Mona X"`; c.textAlign = 'center'; const g = c.createLinearGradient(0, F * q * .26, 0, F * q * 1.02); stops.forEach((v, i) => g.addColorStop(i / (stops.length - 1), v)); [...GL].forEach((ch, i) => { c.save(); c.beginPath(); c.rect(i * w * q, 0, w * q, F * 1.3 * q); c.clip(); if (halo) { c.shadowColor = halo; c.shadowBlur = F * .1 * q; } c.fillStyle = g; c.fillText(ch, (i + .5) * w * q, F * q); c.restore(); }); return cv; };
   const strip = (stops) => { const cv = document.createElement('canvas'); cv.width = 8; cv.height = Math.ceil(HY * q); const c = cv.getContext('2d'), g = c.createLinearGradient(0, 0, 0, cv.height); stops.forEach((t) => g.addColorStop(...t)); c.fillStyle = g; c.fillRect(0, 0, 8, cv.height); return cv; };
   const tall = SG.view.tall, c = document.createElement('canvas').getContext('2d'); c.font = `600 ${F}px "Mona X"`; const wd = (t) => c.measureText(t).width, b = c.measureText('0');
   return { q, dw: wd('0'), sw: wd('$'), sl: -c.measureText('$').actualBoundingBoxLeft, cap: b.actualBoundingBoxAscent - b.actualBoundingBoxDescent, gold: one(['#FFF3B8', '#FFD332', '#FFAE00'], 'rgba(255,170,0,.5)', tall ? Math.min(q, 1.1) : q), dull: one(['#8778AB', '#685A8D', '#4F4277'], 0, tall ? Math.min(q, .75) : q), back: strip([[0, '#05020C'], [.5, '#1B1033'], [1, '#05020C']]), shade: strip([[0, 'rgba(5,2,12,1)'], [.17, 'rgba(5,2,12,.35)'], [.3, 'rgba(5,2,12,0)'], [.7, 'rgba(5,2,12,0)'], [.83, 'rgba(5,2,12,.35)'], [1, 'rgba(5,2,12,1)']]) };
