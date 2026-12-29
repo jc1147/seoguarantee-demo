@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#08050F">
+<meta name="format-detection" content="telephone=no,date=no,address=no,email=no,url=no">
+<meta name="chrome" content="nointentdetection">
 <title>SEO Guarantee</title>
 <link rel="icon" href="a/logo/seo-guarantee-mark-violet.svg" type="image/svg+xml">
 <link rel="preload" href="a/f/mona-x.woff2" as="font" type="font/woff2" crossorigin>
@@ -341,10 +343,12 @@ html.tall #s-router .form{transition:visibility 0s .5s}
 html.tall #s-router.set .form{transition-delay:0s}
 html.tall #s-router .form::before{content:"";position:absolute;z-index:2;left:0;right:0;top:0;height:148px;background:linear-gradient(180deg,#170A2B 141px,rgba(23,10,43,0));opacity:0;transition:opacity .3s .16s;pointer-events:none}
 html.tall #s-router.set .form.scr::before{opacity:1;transition:none}
-html.tall #s-router .pan2{inset:0;width:auto;padding:112px 0 0;display:flex;flex-direction:column;border-radius:0;background:none;box-shadow:none;overflow:hidden auto;overscroll-behavior:contain;touch-action:pan-y;opacity:1;transform:none;transition:none}
-html.tall #s-router .sheet{position:relative;z-index:0;flex:none;margin-top:auto;display:grid;gap:clamp(12px,calc(var(--fh)*.0105),18px)}
-html.tall #s-router .sheet>*{margin:0 44px;opacity:0;transform:translateY(80px);transition:opacity .28s,transform .4s cubic-bezier(.5,0,.8,.4)}
-html.tall #s-router.set .sheet>*{opacity:1;transform:none;transition:opacity .45s calc(var(--n)*45ms),transform .7s var(--ease) calc(var(--n)*45ms)}
+html.tall #s-router .pan2{inset:0;width:auto;padding:0;display:block;border-radius:0;background:none;box-shadow:none;opacity:1;transform:none;transition:none}
+html.tall #s-router .roll{position:absolute;inset:0;padding-top:112px;display:flex;flex-direction:column;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y}
+html.tall #s-router .sheet{position:relative;z-index:0;flex:none;margin-top:auto;display:grid;gap:clamp(12px,calc(var(--fh)*.0105),18px);padding-bottom:calc(252px + clamp(12px,calc(var(--fh)*.0105),18px))}
+html.tall #s-router .sheet>*{margin:0 44px}
+html.tall #s-router :is(.sheet>*,.go){opacity:0;transform:translateY(80px);transition:opacity .28s,transform .4s cubic-bezier(.5,0,.8,.4)}
+html.tall #s-router.set :is(.sheet>*,.go){opacity:1;transform:none;transition:opacity .45s calc(var(--n,0)*45ms),transform .7s var(--ease) calc(var(--n,0)*45ms)}
 html.tall #s-router .sheet>.dark{position:absolute;z-index:-1;inset:-120px 0 0;margin:0;background:linear-gradient(180deg,rgba(23,10,43,0) 0,rgba(23,10,43,.7) 120px,#170A2B 260px)}
 html.tall #s-router .top{display:grid;grid-template-columns:1fr auto;align-items:center;gap:0 20px}
 html.tall #s-router .top h3{grid-area:2/1/3/3;font-size:60px}
@@ -374,7 +378,7 @@ html.tall #s-router .fold .chips [aria-pressed=true]::after{content:"";width:18p
 html.tall #s-router .sug{left:auto;right:0;width:max(100%,600px);top:calc(100% + 10px);padding:8px;border-radius:26px}
 html.tall #s-router .sug button{min-height:88px;align-items:center;padding:0 20px;border-radius:20px;font-size:32px}
 html.tall #s-router .sug button i{font-size:27px}
-html.tall #s-router .sheet>.go{position:sticky;z-index:1;bottom:0;margin:0;padding:18px 44px 138px;gap:16px;background:linear-gradient(180deg,rgba(23,10,43,0),#170A2B 22px)}
+html.tall #s-router .go{position:absolute;z-index:1;left:0;right:0;bottom:0;height:252px;padding:18px 44px 138px;gap:16px;background:linear-gradient(180deg,rgba(23,10,43,0),#170A2B 22px)}
 html.tall #s-router .go .btn--go{flex:1}
 html.tall #s-router .go .btn--s{min-height:96px;border-radius:22px}
 html.tall #s-router .typing .web{margin-bottom:calc(var(--fh)*.72)}
@@ -3550,10 +3554,11 @@ const open = async (el, r, x, slow = 900) => {
   if (x.fast || !slow) return; const o = { duration: slow, easing: 'cubic-bezier(.6,0,.12,1)', fill: 'none' };
   im.animate([{ transform: `translate(${tx}px,${ty}px) scale(${s})` }, { transform: 'none' }], o); await big.animate([{ clipPath: `inset(${box.top}px ${W - box.right}px ${H - box.bottom}px ${box.left}px round ${rr}px)` }, { clipPath: 'inset(0px 0px 0px 0px round 0px)' }], o).finished.catch(() => {});
 };
+const top0 = (el) => { const n = $('.roll', el); if (n) n.scrollTop = 0; };
 const form = (el, r) => {
   const R = SG.ROUTES[r], S = SG.st, f = $('form', el); $('h3', el).textContent = T[r];
   $('.chips', el).innerHTML = [...R.list.map((id) => [id, SG.TRADES[id].short || SG.TRADES[id].name]), ['other', SG.OTHER[r].name]].map(([id, n]) => `<button type="button" data-id="${id}" aria-pressed="${S.trade === id}">${n}</button>`).join('');
-  f.q.value = S.q; f.svc.value = S.svc; f.biz.value = S.biz; f.town.value = S.town ? SG.t('townst') : ''; f.site.value = S.site; f.fresh.value = S.fresh; f.classList.toggle('isother', S.trade === 'other'); if (SG.view.tall) { f.classList.toggle('fold', !!S.trade); f.scrollTop = 0; } note(el);
+  f.q.value = S.q; f.svc.value = S.svc; f.biz.value = S.biz; f.town.value = S.town ? SG.t('townst') : ''; f.site.value = S.site; f.fresh.value = S.fresh; f.classList.toggle('isother', S.trade === 'other'); if (SG.view.tall) { f.classList.toggle('fold', !!S.trade); top0(el); } note(el);
 };
 const note = (el, name, say) => { $$('[data-l]', el).forEach((n) => { n.textContent = n.dataset.l === name ? say : n.dataset.w; n.classList.toggle('hint', n.dataset.l === name); }); };
 const ready = (S) => !SG.edit && S.trade && S.biz && (S.town || (S.route === 'lead' && S.st)) && (S.trade !== 'other' || S.q || S.svc);
@@ -3563,7 +3568,7 @@ const doors = (el) => { mode = 'doors'; el.dataset.ink = 1; if (SG.now().id === 
 let passed = '';
 const start = (el) => {
   const f = $('form', el), S = SG.st, tv = f.town.value.trim(); save(el);
-  if (!S.trade) { note(el, 'kind', 'Pick a kind of business first'); if (SG.view.tall) f.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+  if (!S.trade) { note(el, 'kind', 'Pick a kind of business first'); if (SG.view.tall) $('.roll', el).scrollTo({ top: 0, behavior: 'smooth' }); return; }
   if (S.trade === 'other' && !S.q && !S.svc) { note(el, 'q', 'Type one search first'); write(el, f.q); return; }
   if (tv && !SG.town(tv) && passed !== tv) { passed = tv; note(el, 'town', 'Town not found. Pick one from the list'); write(el, f.town); f.town.select(); if (SG.view.tall) el._towns(); return; }
   SG.edit = false; passed = ''; if (SG.view.tall) return away(el); el.classList.remove('set'); SG.go('scene');
@@ -3607,14 +3612,15 @@ const grow = async (el, r, x, full, cut, off = () => {}) => {
 const rise = async (el, r, x, cut) => { let g; await new Promise((off) => { g = grow(el, r, x, false, cut, off); }); if (!cut) await pause(x, 400); if (x.dead || mode !== 'set') return; el.classList.add('set'); $('.form', el).inert = false; $('.doors', el).inert = true; await g; far(el, r); };
 const away = async (el) => { const x = X, r = SG.st.route; mode = 'go'; const i = $('input:focus', el); if (i) i.blur(); await Promise.race([far(el, r), pause(x, 1500)]); if (x.dead) return; el.classList.remove('set'); el.classList.add('full'); put(el, REST); await fly(el, r, head(el, r), REST, 760); if (!x.dead) on(); };
 const sink = async (el) => { const x = X, r = SG.st.route; mode = 'go'; el.classList.remove('set'); pause(x, 170).then(() => SG.ink(1)); await fly(el, r, shelf(r, card(el, r)), head(el, r), 560, card(el, r), true); if (!x.dead) doors(el); };
-const rest = (el) => { el.classList.remove('full'); $$('.big>div,.world,.nx', el).forEach((n) => n.getAnimations && n.getAnimations().forEach((a) => a.cancel())); const f = $('form', el); f._up = null; f.classList.remove('typing'); f.scrollTop = 0; };
+const rest = (el) => { el.classList.remove('full'); $$('.big>div,.world,.nx', el).forEach((n) => n.getAnimations && n.getAnimations().forEach((a) => a.cancel())); const f = $('form', el); f._up = null; f.classList.remove('typing'); top0(el); };
 const dusk = async (el) => {
   const r = SG.st.route, w = $('.wide', el), n = $('.nx', el), f = $('.far', el), u = CUT[land(r)][0], ok = () => n.getAttribute('src') === u && SG.st.route === r && el.classList.contains('open'); if (r !== 'home' || !el.classList.contains('open') || (n.getAttribute('src') || w.getAttribute('src')) === u) return; n.src = u; await n.decode().catch(() => {}); if (!ok()) return;
   f.style.opacity = 0; lay(el, r, 1); if (!el.classList.contains('full')) put(el, head(el, r)); await n.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 700, fill: 'forwards' }).finished.catch(() => {}); if (!ok()) return; w.src = u; await w.decode().catch(() => {}); n.getAnimations().forEach((a) => a.cancel()); n.removeAttribute('src'); await far(el, r); f.style.opacity = '';
 };
 const build = (el) => {
   if ($('.sheet', el)) return;
-  const f = $('form', el), sh = document.createElement('div'), dk = document.createElement('i'); sh.className = 'sheet'; dk.className = 'dark'; sh.append(dk, ...f.children); f.append(sh); [...sh.children].forEach((n, i) => n.style.setProperty('--n', n.matches('.go') ? 0 : i)); $('.top', el).prepend($('[data-back]', el));
+  const f = $('form', el), go = $('.go', el), rl = document.createElement('div'), sh = document.createElement('div'), dk = document.createElement('i'); rl.className = 'roll'; sh.className = 'sheet'; dk.className = 'dark'; sh.append(dk, ...[...f.children].filter((n) => n !== go)); rl.append(sh); f.prepend(rl); [...sh.children].forEach((n, i) => n.style.setProperty('--n', i));
+  $('.top', el).prepend($('[data-back]', el));
   $('.big>div', el).innerHTML = '<div class="world"><i class="sky"></i><i class="gnd"></i><img class="wide" alt=""><img class="wide nx" alt=""><img class="far" alt=""></div>';
   $$('.dr img', el).forEach((n) => { const k = Object.values(CUT).find((c) => n.src.endsWith(c[0]) || n.dataset.tall === c[0]); n.style.setProperty('--py', k[6] * 100 + '%'); n.style.setProperty('--near', k[7]); });
   const at = { autocorrect: 'off', spellcheck: 'false', autocomplete: 'off' }; for (const [n, cap, key] of [['q', 'none', 'next'], ['svc', 'none', 'next'], ['biz', 'words', 'next'], ['town', 'words', 'done'], ['site', 'none', 'next'], ['fresh', 'none', 'done']]) for (const [k, v] of Object.entries({ ...at, autocapitalize: cap, enterkeyhint: key })) f[n].setAttribute(k, v);
@@ -3622,14 +3628,14 @@ const build = (el) => {
 const halt = (el) => $$('.sheet>*', el).forEach((n) => n.getAnimations().forEach((a) => a.cancel()));
 const glide = (el, change, ms = 460, from = 0) => { const P = [...$('.sheet', el).children], box = () => P.map((n) => n.getBoundingClientRect()), a = box(); halt(el); change(); const b = box(); P.forEach((n, i) => { if (!b[i].height) return; const was = a[i].height, K = n.matches('.kinds'), d = was ? ((K && from) || a[i].top) / SG.view.k - b[i].top / SG.view.k : 40, soft = !was || (K && Math.abs(was - b[i].height) > 2); if (soft || Math.abs(d) > 1) n.animate([{ transform: `translateY(${d}px)`, opacity: K && from ? .6 : soft ? 0 : 1 }, { transform: 'none', opacity: 1 }], { duration: ms, delay: from && !was ? 30 + i * 28 : 0, fill: 'backwards', easing: 'cubic-bezier(.22,.8,.24,1)' }); }); };
 const kind = async (el, b) => { const f = $('form', el), x = X; if (f.classList.contains('fold')) return glide(el, () => f.classList.remove('fold')); const C = $$('.chips button', el), clear = () => C.forEach((n) => n.getAnimations().forEach((a) => a.cancel())); clear(); C.forEach((n) => { n.setAttribute('aria-pressed', n === b); if (n !== b) n.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 190, delay: 60, fill: 'forwards' }); }); note(el); SG.set({ trade: b.dataset.id });
-  await pause(x, 230); if (b.getAttribute('aria-pressed') !== 'true' || mode !== 'set') return; const at = b.getBoundingClientRect().top; glide(el, () => { f.classList.add('fold'); f.classList.toggle('isother', b.dataset.id === 'other'); f.scrollTop = 0; }, 460, at); clear(); };
-const lift = (el, i) => { const f = $('form', el); if (f._up === i) return; f._up = i; pause(X, 60).then(() => scrollTo(0, 0)); halt(el); f.classList.add('typing'); f.scrollTop += i.closest('.field').getBoundingClientRect().top / SG.view.k - 152; $('.form', el).classList.add('scr'); $$('.sheet>:not(.dark)', el).forEach((n) => n.animate([{ opacity: 0 }, { opacity: 1 }], 220)); };
-const drop = (el) => { const f = $('form', el); f._up = null; scrollTo(0, 0); glide(el, () => { f.classList.remove('typing'); f.scrollTop = 0; }); };
+  await pause(x, 230); if (b.getAttribute('aria-pressed') !== 'true' || mode !== 'set') return; const at = b.getBoundingClientRect().top; glide(el, () => { f.classList.add('fold'); f.classList.toggle('isother', b.dataset.id === 'other'); top0(el); }, 460, at); clear(); };
+const lift = (el, i) => { const f = $('form', el); if (f._up === i) return; f._up = i; pause(X, 60).then(() => scrollTo(0, 0)); halt(el); f.classList.add('typing'); $('.roll', el).scrollTop += i.closest('.field').getBoundingClientRect().top / SG.view.k - 152; $('.form', el).classList.add('scr'); $$('.sheet>:not(.dark)', el).forEach((n) => n.animate([{ opacity: 0 }, { opacity: 1 }], 220)); };
+const drop = (el) => { const f = $('form', el); f._up = null; scrollTo(0, 0); glide(el, () => { f.classList.remove('typing'); top0(el); }); };
 const all = (i) => i.setSelectionRange(0, i.value.length);
 const hands = (el, x) => {
-  const f = $('form', el), fr = $('.form', el); let at = null, k = 0;
+  const f = $('form', el), fr = $('.form', el), rl = $('.roll', el); let at = null, k = 0;
   x.on($('[data-copy]', el), 'click', () => { const t = $('.toast'); t.style.bottom = 262 * SG.view.k + 'px'; setTimeout(() => { t.style.bottom = ''; }, 2700); });
-  x.on(f, 'scroll', () => fr.classList.toggle('scr', f.scrollTop > 6), { passive: true });
+  x.on(rl, 'scroll', () => fr.classList.toggle('scr', rl.scrollTop > 6), { passive: true });
   x.on(f, 'touchstart', (e) => { const t = e.touches; at = t.length === 1 ? [t[0].clientX, t[0].clientY, e.timeStamp] : null; }, { passive: true });
   x.on(f, 'touchend', (e) => {
     const c = e.changedTouches[0]; if (!at || !e.cancelable || e.timeStamp - at[2] > 500 || Math.hypot(c.clientX - at[0], c.clientY - at[1]) > 12) return; const n = e.target.closest('.field'), i = n && $('input', n), now = $('input:focus', f);
