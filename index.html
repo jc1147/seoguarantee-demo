@@ -88,7 +88,7 @@ b,strong{font-weight:600}
 [data-fx=swing] .w>span{transform-origin:0 100%}[data-fx=swing]:not(.in) .w>span{transform:rotate(-14deg) translateY(.5em);opacity:0}
 [data-in]{transition:transform .7s var(--ease),opacity .45s;transition-delay:calc(var(--d,0)*80ms)}
 [data-in]:not(.in){opacity:0;transform:translateY(30px)}
-[data-in][data-at]:not(.in){transition-delay:0s} 
+:is([data-at],[data-until])[data-in]:not(.in){transition-delay:0s} 
 [data-in=left]:not(.in){transform:translateX(-50px)}[data-in=right]:not(.in){transform:translateX(50px)}
 [data-in=zoom]:not(.in){transform:scale(.88)}[data-in=pop]{transition-timing-function:var(--spring)}[data-in=pop]:not(.in){transform:scale(.7)}
 [data-in=fade]:not(.in){transform:none}
@@ -162,6 +162,7 @@ input[type=range]::-moz-range-thumb{width:44px;height:44px;border:0;border-radiu
 .hush{position:absolute;display:none;right:calc((92px + var(--bx))*var(--k));top:calc((24px + var(--by)*.5)*var(--k));align-items:center;justify-content:center;gap:.55em;width:calc(330px*var(--k));height:calc(96px*var(--k));padding:0 0 0 calc(20px*var(--k));font:600 calc(22px*var(--k))/1 var(--fb);color:#fff;opacity:0;transition:opacity .22s}
 #hud[data-off="1"] .hush,#hud[data-off="2"] .hush{display:flex}.hush:hover,.hush:focus-visible{opacity:1}
 .hush::before{content:"";position:absolute;inset:calc(18px*var(--k)) 0 calc(18px*var(--k)) calc(20px*var(--k));border-radius:999px;background:rgba(26,11,46,.72);box-shadow:inset 0 0 0 1px rgba(217,204,245,.34);z-index:-1}.hush .ic{font-size:1.15em}
+.hush::after{content:"";position:absolute;inset:calc((24px + var(--by)*.5)*-1*var(--k)) calc((92px + var(--bx))*-1*var(--k)) 0 0}
 .tall .hush{right:calc(24px*var(--k));top:calc(16px*var(--k));height:calc(88px*var(--k));width:calc(300px*var(--k))}
 .pan{position:fixed;inset:0;z-index:80;display:grid;visibility:hidden;color:#fff}
 .pan::before{content:"";position:absolute;inset:0;background:radial-gradient(70vw 60vw at 84% 8%,#2B1259,rgba(43,18,89,0) 70%),#0B0518;opacity:0;transition:opacity .3s}
@@ -1807,6 +1808,7 @@ html.tall #s-ai .st .src{margin-top:16px;font-size:24px}
 #s-promise .lc{font-size:98.3px}
 #s-promise .dates{position:absolute;left:112px;top:507px;white-space:nowrap;color:#fff}
 #s-promise .dates b{color:var(--go)}
+#s-promise .dates:not(.in){transition:opacity .18s,transform 0s .18s} 
 #s-promise .fine{position:absolute;left:112px;top:0;white-space:nowrap}
 #s-promise .fine a{margin-left:10px;color:#fff;font-weight:600;text-underline-offset:6px;text-decoration-thickness:2px}
 #s-promise .fine a:hover{color:var(--go)}
@@ -1865,7 +1867,6 @@ html.tall #s-promise h2{left:44px;width:calc(var(--fw) - 88px);height:auto}
 html.tall #s-promise .l{position:static}
 html.tall #s-promise .l>span{position:absolute;left:0;top:0;white-space:nowrap;letter-spacing:-.025em;transform-origin:0 0}
 html.tall #s-promise .dates{left:44px;top:var(--dt);width:12.4em;font-size:var(--dates);line-height:1.22;white-space:normal}
-html.tall #s-promise .dates:not(.in){transition:opacity .22s,transform 0s .22s}
 html.tall #s-promise .fine{left:44px;top:var(--fine);width:calc(var(--fw) - 88px);font-size:27px;line-height:35px;white-space:normal;text-wrap:balance}
 html.tall #s-promise .fine a{position:absolute;left:0;top:calc(var(--act) - var(--fine));height:88px;margin:0;display:flex;align-items:center;font-size:28px;white-space:nowrap}
 html.tall #s-promise .led{left:0;top:0;width:var(--fw);height:var(--fh);pointer-events:none}
@@ -2106,11 +2107,12 @@ html.tall #s-cases .line{left:44px;right:44px;top:calc(150px + var(--fw)*.42);te
 #s-county .num{position:absolute;left:105px;top:446px;height:170px;font-size:226px;line-height:170px;font-variant-numeric:normal;white-space:nowrap;transition:opacity .25s}
 #s-county .say{position:absolute;left:112px;top:644px;width:660px;transition:opacity .2s}
 #s-county .say p{transition:opacity .45s,transform .65s var(--ease)}
-#s-county .say .us{margin-top:12px;transition-delay:.14s}
+#s-county .say .of{font-size:36px;line-height:1.18}
+#s-county .say .us{margin-top:12px;white-space:nowrap;transition-delay:.14s}
 #s-county.nil .num,#s-county.nil .say p{opacity:0;transition:none}
 #s-county.nil .say p{transform:translateY(24px)}
 #s-county .us b{color:#FFC906}
-#s-county .ads{position:absolute;left:112px;top:852px;line-height:1.42;opacity:0;transform:translateY(26px)}
+#s-county .ads{position:absolute;left:112px;top:882px;line-height:1.42;opacity:0;transform:translateY(26px)}
 #s-county.told .ads{opacity:1;transform:none;transition:opacity .5s,transform .7s var(--ease)}
 #s-county .ads a{text-underline-offset:6px;text-decoration-thickness:2px;text-decoration-color:rgba(255,201,6,.75)}
 #s-county .src{position:absolute;left:112px;bottom:60px}
@@ -2135,7 +2137,7 @@ html.tall #s-county .src .ph{display:inline}
 html.tall #s-county .num{margin-left:-7px;height:.742em;font-size:clamp(204px,calc(var(--fh)*.17 + 24px),272px);line-height:.742em}
 html.tall #s-county .say{margin-top:calc(var(--g)*1.2)}
 html.tall #s-county .of{min-height:2.32em;font-size:clamp(33px,calc(var(--fh)*.02 + 10px),40px);line-height:1.16}
-html.tall #s-county .say .us{min-height:2.72em;margin-top:calc(var(--g)*.6);font-size:clamp(26px,calc(var(--fh)*.01 + 15px),28px);line-height:1.36}
+html.tall #s-county .say .us{white-space:normal;min-height:2.72em;margin-top:calc(var(--g)*.6);font-size:clamp(26px,calc(var(--fh)*.01 + 15px),28px);line-height:1.36}
 html.tall #s-county .seg{order:1;margin-top:var(--g)}
 html.tall #s-county .seg button{flex:1 1 auto;min-height:88px;padding:8px 12px;font-size:29px}
 html.tall #s-county .ads{order:2;margin-top:calc(var(--g)*1.3);font:400 clamp(26px,calc(var(--fh)*.01 + 14px),30px)/1.4 var(--fb)}
@@ -4314,7 +4316,7 @@ html.tall #s-license .tag.dn::after{top:auto;bottom:100%}
     <div class="say"><h2 class="t1" data-fx="steps">See it built.<br>Then decide.</h2></div>
     <ol>
       <li><div data-at="1" data-in="left"><h3 class="t2">Deposit</h3><p class="lead"><b>100% refundable.</b> It gets us started.</p></div></li>
-      <li><div data-at="2" data-in="left"><h3 class="t2">Onboarding</h3><p class="lead">We learn your business, assess your market and agree your key phrases with you in writing.</p></div></li>
+      <li><div data-at="2" data-in="left"><h3 class="t2">Onboarding</h3><p class="lead">We learn your business, assess your market and agree on your key phrases with you in writing.</p></div></li>
       <li><div data-at="3" data-in="left"><h3 class="t2">We build your website</h3><p class="lead">You watch it come together. <b>No other payment yet.</b></p></div></li>
     </ol>
   </div>
@@ -4458,7 +4460,7 @@ html.tall #s-license .tag.dn::after{top:auto;bottom:100%}
     <p class="p say was">From their ranking report: before, <b>none of the six</b> was in the top 100. After, <b>every one</b> was in the top 3.</p>
     <div class="cnt" data-in style="--d:4"><span class="t3 dy">Day</span><b class="num" data-over>0</b><span class="t3 of">of 6 in<br>the top 3</span></div>
     <div class="seg" role="group" aria-label="Before or after" data-in="fade" style="--d:7"><button type="button">Day 0</button><button type="button">Day 60</button></div>
-    <div class="ft" data-in="fade" style="--d:10"><a class="btn btn--ln btn--s" href="https://seoguarantee.com/results/fast-affordable-air" target="_blank" rel="noopener">See their story<svg class="ic"><use href="#i-right"/></svg></a><p class="sm">Past rankings are not<br>a promise of yours.</p></div>
+    <div class="ft" data-in="fade" style="--d:10"><p class="sm">Past rankings are not<br>a promise of yours.</p></div>
     <ol class="brd"></ol>
   </div>
 </section>
@@ -4512,7 +4514,7 @@ html.tall #s-license .tag.dn::after{top:auto;bottom:100%}
     <div class="fig num" data-over data-in="fade" style="--d:5"><span class="tens">5</span><span class="end"><span class="ones">8</span><span class="of t3">of 58<br>counties</span></span><span class="end to10"><span class="to">to</span>10</span></div>
     <p class="say p" data-until="1" data-in style="--d:9">During our service: top 3 for its key phrases in every county in California.</p>
     <p class="wk t3" data-at="1" data-in style="--d:5">leads a week from ChatGPT, right now.</p>
-    <div class="ft" data-in="fade" style="--d:13"><a class="btn btn--ln btn--s" href="https://seoguarantee.com/results/liquor-license-agents" target="_blank" rel="noopener">See their story<svg class="ic"><use href="#i-right"/></svg></a><div class="note sm"><p>Past results are not a promise of yours.</p></div></div>
+    <div class="ft" data-in="fade" style="--d:13"><div class="note sm"><p>Past results are not a promise of yours.</p></div></div>
     <div class="site"><div class="win" data-mock role="img" aria-label="Illustration: somebody asks ChatGPT for a liquor license in California, and it names Liquor License Agents"><div class="cg-t"><img data-src="a/brands/chatgpt.svg" alt=""><b>ChatGPT</b><svg class="ic" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5"/></svg><span>Illustration</span></div><p class="cg-q">Who can help me get a liquor license in California?</p><p class="cg-a"><b>Liquor License Agents</b> <i>is a liquor license broker in California.</i> <i class="cg-x">They help you buy a license, sell one,</i> <i class="cg-x">or get a conditional use permit.</i></p><div class="cg-i"><svg class="ic"><use href="#i-plus"/></svg>Ask anything</div></div></div>
     <span class="tag" aria-hidden="true"></span>
   </div>
@@ -4582,7 +4584,7 @@ SG.TRADES = {
     q: ['movers near me', 'moving companies near me'], why: 'Booked by date, from a short list with good reviews.', lead: 0, leadSay: '', src: 'all',
     svc: ['Local moves', 'Long distance', 'Packing', 'Office moves', 'Storage', 'Piano moving'], ask: 'Which movers can help me in {town}?', ans: 'handles local moves, packing and storage in {town}.' },
   restoration: { route: 'home', name: 'Mold remediation and restoration', short: 'Mold and restoration', one: 'restoration company', a: 'a restoration company', many: 'restoration companies', cust: 'homeowners', cust1: 'homeowner', unit: 'job',
-    q: ['water damage restoration near me', 'mold removal near me'], why: 'Water on the floor tonight. The most expensive lead of 27 home services.', lead: 595, leadSay: '$595', leadNote: 'water damage. $295 for mold', src: 'home',
+    q: ['water damage restoration near me', 'mold removal near me'], why: 'Water on the floor tonight, and the first good company that answers gets the job.', lead: 595, leadSay: '$595', leadNote: 'water damage. $295 for mold', src: 'home',
     svc: ['Water damage', 'Mold removal', 'Fire damage', 'Flood cleanup', 'Sewage cleanup', 'Storm damage'], ask: 'There is water on my floor in {town}. Who do I need?', ans: 'handles water damage, mold removal and flood cleanup in {town}.' },
   homecare: { route: 'home', name: 'Home care and senior living', short: 'Home care, senior living', one: 'home care provider', a: 'a home care provider', many: 'home care providers', cust: 'families', cust1: 'family', unit: 'client', gentle: 1,
     q: ['home care near me for elderly', 'assisted living near me'], why: 'A son or daughter often does the searching, and needs an answer soon.', lead: 74, leadSay: '$74', src: 'health',
@@ -4648,7 +4650,7 @@ SG.QUESTIONS = [
   ['What if you miss a date?', ['<b>Billing stops. The work does not.</b>', 'We keep going until that goal is reached, and you are not billed for it until then. The next date moves back by the same number of days.', 'Fees for work already done stay as they are.'], 0, G],
   ['Do I qualify?', ['We look at your business, your website, your Google Business Profile and who already shows up. Then we <b>tell you in writing</b>.', 'If you do not qualify, you get your deposit back.'], 0, G],
   ['Google says nobody can guarantee a ranking.', ['Right: nobody can promise you the number 1 spot, and we never do.', 'What we put in writing is <b>a share of your agreed key phrases, by set dates</b>. If we miss a date, billing stops.'], 'Google says nobody can', G],
-  ['Who picks the key phrases?', ['We list every way a customer could search for a business like yours, then agree the list with you <b>in writing</b>.', 'Searches for your own business name do not count. You should show up for those already.'], 0, G],
+  ['Who picks the key phrases?', ['We list every way a customer could search for a business like yours, then agree on the list with you <b>in writing</b>.', 'Searches for your own business name do not count. You should show up for those already.'], 0, G],
   ['How will I know it is working?', ['On each date we search <b>every phrase on your list</b> and send you the result: there or not there, in each of the three places.', 'You can ask for the same report at any time in between.'], 0, G],
   ['When does it not apply?', ['Only for reasons outside our work: your website or profile is down, somebody else changes our pages, you change your name, address or services without telling us, a payment is over 30 days late, or a law or a disaster stops the work.', '<b>Google changing its rules is not one of them.</b>'], 0, G],
   ['What if I change my mind?', ['Your deposit is <b>100% refundable</b>.', 'We onboard you and build your website first. When it is ready to publish, you decide: sign up, or take your deposit back.'], 0, P],
@@ -7553,7 +7555,7 @@ SG.WALL = {
       case 'town': return town; case 'townst': return S.town ? (S.st ? `${S.town}, ${S.st}` : S.town) : 'your town'; case 'state': return state; case 'area': return area;
       case 'one': case 'a': case 'many': case 'cust': case 'cust1': case 'unit': case 'why': return t[key]; case 'two': return t.two || 'places'; case 'units': return /[^aeiou]y$/.test(t.unit) ? t.unit.slice(0, -1) + 'ies' : /(s|x|ch|sh)$/.test(t.unit) ? t.unit + 'es' : t.unit + 's';
       case 'Many': return t.many[0].toUpperCase() + t.many.slice(1); case 'trade': return t.short || t.name; case 'q1': return t.q[0]; case 'q2': return t.q[1];
-      case 'qtown': return t.q[0].replace(/ near me.*$/i, '') + (S.town ? ' ' + S.town.toLowerCase() : ' near me'); case 'ask': return (/\{town\}/.test(t.ask) && !S.town) || (/\{state\}/.test(t.ask) && !NAMES[S.st]) ? t.ask.replace(/ in \{(town|state)\}/, '') : say(t.ask); case 'ans': return say(t.ans);
+      case 'qtown': return SG.base(t.q[0]) + (S.town ? ' ' + S.town.toLowerCase() : ' near me'); case 'ask': return (/\{town\}/.test(t.ask) && !S.town) || (/\{state\}/.test(t.ask) && !NAMES[S.st]) ? t.ask.replace(/ in \{(town|state)\}/, '') : say(t.ask); case 'ans': return say(t.ans);
       case 'lead': return t.leadSay || SG.LEADAVG.leadSay; case 'leadnote': return t.leadSay ? t.leadNote || '' : SG.LEADAVG.leadNote; case 'site': return host(SG.url(S.site)) || 'yourwebsite.com';
       default: return '';
     }
@@ -7564,7 +7566,7 @@ SG.WALL = {
   SG.n = (v) => Math.round(v).toLocaleString('en-US'); SG.money = (v) => '$' + Math.round(v).toLocaleString('en-US'); SG.host = host;
   SG.iso = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; SG.plus = (iso, n) => { const [y, m, d] = iso.split('-').map(Number); return SG.iso(new Date(y, m - 1, d + n)); }; SG.day = (iso, week) => { const [y, m, d] = iso.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('en-US', week ? { weekday: 'long', month: 'long', day: 'numeric' } : { month: 'long', day: 'numeric', year: 'numeric' }); };
   SG.startDay = () => (/^\d{4}-\d\d-\d\d$/.test(S.start) && S.start > SG.iso() ? S.start : SG.iso());
-  SG.look = (k) => { const t = SG.trade(), e = encodeURIComponent, near = S.town ? `${t.q[0].replace(/ near me.*$/i, '')} ${S.town}${S.st ? ' ' + S.st : ''}` : t.q[0]; return { google: 'https://www.google.com/search?q=' + e(near), maps: 'https://www.google.com/maps/search/' + e(near), ai: 'https://chatgpt.com/?q=' + e(SG.t('ask')), gai: 'https://www.google.com/search?q=' + e(SG.t('ask')), speed: S.site ? 'https://pagespeed.web.dev/analysis?url=' + e(SG.url(S.site)) : 'https://pagespeed.web.dev/', trends: `https://trends.google.com/trends/explore?date=today%205-y&geo=US${S.st ? '-' + S.st : ''}&q=` + e(t.q[0].replace(/ near me.*$/i, '')) }[k]; };
+  SG.look = (k) => { const t = SG.trade(), e = encodeURIComponent, near = S.town ? `${t.q[0].replace(/ near me.*$/i, '')} ${S.town}${S.st ? ' ' + S.st : ''}` : t.q[0]; return { google: 'https://www.google.com/search?q=' + e(near), maps: 'https://www.google.com/maps/search/' + e(near), ai: 'https://chatgpt.com/?q=' + e(SG.t('ask')), gai: 'https://www.google.com/search?udm=50&q=' + e(SG.t('ask')), speed: S.site ? 'https://pagespeed.web.dev/analysis?url=' + e(SG.url(S.site)) : 'https://pagespeed.web.dev/', trends: `https://trends.google.com/trends/explore?date=today%205-y&geo=US${S.st ? '-' + S.st : ''}&q=` + e(t.q[0].replace(/ near me.*$/i, '')) }[k]; };
   let list = [], cur = null, step = 0, live = [], busy = null; const slide = (id) => D.getElementById('s-' + id);
   const plan = () => { const have = (id) => slide(id); list = (SG.ROUTES[SG.route()].run).filter((id) => have(id) && (id === cur || !SG.WHEN || !SG.WHEN[id] || SG.WHEN[id](S))); if (Q.has('only')) list = Q.get('only').split(',').filter(have); H.dataset.route = SG.route(); };
   SG.list = () => list.slice(); SG.now = () => ({ id: cur, step, steps: steps(cur) });
@@ -7859,15 +7861,15 @@ SG.WALL = {
   SG.aiScan = () => { const l = (S.scan.ai || []).filter(Boolean).map((a) => ({ q: a.q || SG.t('ask'), yes: !!a.yes })); return l.length ? { ...l[0], yes: l.some((a) => a.yes), list: l } : null; };
   SG.checked = (what = 'scan') => { const w = S.web || {}, days = (...a) => a.map((x) => (x || {}).at).filter((x) => /^\d{4}-\d{2}-\d{2}$/.test(x || '')).sort()[0], d = what === 'speed' ? days(w.old, w.new) || w.at : what === 'find' ? days(w.find) || w.at : (S[what] || {}).at; if (!/^\d{4}-\d{2}-\d{2}$/.test(d || '')) return ''; const [y, m, k] = d.split('-').map(Number); return new Date(y, m - 1, k).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }); };
   SG.four = () => {
-    const c = S.check, o = { by: {} }, m = SG.scan(0), p = (S.scan.page || [])[0], a = S.scan.ai || [], w = SG.speed().old, said = p && p.n !== '' && p.n !== null && p.n !== undefined, scan = { map: m && m.of ? (m.top >= m.of / 2 ? 'top' : m.top || m.seen !== 0 ? 'low' : 'none') : '', page: said ? (num(p.n) > 0 && num(p.n) <= 10 ? 'one' : num(p.n) > 10 ? 'low' : 'none') : '', ai: a.length ? (a.some((x) => x.yes) ? 'yes' : 'no') : '', speed: w ? (w.lcp ? (w.lcp <= 2.5 ? 'fast' : 'slow') : w.score >= 90 ? 'fast' : 'slow') : '' };
+    const c = S.check, o = { by: {} }, m = SG.scan(0), p = (S.scan.page || [])[0], a = S.scan.ai || [], w = SG.speed().old, said = p && p.n !== '' && p.n !== null && p.n !== undefined, scan = { map: m && m.of ? (m.top >= m.of / 2 ? 'top' : m.top || m.seen !== 0 ? 'low' : 'none') : '', page: said ? (num(p.n) > 0 && num(p.n) <= 10 ? 'one' : num(p.n) > 10 ? 'low' : 'none') : '', ai: a.length ? (a.some((x) => x.yes) ? 'yes' : 'no') : '', speed: !w ? '' : w.lcp ? (w.lcp <= 2.5 ? 'fast' : w.lcp <= 4 && w.score >= 90 ? '' : 'slow') : w.score >= 90 ? 'fast' : 'slow' };
     for (const k of ['map', 'page', 'ai', 'speed']) { o[k] = c[k] || scan[k]; o.by[k] = c[k] ? 'hand' : scan[k] ? 'scan' : ''; } return o;
   };
   SG.rivals = (n = 2) => { const m = SG.scan(0), t = SG.trade(), a = (m ? m.rivals : []).slice(0, n).map((r) => ({ ...r, real: true })), plain = [`Another ${t.one}`, `One more ${t.one}`, `A ${t.one} across town`.replace(/^A (?=[aeiou])/i, 'An '), `A ${t.one} nearby`.replace(/^A (?=[aeiou])/i, 'An '), `A new ${t.one}`]; for (let i = 0; a.length < n; i++) a.push({ name: plain[i % plain.length], stars: [4.6, 4.4, 4.7, 4.3, 4.5][i % 5], reviews: [212, 87, 154, 61, 33][i % 5], real: false }); return a; };
   const side = (w) => { if (!w) return null; const o = { score: num(w.score), fcp: num(w.fcp), lcp: num(w.lcp) }; return o.score === null && o.lcp === null ? null : o; };
   SG.speed = () => ({ old: side(S.web.old), new: side(S.web.new) });
   SG.FINDS = {
-    notitle: ['pages have no title', 'Google has to make up the headline people click on.'], duptitle: ['pages share a title with another page', 'Google cannot tell them apart.'], nodesc: ['pages have no description', 'Google picks a random line instead.'], dupdesc: ['pages repeat a description', 'Two pages, one text: nobody knows which to open.'], noh1: ['pages have no headline', 'It is the first thing Google reads.'],
-    thin: ['pages say almost nothing', 'Under 300 words is rarely enough to rank.'], dup: ['pages repeat other pages', 'Copies compete with each other.'], broken: ['links lead nowhere', 'Visitors hit a dead end, and so does Google.'], error: ['pages do not open', 'Whoever clicks them is gone.'], orphan: ['pages are not linked from anywhere', 'If your own site does not link to it, Google rarely finds it.'], noalt: ['pictures have no description', 'Google cannot see pictures, it reads their text.'], nocity: ['pages never say where you work', 'Google cannot guess your town.'], nosvc: ['of your services have no page', 'No page, nothing to rank.']
+    notitle: ['pages have no title', 'Google has to make up the headline people click on.'], duptitle: ['pages share a title with another page', 'Google cannot tell them apart.'], nodesc: ['pages have no description', 'Google picks a line from the page, and you have no say in it.'], dupdesc: ['pages repeat a description', 'Two pages, one text: nobody knows which to open.'], noh1: ['pages have no headline', 'Nobody sees at a glance what the page is about.'],
+    thin: ['pages say almost nothing', 'A short page leaves your customer’s questions open.'], dup: ['pages repeat other pages', 'Copies compete with each other.'], broken: ['links lead nowhere', 'Visitors hit a dead end, and so does Google.'], error: ['pages do not open', 'Whoever clicks them is gone.'], orphan: ['pages are not linked from anywhere', 'If your own site does not link to it, Google rarely finds it.'], noalt: ['pictures have no description', 'That text tells Google what a picture shows.'], nocity: ['pages never say where you work', 'Google cannot guess your town.'], nosvc: ['of your services have no page', 'No page, nothing to rank.']
   };
   const ONE = { pages: 'page', have: 'has', share: 'shares', repeat: 'repeats', say: 'says', links: 'link', lead: 'leads', do: 'does', are: 'is', pictures: 'picture' }, one = (s) => s.replace(/^of your services have/, 'of your services has').replace(/^(pages|links|pictures) (\w+)/, (m, a, b) => `${ONE[a]} ${ONE[b] || b}`).replace(/^page repeats other pages$/, 'page repeats another page').replace(/^page never say /, 'page never says ');
   SG.finds = () => { const f = S.web.find || {}, ex = f.ex || {}, all = num(f.pages) || 0; return Object.keys(SG.FINDS).map((k) => ({ k, n: num(f[k]) || 0, of: /broken|noalt|nosvc/.test(k) ? 0 : all, say: num(f[k]) === 1 ? one(SG.FINDS[k][0]) : SG.FINDS[k][0], why: SG.FINDS[k][1], ex: (ex[k] || []).slice(0, 4) })).filter((x) => x.n > 0).sort((a, b) => (b.of ? b.n / b.of : .5) - (a.of ? a.n / a.of : .5)); };
@@ -7879,9 +7881,9 @@ SG.WALL = {
   };
   SG.MILES = { store: 10, home: 30, lead: 30 }; let akey = '', aval = null;
   SG.area = () => { const c = SG.door(), miles = S.miles || SG.MILES[SG.route()], k = [c.lat, c.lon, miles, S.towns].join(); if (k === akey) return aval; const near = SG.near(c, miles), n = S.towns || near.length; let list = near.slice(0, n), r = miles; while (list.length < n && r < 700) { r = r * 1.6 + 10; list = SG.near(c, r).slice(0, n); } akey = k; return (aval = { miles, n: list.length, list, reach: near.length, place: c }); };
-  SG.pages = () => { const all = SG.services(), svc = all.slice(0, clamp(S.svcs || Math.min(6, all.length), 1, all.length)), towns = SG.area().list; return { svc, all, towns, n: svc.length * towns.length }; };
+  SG.pages = () => { const all = SG.services(), k = clamp(S.svcs || Math.min(6, all.length), 1, 12), svc = Array.from({ length: k }, (_, i) => all[i % all.length]), towns = SG.area().list; return { svc, all, towns, n: k * towns.length }; };
   SG.value = () => { const w = S.worth, v = num(w.v) || 0, p = num(w.pct), pct = p === null ? null : clamp(p, 0, 100), count = w.per === 'day' ? (w.n * (w.days || 6) * 52) / 12 : w.n; return { v, pct, n: w.n, per: w.per, days: w.days || 6, count: Math.round(count), gross: v * count, each: pct === null ? null : (v * pct) / 100, profit: pct === null ? null : (v * count * pct) / 100 }; };
-  SG.dealKind = () => S.deal.kind || (S.pins > 1 ? 'multi' : S.towns > 1 || num(S.deal.pages) || (SG.route() === 'home' && S.miles) ? 'area' : 'one');
+  SG.dealKind = () => S.deal.kind || (S.pins > 1 ? 'multi' : S.towns > 1 || num(S.deal.pages) || SG.route() === 'home' ? 'area' : 'one');
   SG.deal = () => {
     const d = S.deal, kind = SG.dealKind(), pins = kind === 'multi' ? Math.max(2, S.pins) : 1, pg = SG.pages(), own = num(d.pages), pages = own || (kind === 'area' || (kind === 'multi' && S.towns > 0) ? pg.n : 0), towns = pages ? pg.towns.length : 0, svcs = pages ? pg.svc.length : 0, rows = [], add = (k, n, v) => { const e = num(v); if (e && n > 0) rows.push({ k, n, each: e, sum: n * e }); };
     add('base', 1, d.base); add('pin', pins - 1, d.pin || (kind === 'multi' ? d.base : '')); if (pages) add(d.by === 'town' ? 'town' : 'page', d.by === 'town' ? towns : pages, d.page);
@@ -8070,7 +8072,8 @@ SG.WALL = {
     const seen = (n) => n.offsetParent !== null && !n.readOnly && !n.disabled, stops = () => $$('[data-stop]', sect()).filter((n) => seen(n) && !(n.dataset.k === 'route' && !S.route && part === 'biz'));
     const enter = (n) => { if (!n) return; const t = n.matches('[role=radiogroup]') ? $('[tabindex="0"]', n) : n; t.focus({ preventScroll: false }); if (t.select && t.type !== 'date' && t !== cur) t.select(); };
     const hop = (from, d = 1) => { flush(); const L = stops(), i = L.findIndex((n) => n === from || n.contains(from)), t = L[i + d]; if (t && (i >= 0 || d > 0)) return enter(t); const U = ['map', 'page', 'pages'], j = U.indexOf(sub); if (part === 'found' && U[j + d]) return show('found', d, U[j + d]); const P = PARTS.map((x) => x[0]), k = P.indexOf(part); if (P[k + d]) return show(P[k + d], d, P[k + d] === 'found' ? (d > 0 ? 'map' : 'pages') : undefined); $('[data-a=start]', el).focus(); };
-    const commit = (i, live) => { if (!i || !i.dataset.k || i.value === i._was) return; i._was = i.value; const k = i.dataset.k, v = FMT[i.dataset.f || 'text'][0](i.value); if (V[k]) return V[k][1](v, i, live); const l = LIM[k]; write(k, v === '' ? (k in NIL ? NIL[k] : '') : l && typeof v === 'number' ? clamp(v, k === 'svcs' ? 1 : l[0], k === 'svcs' ? SG.services().length : l[1]) : v); };
+    const LATE = /^(trade|town|addr|site|fresh)$/;
+    const commit = (i, live) => { if (!i || !i.dataset.k || i.value === i._was) return; const k = i.dataset.k; if (live && LATE.test(k)) return; i._was = i.value; const v = FMT[i.dataset.f || 'text'][0](i.value); if (V[k]) return V[k][1](v, i, live); const l = LIM[k]; write(k, v === '' ? (k in NIL ? NIL[k] : '') : l && typeof v === 'number' ? clamp(v, l[0], l[1]) : v); };
     const flush = () => { const i = D.activeElement; if (i && el.contains(i) && i.dataset && i.dataset.k) { clearTimeout(i._t); commit(i); } clearTimeout(wait.lamps); if (wait.lamps) { wait.lamps = 0; store(); } };
     el.addEventListener('input', (e) => {
       const i = e.target; if (i.dataset.r) { bar(i); hot = i.dataset.r; const n = $('.box input', i.closest('.field')); n.value = i.value; clearTimeout(wait.r); const go = () => { const a = performance.now(); set(i.dataset.r === 'miles' ? { miles: +i.value, towns: 0 } : { towns: +i.value }); wait.at = performance.now(); wait.gap = Math.max(140, (wait.at - a) * 3); }, gap = wait.gap || 140; if (performance.now() - (wait.at || 0) > gap) go(); else wait.r = setTimeout(go, gap); return; }
@@ -8089,7 +8092,7 @@ SG.WALL = {
       if (inp && /^(int)$/.test(n.dataset.f || '') && /^Arrow(Up|Down)$/.test(k)) { e.preventDefault(); bump(n, (k === 'ArrowUp' ? 1 : -1) * (e.shiftKey ? 10 : 1)); }
       if (n.closest('.rl') && /^Arrow(Up|Down)$/.test(k)) { e.preventDefault(); const L = $$('.rl', el), t = L[L.indexOf(n) + (k === 'ArrowDown' ? 1 : -1)]; if (t) t.focus(); }
     });
-    const bump = (i, d) => { const from = i.value === '' ? num(i.placeholder) || 0 : num(i.value), k = i.dataset.k, l = LIM[k] || [0, 1e6]; i.value = clamp(from + d, l[0], k === 'svcs' ? SG.services().length : l[1]); hot = k; clearTimeout(i._t); commit(i); }, choose = (g, b) => { const k = g.dataset.k, v = b.getAttribute('aria-checked') === 'true' && k === 'page.no' ? '' : b.dataset.v; hot = k; if (V[k]) V[k][1](v); else write(k, /days$/.test(k) ? +v : v); draw(); };
+    const bump = (i, d) => { const from = i.value === '' ? num(i.placeholder) || 0 : num(i.value), k = i.dataset.k, l = LIM[k] || [0, 1e6]; i.value = clamp(from + d, l[0], l[1]); hot = k; clearTimeout(i._t); commit(i); }, choose = (g, b) => { const k = g.dataset.k, v = b.getAttribute('aria-checked') === 'true' && k === 'page.no' ? '' : b.dataset.v; hot = k; if (V[k]) V[k][1](v); else write(k, /days$/.test(k) ? +v : v); draw(); };
     const combo = (i, find, row, pick) => {
       const b = D.createElement('div'); b.className = 'sug'; b.setAttribute('role', 'listbox'); i.closest('.field').append(b); i.setAttribute('role', 'combobox'); let L = [], at = 0; const hide = () => { b.classList.remove('on'); i.setAttribute('aria-expanded', false); }, mark = () => $$('button', b).forEach((n, k) => n.setAttribute('aria-selected', k === at));
       i._list = () => { [L, at] = find(i.value); b.innerHTML = L.map((x, k) => `<button type="button" role="option" tabindex="-1" data-i="${k}">${row(x)}</button>`).join(''); b.classList.toggle('on', L.length > 0); i.setAttribute('aria-expanded', L.length > 0); mark(); }; const take = (k) => { hide(); pick(L[k]); fill(i); say(i, ''); };
@@ -8822,7 +8825,7 @@ const answers = () => { const f = facts(), c = SG.st.check; return K.map((k) => 
 const spots = (n) => (n === 1 ? 'spot' : 'spots'), secs = (n) => (Math.round(n * 10) / 10).toLocaleString('en-US');
 const word = (w, big, small) => { if (small !== undefined) $('.say span', w).textContent = small; if (w._w === big) return; w._w = big; const b = $('.say b', w), [n, t] = big.includes('|') ? big.split('|') : ['', big]; if (n) { let i = $('i', b); if (!i || b.childNodes.length !== 2) { i = document.createElement('i'); b.replaceChildren(i, ''); } i.textContent = n; b.lastChild.data = t; } else b.textContent = t; };
 const hold = (w, n = '') => { const k = n.replace(/\d/g, '0'); if (w._h0 === k) return; w._h0 = k; $('.say b', w).style.setProperty('--iw', k ? [...k].reduce((a, c) => a + (c === '0' ? .7 : .2), 0).toFixed(2) + 'em' : '0'); };
-const mapWords = (f, n) => (n === f.of ? `${n > 1 ? 'All ' : ''}${n}| ${spots(n)}` : n ? `${n}| of ${f.of} ${spots(f.of)}` : f.seen === 0 ? 'Not there' : `None of ${f.of} ${spots(f.of)}`);
+const mapWords = (f, n) => (n === f.of ? `${n > 1 ? 'All ' : ''}${n}| ${spots(n)}` : n ? `${n}| of ${f.of} ${spots(f.of)}` : f.seen === 0 ? 'Not there' : `0| of ${f.of} ${spots(f.of)}`);
 const FACE = () => (tall() ? { cv: [4, 96, 158, 180], face: [30.7, 128, 112.6, 116.7], row: 46 } : { cv: [44, 36, 308, 315], face: [104.8, 96.8, 185.6, 193.6], row: 66 });
 const bulbs = {}; function bulb(r, q, on) {
   const key = [r.toFixed(1), q.toFixed(2), on].join(); if (bulbs[key]) return bulbs[key]; const R = r * (on ? 3.6 : 1.4), c = document.createElement('canvas'), g = c.getContext('2d'); c.width = c.height = Math.ceil(2 * R * q); g.scale(q, q); g.translate(R, R);
@@ -9041,12 +9044,12 @@ function page(c, W, d, P = RG) {
   else if (d === 5) { head(230); for (let i = 0; i < 6; i++) { ink(x, y + 52 + i * 44, 170 + ((i * 37) % 60), 10, .55); ink(x + 274, y + 52 + i * 44, 50, 10, .85); ink(x, y + 76 + i * 44, w, 2, .25, 0); } }
   else { head(230); text(y + 50, 2, 250); }
 }
-let EL = null, X = null, G = null, ACTS = [], PAGES = 0, N = 0, L = [], GRID = null, A = null, VIEWS = [], T = 99, LONG = 0, NOW = 0, LAST = 0, SEEN = 0, BAR = null, CAM = [null, null, 1], MOOD = [[0, 0, 0], [0, 0, 0]], KIND = [0, 0], FLY = [0, 0], HAND = { x: 0, z: 0, s: 0, to: null }, LOW = [0, 0, 0], run = 0, awake = 0, tried = 0;
+let EL = null, X = null, G = null, ACTS = [], PAGES = 0, N = 0, L = [], GRID = null, A = null, VIEWS = [], T = 99, LONG = 0, NOW = 0, LAST = 0, SEEN = 0, BAR = null, CAM = [null, null, 1], MOOD = [[0, 0, 0], [0, 0, 0]], KIND = [0, 0], FLY = [0, 0], HAND = { x: 0, z: 0, s: 0, to: null }, LOW = [0, 0, 0], run = 0, awake = 0, late = 1, tried = 0;
 const luck = (i, k) => { let h = Math.imul(i + 1, 374761393) ^ Math.imul(k + 7, 668265263); h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
 const ez = (t) => 1 - (1 - clamp(t)) ** 3, io = (t) => { t = clamp(t); return t * t * t * (t * (t * 6 - 15) + 10); }, mix = (a, b, t) => a + (b - a) * t, soft = (a, b, x) => { const t = clamp((x - a) / (b - a)); return t * t * (3 - 2 * t); }, tag = (n, c = '', t = '') => { const e = document.createElement(n); if (c) e.className = c; if (t !== '') e.textContent = t; return e; };
 const prog = (gl, [v, f]) => { const p = gl.createProgram(); [[gl.VERTEX_SHADER, v], [gl.FRAGMENT_SHADER, f]].forEach(([t, s]) => { const o = gl.createShader(t); gl.shaderSource(o, V3 + s); gl.compileShader(o); gl.attachShader(p, o); }); gl.linkProgram(p); return { p }; };
 const ready = (gl, P) => { if (P.u) return P; if (!gl.getProgramParameter(P.p, gl.LINK_STATUS)) throw new Error('found: ' + [gl.getProgramInfoLog(P.p), ...gl.getAttachedShaders(P.p).map((s) => gl.getShaderInfoLog(s))].join('\n')); P.u = {}; for (let i = 0, n = gl.getProgramParameter(P.p, gl.ACTIVE_UNIFORMS); i < n; i++) { const a = gl.getActiveUniform(P.p, i).name; P.u[a] = gl.getUniformLocation(P.p, a); } return P; };
-function build(el) { tried = 1; const cv = $('.bg canvas', el), gl = cv.getContext('webgl2', { alpha: false, antialias: false, depth: false, stencil: false, powerPreference: 'high-performance' }); if (!gl) return; G = { gl, cv, tw: 0 }; for (const k in CODE) G[k] = prog(gl, CODE[k]); }
+function build(el) { tried = late = 1; const cv = $('.bg canvas', el), gl = cv.getContext('webgl2', { alpha: false, antialias: false, depth: false, stencil: false, powerPreference: 'high-performance' }); if (!gl) return; G = { gl, cv, tw: 0 }; for (const k in CODE) G[k] = prog(gl, CODE[k]); }
 const fan = (n) => { const a = []; for (let i = 0; i < n; i++) a.push(0, i / n, 1, i / n, 0, (i + 1) / n, 0, (i + 1) / n, 1, i / n, 1, (i + 1) / n); return new Float32Array(a); };
 function shape(P, n, list, at, per) {
   const { gl } = G, va = gl.createVertexArray(), b = gl.createBuffer(), on = (k, s, st, off) => { const l = gl.getAttribLocation(P.p, k); if (l < 0) return; gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, s, gl.FLOAT, false, st * 4, off * 4); if (st) gl.vertexAttribDivisor(l, 1); };
@@ -9074,7 +9077,7 @@ const lit = [0, .8, 0, 0], kind = (k) => { const a = ACTS[k - 1]; return !k ? 0 
 const pose = (o, k) => { const a = ACTS[k - 1]; if (!k) return lit; if (a && a.home) return a.good ? [0, o.i ? .3 : 0, 1, 0] : [0, o.i ? .13 : 0, -.4, 0]; if (!a || a.good) return [0, 1, 1, 0]; if (a.on) return a.on.has(o.i) ? [a.k === 'orphan' ? .3 : 1, 1, -1, 1] : [0, .13, -.4, 0]; return a.lit && a.lit.has(o.i) ? [0, a.k === 'broken' || a.v < 4 ? .55 : .3, -.7, 0] : [0, .13, -.4, 0]; };
 function lay() {
   GRID = field(N); const g = GRID; L = []; for (let i = 0; i < N; i++) L.push({ i, x: ((i % g.c) - (g.c - 1) / 2) * (1 + GX) * g.s, z: g.d / 2 - Math.floor(i / g.c) * (HR + GZ) * g.s, p: i ? 1 + Math.floor(luck(i, 3) * 4.99) : 0, l: luck(i, 1) }); L.reverse();
-  A = new Float32Array(N * PER); L.forEach((o, j) => A.set([o.x, o.z, o.p, o.l, ...lit, ...lit, 0], j * PER));
+  late = 1; A = new Float32Array(N * PER); L.forEach((o, j) => A.set([o.x, o.z, o.p, o.l, ...lit, ...lit, 0], j * PER));
 }
 const choose = (k, n) => { const key = Float32Array.from({ length: N }, (_, i) => luck(i, k + 9)); return new Set(Array.from(key.keys()).sort((a, b) => key[a] - key[b]).slice(0, Math.min(n, N))); };
 function links(a) {
@@ -9102,7 +9105,7 @@ function head(k, how) {
   on.sort((x, y) => x[1] - y[1]); const span = clamp(.35 + on.length * .035, .5, 1.25); on.forEach(([q], i) => { const d = .28 + (on.length > 1 ? (span * i) / (on.length - 1) : 0); A[q + 12] = d; end = Math.max(end, d); }); if (a && a.on) a.beat = [.28, span];
   if (a && a.home) { a.run = a.k === 'score' ? 1.5 : clamp(a.v * .42, 1.3, 3.6); end = Math.max(end, 1.3 + a.run); }
   KIND = [KIND[1], a && a.on ? a.k : 0]; CAM = how === 'read' ? [VIEWS[3], VIEWS[0], 3] : [c0, VIEWS[kind(k)], 1.35]; MOOD = [m0, [...[[0, 0], [1, 0], [0, 1]][kind(k)], a && a.home ? 1 : 0]]; FLY = [f0, a && a.home ? 1 : 0]; T = 0; LAST = NOW; NOW = k; SEEN = Math.max(SEEN, k);
-  LONG = Math.max(end + DUR + .3, 1.6, BAR ? BAR.t + BAR.d + .5 : 0, how === 'read' ? 3.2 : 0, a && a.set ? (a.k === 'broken' ? (SG.LEAN ? 22 : 600) : 2.6) : 0); if (G) { open(); if (a && a.set && (!a.set.go || a.set.go.g !== G)) a.set.go = things(a.set); const { gl } = G; gl.bindBuffer(gl.ARRAY_BUFFER, G.ib); gl.bufferData(gl.ARRAY_BUFFER, A, gl.DYNAMIC_DRAW); }
+  LONG = Math.max(end + DUR + .3, 1.6, BAR ? BAR.t + BAR.d + .5 : 0, how === 'read' ? 3.2 : 0, a && a.set ? (a.k === 'broken' ? (SG.LEAN ? 22 : 600) : 2.6) : 0); if (G) { open(); if (a && a.set && (!a.set.go || a.set.go.g !== G)) a.set.go = things(a.set); } late = 1;
 }
 const heat = () => { const el = EL; if (el._hot || SG.LEAN || !X || NOW || !ACTS.length) return; el._hot = 1; const h = $('.home', el), x = X; h.style.transform = float(.5); el.classList.add('heat'); x.wait(120).then(() => { h.style.transform = float(1); $('.bd', h).style.opacity = .5; return x.wait(120); }).then(() => cool(el)); }, cool = (el) => { if (el.classList.contains('heat')) { el.classList.remove('heat'); el.classList.add('now'); void el.offsetWidth; el.classList.remove('now'); } };
 const snap = () => { run++; awake = 0; T = 99; EL.classList.add('now'); draw(); dom(); };
@@ -9111,7 +9114,7 @@ function wake() {
 }
 const hand = (dt) => { const h = HAND, k = 1 - Math.exp(-dt * 9), to = h.to; if (to) { if (h.s < .01) { h.x = to[0]; h.z = to[1]; } h.x += (to[0] - h.x) * k; h.z += (to[1] - h.z) * k; } h.s += ((to ? 1 : 0) - h.s) * k; if (!to && h.s < .004) h.s = 0; return to ? Math.abs(1 - h.s) > .004 || Math.hypot(to[0] - h.x, to[1] - h.z) > .004 : h.s > 0; };
 function draw() {
-  if (!GRID || !tried) return; if (!G) return plain(); open(); const { gl, cv } = G, v = V(), w = Math.round(v.w * v.q), h = Math.round(v.h * v.q); if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; } print(); gl.viewport(0, 0, w, h);
+  if (!GRID || !tried) return; if (!G) return plain(); open(); if (late) { const { gl } = G; late = 0; gl.bindBuffer(gl.ARRAY_BUFFER, G.ib); gl.bufferData(gl.ARRAY_BUFFER, A, gl.DYNAMIC_DRAW); } const { gl, cv } = G, v = V(), w = Math.round(v.w * v.q), h = Math.round(v.h * v.q); if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; } print(); gl.viewport(0, 0, w, h);
   const c = view(), g = GRID, m = mood(), [bz, bl] = bar(), use = (P) => { const u = P.u, f = (k, n, ...a) => { if (u[k]) gl['uniform' + n + 'f'](u[k], ...a); }; gl.useProgram(P.p); f('uA', 4, Math.sin(c.yaw), Math.cos(c.yaw), Math.sin(c.pit), Math.cos(c.pit)); f('uB', 4, c.tx, c.tz, c.D, c.F); f('uC', 4, c.cx, c.cy, v.w, v.h); f('uD', 2, v.bx, v.by); f('uT', 1, T); f('uR', 4, bz, bl, 1.5, BAR ? BAR.warm : 0); f('uP', 4, HAND.x, HAND.z, HAND.s, 0); return f; };
   let f = use(G.room); f('uG', 4, g.w / 2 + PAD, g.d / 2 + PAD, 0, 0); f('uW', 3, ...m); gl.disable(gl.BLEND); gl.bindVertexArray(G.none); gl.drawArrays(gl.TRIANGLES, 0, 3); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
   f = use(G.glow); f('uS', 3, g.s, 0, DUR); gl.bindVertexArray(G.flat.va); gl.drawArraysInstanced(gl.TRIANGLES, 0, G.flat.n, N);
@@ -9138,7 +9141,7 @@ function float(p) {
 }
 const RAW = (k) => SG.FINDS[k][0], VERB = { have: 'has', do: 'does', are: 'is' }, one = (s, keep) => s.replace(/^(page|link|picture)s (never )?(\w+)/, (m, a, b = '', c) => `${a}${keep ? 's' : ''} ${b}${VERB[c] || c + 's'}`).replace(/^(of your services) have/, '$1 has');
 function list() {
-  const n = SG.crawled(), w = SG.speed().old, f = SG.finds(), o = [], slow = w && (w.lcp !== null ? w.lcp > 2.5 : w.score < 90), sec = !w ? null : w.lcp !== null ? { k: 'speed', home: 1, v: w.lcp, f: (v) => v.toFixed(1), what: 'seconds until your website is there', why: 'Google calls 2.5 seconds or less good.' } : { k: 'score', home: 1, v: w.score, f: SG.n, what: 'out of 100 for speed', why: 'Google calls 90 or more good.' };
+  const n = SG.crawled(), w = SG.speed().old, f = SG.finds(), o = [], slow = w && (w.lcp !== null ? w.lcp > 2.5 : w.score < 90), sec = !w ? null : w.lcp !== null ? { k: 'speed', home: 1, v: w.lcp, f: (v) => v.toFixed(1), what: 'seconds until your website is there', why: 'For Google, good means 2.5 seconds or less.' } : { k: 'score', home: 1, v: w.score, f: SG.n, what: 'out of 100 for speed', why: 'For Google, good means 90 or more.' };
   if (!f.length && n) o.push({ k: 'clean', good: 1, v: n, f: SG.n, what: `${n === 1 ? 'page' : 'pages'}. All clean`, why: '' }); if (sec && (slow || !f.length)) o.push(slow ? sec : { ...sec, good: 1 });
   for (const q of f.slice(0, 4 - o.filter((a) => !a.good).length)) o.push({ k: q.k, v: q.n, f: SG.n, why: q.n === 1 ? q.why.replace('clicks them', 'clicks it') : q.why, ex: q.ex, page: q.k in FLAW, what: q.of === 1 ? `page, and it ${one(RAW(q.k)).replace(/^page /, '')}` : q.of >= q.n ? `of ${SG.n(q.of)} ${q.n === 1 ? one(RAW(q.k), 1) : RAW(q.k)}` : q.n === 1 ? one(RAW(q.k)) : RAW(q.k) });
   const bad = o.filter((a) => !a.good).length; return { n, o, bad, steps: o.length + (bad ? 1 : 0) };
@@ -9175,7 +9178,7 @@ const start = () => { L.forEach((o, j) => { A.set([...lit, ...lit, 0], j * PER +
 if (SG.WHEN) SG.WHEN.found = () => !!SG.finds().length || !!SG.speed().old || !!SG.crawled() || document.querySelectorAll('.sl').length === 1;
 SG.slide('found', {
   steps: () => list().steps,
-  prep(el) { EL = el; build(el); const cv = $('.bg canvas', el); if (!SG.LEAN) { cv.addEventListener('webglcontextlost', (e) => { e.preventDefault(); G = null; }); cv.addEventListener('webglcontextrestored', () => { build(el); if (GRID) { head(NOW, ''); snap(); } }); } return photo(); },
+  prep(el) { EL = el; build(el); if (el._on && GRID) { T > 90 ? snap() : wake(); } const cv = $('.bg canvas', el); if (!SG.LEAN) { cv.addEventListener('webglcontextlost', (e) => { e.preventDefault(); G = null; }); cv.addEventListener('webglcontextrestored', () => { build(el); if (GRID) { head(NOW, ''); snap(); } }); } return photo(); },
   data(el) {
     EL = el; photo(); const d = list(), key = JSON.stringify([d.n, d.o.map((a) => [a.k, a.v, a.what, a.ex, !!a.good]), SG.st.ex, SG.st.site, SG.checked('find'), SG.checked('speed'), (SG.st.web.find || {}).cut, SG.view.tall, HOME.u]); if (key === el._key) return; el._key = key; const on = el._on, was = +el.dataset.step || 0; ACTS = d.o; PAGES = d.n; SEEN = on ? was : 0; make(d);
     const most = Math.max(0, ...d.o.filter((a) => a.page).map((a) => a.v)); N = clamp(d.n || (most ? Math.ceil(most * 1.6) : d.o.length ? 1 : 24), 1, 99999); lay(); views(); ACTS.forEach((a, i) => { a.at = i; if (a.page) a.on = choose(i, a.v); if (MAKE[a.k]) a.set = MAKE[a.k](a); }); start(); place(); if (!on) return;
@@ -9204,7 +9207,7 @@ const hug = (n) => { n.style.width = ''; SG.fitBox(n, 16); const r = document.cr
 const fitUp = (el) => { const b = $('li.me b', el); b.style.whiteSpace = 'nowrap'; SG.fit(b, 19); if (b.scrollWidth > b.clientWidth + 1) { b.style.whiteSpace = ''; SG.fitBox(b, 17); } hug($('.map .me span', el)); const a = $('.aa', el), q = $('.aq', el), w = $('.ai ~ p', el), bot = (n) => n.offsetTop + n.offsetHeight; hug(q); a.style.fontSize = a.style.paddingBlock = a.style.textWrap = ''; const end = bot(a), top = Math.max(bot(w), bot(q)) + 10; for (let z = parseFloat(getComputedStyle(a).fontSize); z > 17 && end - a.offsetHeight < top; z -= .5) { a.style.fontSize = z - .5 + 'px'; if (z < 23) a.style.paddingBlock = '8px'; } const c = getComputedStyle(a); if (a.clientHeight - 2 * parseFloat(c.paddingTop) > 2.5 * parseFloat(c.lineHeight)) a.style.textWrap = 'balance'; };
 const P = SG.SERP, ic = (n) => `<svg viewBox="0 0 24 24" aria-hidden="true">${P.I[n]}</svg>`, esc = (s) => String(s === undefined || s === null ? '' : s).replace(/[&<>"]/g, (m) => '&#' + m.charCodeAt(0) + ';'), up1 = (s) => s.charAt(0).toUpperCase() + s.slice(1), tall = () => !!SG.view.tall, unit = () => (tall() ? 2 : 1.3);
 const YOU = '<div class="yo"><b>You</b></div>', FIVE = '<svg viewBox="0 0 120 24" aria-hidden="true">' + [0, 1, 2, 3, 4].map((i) => `<g transform="translate(${i * 24 - 2} -2) scale(1.17)">${P.I.star}</g>`).join('') + '</svg>', stars = (r) => `<span class="gs"><i>${FIVE}</i><i style="width:${Math.round(r * 2) * 10}%">${FIVE}</i></span>`;
-let X = null, F = null, open = -1, by = '', born = 0, stop = null, auto = null, old = true, A = null, MAP = { key: '', m: null }; const T = {};
+let X = null, F = null, open = -1, by = '', born = 0, stop = null, auto = null, old = true, A = null, hush = () => {}, MAP = { key: '', m: null }; const T = {};
 const off = (k) => { const f = T[k]; T[k] = null; if (f) f(); }, later = (k, ms, fn) => { off(k); let done = 0; const f = X.raf((t) => { if (t < ms) return; done = 1; T[k] = null; fn(); return false; }); if (!done) T[k] = f; };
 const facts = () => {
   const S = SG.st, t = SG.trade(), town = S.town || '', q = SG.t('q1'); let base = q.replace(/\s*near me.*$/i, '').replace(/^(the )?best /i, ''); if (town) base = base.replace(new RegExp('\\s+(in\\s+)?' + town.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '.*$', 'i'), '');
@@ -9297,7 +9300,7 @@ const listen = (el, x) => {
   }, { passive: true });
   x.on(document.documentElement, 'mouseleave', () => { off('in'); over = -1; if (open >= 0 && by === 'mouse') later('out', 300, hide); });
   cards.forEach((a, i) => { x.on(a, 'click', () => show(i, 'mouse')); x.on(a, 'keydown', (e) => { if (e.key !== 'Enter' && e.key !== ' ') return; e.preventDefault(); if (open === i) hide(); else show(i, 'key'); }); x.on(a, 'focus', () => { if (a.matches(':focus-visible')) show(i, 'key'); }); x.on(a, 'blur', () => { if (by === 'key') later('out', 60, hide); }); });
-  tabs.forEach((b, i) => x.on(b, 'click', () => show(i))); const no = () => { mute = over; hide(); }; x.on($('.pw-x', el), 'click', no); x.on($('.dim', el), 'click', no); x.on(window, 'keydown', (e) => { if (e.key === 'Escape' && open >= 0 && !document.querySelector('.pan.on')) { mute = over; hide(); } });
+  tabs.forEach((b, i) => x.on(b, 'click', () => show(i))); const no = () => { mute = over; hide(); }; hush = () => { mute = over = card({ clientX: px, clientY: py }); }; x.on($('.pw-x', el), 'click', no); x.on($('.dim', el), 'click', no); x.on(window, 'keydown', (e) => { if (e.key === 'Escape' && open >= 0 && !document.querySelector('.pan.on')) { mute = over; hide(); } });
   const take = () => { if (auto) auto.free(); };
   x.on(s, 'wheel', (e) => { if (!auto) return; const b = $('.gr-s', auto.p), y = auto.y() + (e.deltaY * (e.deltaMode ? 32 : 1)) / unit() / SG.view.k; e.preventDefault(); take(); b.scrollTo({ top: y, behavior: 'smooth' }); }, { passive: false }); x.on(s, 'touchstart', take, { passive: true });
   x.on(s, 'pointerdown', (e) => { const z = e.target.closest('.gz'); if (!z || SG.LEAN) return; take(); const p = z.closest('.wp'), b = $('.gr-s', p), D = $('.gr-c', p).offsetHeight - b.offsetHeight, way = b.offsetHeight - 96 - z.offsetHeight, y0 = b.scrollTop, c0 = e.clientY; e.preventDefault(); z.setPointerCapture(e.pointerId); z.onpointermove = (q) => { b.scrollTop = y0 + (((q.clientY - c0) / unit() / SG.view.k) * D) / way; }; z.onpointerup = z.onpointercancel = () => { z.onpointermove = null; }; }); x.on(s, 'scroll', (e) => { const p = e.target.closest && e.target.closest('.wp'); if (p && !(auto && auto.p === p)) knob(p, e.target.scrollTop, $('.gr-c', p).offsetHeight - e.target.offsetHeight); }, { capture: true, passive: true });
@@ -9313,7 +9316,7 @@ SG.slide('places', {
     const climb = (async () => { for (const p of [2, 1, 0]) { rank(el, p); await x.wait(360); } })();
     await x.wait(620); g.classList.remove('w3'); await x.wait(240); for (const n of w) { n.style.opacity = ''; await x.wait(46); } await climb; if (old) fill(el);
   },
-  step(el, x, n) { $('.g', el).classList.toggle('done', n > 0); },
+  step(el, x, n) { if (open >= 0) { hush(); hide(); } $('.g', el).classList.toggle('done', n > 0); },
   size(el) { if (SG.view.tall) this.data(el, SG.st); else if (!old) paint(el, !MAP.wait); },
   leave(el) { $('.g', el).classList.remove('done'); if (SG.LEAN) MAP = { key: '', m: null }; }
 });
@@ -10265,7 +10268,7 @@ const light = (st, now, t, still) => {
   if (st.i > from && c.gold) { lit.globalCompositeOperation = 'copy'; lit.drawImage(mask.canvas, ...b); lit.globalCompositeOperation = 'source-in'; lit.drawImage(c.gold, ...b); }
   if (!st.on.length && !st.wet) return; hot.clearRect(...b); st.on = st.on.filter((p) => { const a = (t - p.at) / FLASH; if (a >= 1) return false; hot.drawImage(spark.strip, Math.floor(a * PHASES) * 96, 0, 96, 96, p.x - r, p.y - r, 2 * r, 2 * r); return true; }); st.wet = st.on.length > 0;
 };
-const say = (el, id) => { const c = C[id]; $('.nm', el).textContent = `Two dispensaries in ${PLACE[id]}`; $('.wt', el).textContent = `${id === 'middlesex' ? 'A client' : 'Clients'} of Dispenza, our cannabis brand.`; $('.of', el).textContent = `of the ${SG.n(c.all)} spots we searched have one of our clients in the top 3.`; $('.us', el).innerHTML = `${id === 'middlesex' ? "Our client's stores" : 'Our clients'} are <b>#${c.ours[0]}</b> and <b>#${c.ours[1]}</b> of ${c.stores} dispensaries.${id === 'essex' ? '<br>Number 2 stands just outside the county line.' : ''}`; $('.page', el).href = c.url; };
+const say = (el, id) => { const c = C[id]; $('.nm', el).textContent = `${id === 'middlesex' ? 'One client' : id === 'alameda' ? 'Four dispensaries' : 'Dispensaries'} in ${PLACE[id]}`; $('.wt', el).textContent = `${id === 'middlesex' ? 'A client' : 'Clients'} of Dispenza, our cannabis brand.`; $('.of', el).textContent = `of the ${SG.n(c.all)} spots we searched have ${id === 'middlesex' ? 'our client' : 'one of our clients'} in the top 3, for at least one of three searches.`; $('.us', el).innerHTML = `${id === 'middlesex' ? 'Our client’s stores' : 'Our clients'} are ${id === 'alameda' ? '<b>#1</b>, <b>#2</b>, <b>#4</b> and <b>#13</b>' : `<b>#${c.ours[0]}</b> and <b>#${c.ours[1]}</b>`} of ${c.stores} dispensaries.${id === 'essex' ? '<br>Number 2 stands just outside the county line.' : ''}`; $('.page', el).href = c.url; };
 const count = (el, v) => { const n = $('.num', el), p = Math.round(100 * v); el.classList.toggle('nil', !p); if (p && n.textContent !== p + '%') n.textContent = p + '%'; };
 const ready = (el, id) => (el._st && el._st.id === id && el._st.q === dens() && el._st.whole ? el._st : Object.assign(stage(el, id), { whole: !!C[id].gold }));
 const parts = (el) => $$('.world,.pins,.num,.say', el), hide = (el) => parts(el).forEach((n) => n.classList.add('off')), bring = (el) => { parts(el).forEach((n) => n.classList.remove('off')); $('.pins', el).classList.remove('up'); };
@@ -10727,9 +10730,9 @@ const words = (el, F) => {
   for (const [k, c, l] of [['old', '.p-a', F.L], ['new', '.p-b', F.R]]) { const p = $(c, el), i = $('input', p); $('.l', p).textContent = l.line ? "Google’s line" : k === 'old' ? 'Your website today' : 'Your new website'; i.setAttribute('aria-label', (k === 'old' ? 'Your website today' : 'Your new website') + ', seconds'); if (document.activeElement !== i) i.value = l.t ? f1(l.t) : ''; p.classList.toggle('wide', l.t >= 10); p.classList.toggle('ok', !!l.t && !l.line && (k === 'new' ? F.win : F.good && !F.ln)); }
   $('.pa', el).classList.toggle('gline', !!F.L.line); $('.pb', el).classList.toggle('gline', !!F.R.line);
   for (const [k, c, v] of [['old', '.pa', F.o.score], ['new', '.pb', F.n.score]]) { const p = $(c, el), i = $('.sr input', p); p.classList.toggle('sc', !!v); $('.sr', p).classList.toggle('ok', v >= 90); if (document.activeElement !== i) i.value = v || ''; if (!st.fill) ring(p, v || 0); }
-  $('.rdy .lead', el).textContent = st.sc[0] === 'ask' ? "How long until your website is there? Google’s own test tells us in a minute." : F.lo && F.ln ? 'Both open at the same moment, in real time.' : `Google calls 2.5 seconds or less good. This is your ${F.lo ? 'website' : 'new website'}, in real time.`; $('.un .w', el).textContent = F.w;
+  $('.rdy .lead', el).textContent = st.sc[0] === 'ask' ? "How long until your website is there? Google’s own test tells us in a minute." : F.lo && F.ln ? 'Both open at the same moment, in real time.' : `For Google, good means 2.5 seconds or less. This is your ${F.lo ? 'website' : 'new website'}, in real time.`; $('.un .w', el).textContent = F.w;
   const s = $('.src', el), at = SG.checked('speed'), a = (t, u) => { const n = document.createElement('a'); n.target = '_blank'; n.rel = 'noopener'; n.href = u; n.textContent = t; return n; }; s.textContent = SG.st.ex ? 'Example. ' : '';
-  if (st.sc[0] !== 'ask') { s.append(a('Google PageSpeed Insights', 'https://pagespeed.web.dev/'), `, phone test${at ? ', ' + at : ''}`); if (F.L.line || F.R.line) s.append(', and ', a('web.dev', 'https://web.dev/articles/lcp')); s.append('. '); } if (!SG.st.ex) s.append('Illustration.');
+  if (st.sc[0] !== 'ask') { s.append(a('Google PageSpeed Insights', 'https://pagespeed.web.dev/'), `, phone test${at ? ', ' + at : ''}`); if (F.L.line || F.R.line) s.append(', and ', a('web.dev', 'https://web.dev/articles/lcp')); s.append('. '); } if (!SG.st.ex) s.append(st.sc[0] === 'ask' ? 'Illustration.' : 'The phones are drawn, the seconds are measured.');
   $('.fg h2', el).textContent = F.o.score || F.n.score ? "Google’s speed score, out of 100." : 'What we found on your website.'; $('.fg .also', el).hidden = !F.finds.length; $('.fg', el).classList.toggle('solo', !F.finds.length); const ul = $('.fg ul', el); ul.textContent = ''; F.finds.forEach((f) => { const li = document.createElement('li'), b = document.createElement('b'), sp = document.createElement('span'); b.className = 'num'; b.textContent = SG.n ? SG.n(f.n) : f.n; sp.textContent = say(f); li.append(b, sp); ul.append(li); if (scene() === 'figs' && !st.fill) li.className = 'up'; });
 };
 const ring = (p, v) => { $$('.sr circle', p)[1].style.strokeDashoffset = 100 - Math.max(0, v - 1.5); };
